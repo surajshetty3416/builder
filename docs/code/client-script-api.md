@@ -16,7 +16,7 @@ This page lists what page client scripts and block client scripts can use, how a
 | Page style | Code tab, attached to one page | Minified into a file under /files/page_styles and linked from the head | With the page's stylesheet |
 | Global script | Settings, Global, Code | Same as a page script, loaded on every page before the page scripts | Same as a page script |
 | Global style | Settings, Global, Code | Same as a page style, on every page | With the page's stylesheet |
-| Block client script (JavaScript) | Properties panel, or the Code tab while editing a component | Wrapped once as `async function client_script_<hash>(component_data, props)` in a script tag at the top of the root, then called inline for each block | As the block's markup parses, before the page scripts and before `window.page_data` exists |
+| Block client script (JavaScript) | The Code tab while editing a component or a block template | Wrapped once as `async function client_script_<hash>(component_data, props)` in a script tag at the top of the root, then called inline for each block | As the block's markup parses, before the page scripts and before `window.page_data` exists |
 | Block client script (CSS) | Same editor, CSS tab | Wrapped in `@scope { }` inside a style tag placed inside the block, so selectors only match the block | With the block's markup |
 
 ## Load order on a published page

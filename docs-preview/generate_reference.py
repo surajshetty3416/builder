@@ -883,7 +883,7 @@ def build_client_script_api():
         ('self.handle_script_update("script", "JavaScript", "js", "page_scripts")', ("Global script", "Settings, Global, Code", "Same as a page script, loaded on every page before the page scripts", "Same as a page script")),
         ('self.handle_script_update("style", "css", "css", "page_styles")', ("Global style", "Settings, Global, Code", "Same as a page style, on every page", "With the page's stylesheet")),
         ("async function client_script_{script_id}(component_data, props)", (
-            "Block client script (JavaScript)", "Properties panel, or the Code tab while editing a component",
+            "Block client script (JavaScript)", "The Code tab while editing a component or a block template",
             "Wrapped once as `async function client_script_<hash>(component_data, props)` in a script tag at the "
             "top of the root, then called inline for each block",
             "As the block's markup parses, before the page scripts and before `window.page_data` exists")),

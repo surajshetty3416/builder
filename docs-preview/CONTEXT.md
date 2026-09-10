@@ -243,8 +243,8 @@ A block whose HTML, CSS and JavaScript are written by hand, used for embeds.
 _Avoid_: raw HTML, code block, embed block, custom HTML
 
 **External editor**:
-Editing a page's scripts in a local editor such as VS Code through the Builder command line.
-_Avoid_: VS Code integration, local editing
+Editing a page's scripts in VS Code through the Frappe Script Editor extension, connected with an API key.
+_Avoid_: VS Code integration, local editing, command line
 
 **App**:
 The Frappe app a standard page is exported into.

@@ -81,7 +81,7 @@ Every term these docs use, one line each, with a link to the page that explains 
 - **Global script**: the script in site settings that runs on every page. Global style is its CSS twin. See [Global scripts and styles](../code/global-scripts.md).
 - **Block client script**: a client script attached to one block, with `this` as the block's element.
 - **HTML block**: a block whose HTML, CSS and JavaScript are written by hand, used for embeds. See [HTML blocks and embeds](../code/html-and-embeds.md).
-- **External editor**: editing a page's scripts in a local editor such as VS Code. See [External editor](../code/external-editor.md).
+- **External editor**: editing a page's scripts in VS Code through the Frappe Script Editor extension. See [External editor](../code/external-editor.md).
 - **App**: the Frappe app a standard page is exported into.
 
 ## Bob

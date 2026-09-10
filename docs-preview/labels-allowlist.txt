@@ -114,3 +114,18 @@ Submit
 # protected page: frappe/website/page_renderers/not_permitted_page.py sets
 # primary_label=_("Login"), so the string lives in frappe, not in this repo.
 Login
+
+# Frappe desk User form, where the external editor's API keys are made:
+# frappe/core/doctype/user/user.json (settings_tab, api_access section) and
+# user.js (Generate Keys button). Not Builder strings.
+Settings
+API Access
+Generate Keys
+
+# Frappe Script Editor VS Code extension (github.com/frappe/frappe-script-editor):
+# the extension's own name and its addSite command inputs and sidebar button
+# (src/commands/addSite.ts, package.json). Not Builder strings.
+Frappe Script Editor
+Add Site
+API Key
+API Secret
