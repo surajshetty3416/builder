@@ -7,12 +7,12 @@ Top level is the feature area. Inside each one, the explainer comes first, then 
 - **Install and set up** (guide, admin): Frappe Cloud signup versus self-host, first login, and where Builder appears in the desk. Hosting detail stays a pointer.
 - **A tour of the editor** (explanation, builder): Dashboard, canvas, toolbar, left panel tabs, properties panel, settings. One annotated screenshot per area.
 - **Build your first site** (tutorial, builder): Twenty minutes from a template to a published page: edit text, swap an image, restyle a button, check mobile, publish.
+- **Start from a template** (guide, builder): Browse template groups, preview, create a page from a template, and import a whole group.
 - **Videos and learning resources** (guide, builder) [keep-url]: Crash course, streams, talks, the Figma plugin, community links. Existing page, re-curated.
 
 ## Pages and publishing
 - **The dashboard** (guide, builder): Page list, search and sort, page cards, duplicate, move, delete, and the difference between a draft and a published page.
 - **Organise pages with folders** (guide, builder): Create folders, move pages, and what a standard folder means.
-- **Start from a template** (guide, builder): Browse template groups, preview, create a page from a template, and import a whole group.
 - **Snapshots and version history** (guide, builder): Save a named snapshot, compare, restore, and how Bob's revert uses snapshots.
 - **Preview and publish** (guide, builder): Preview in a new tab, publish, unpublish, and exactly what changes on the live site when you publish.
 - **Page settings** (reference, builder): Every field on the page General tab: title, route, protected page, standard page, homepage, dynamic route syntax.

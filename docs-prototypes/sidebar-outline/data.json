@@ -151,8 +151,8 @@
       "pros": ["Everything about one feature is on one screen of the sidebar", "Each section can ship complete on its own, so writing can go feature by feature"],
       "cons": ["No single Reference section to scan, so lookups go through the feature", "Big features (styling) make long sections"],
       "sections": [
-        { "title": "Getting started", "pages": ["intro", "install", "tour", "first-site", "learning-resources"] },
-        { "title": "Pages and publishing", "pages": ["dashboard", "folders", "templates", "snapshots", "preview-publish", "page-settings", "meta-seo"] },
+        { "title": "Getting started", "pages": ["intro", "install", "tour", "first-site", "templates", "learning-resources"] },
+        { "title": "Pages and publishing", "pages": ["dashboard", "folders", "snapshots", "preview-publish", "page-settings", "meta-seo"] },
         { "title": "Canvas and blocks", "pages": ["canvas", "adding-blocks", "arranging", "block-templates", "block-types", "layers", "shortcuts", "command-palette"] },
         { "title": "Styling", "pages": ["properties-panel", "layout-spacing", "typography", "style", "dimension-position", "states-transitions", "responsive", "dark-mode", "design-tokens", "assets", "custom-css", "property-reference"] },
         { "title": "Dynamic content", "pages": ["dynamic-data-intro", "data-script", "data-keys", "repeaters", "dynamic-routes", "forms", "protected-pages", "data-script-api"] },
