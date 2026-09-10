@@ -47,6 +47,7 @@ export default defineConfig({
 	base: "/builder/",
 	cleanUrls: true,
 	ignoreDeadLinks: true,
+	vite: { server: { allowedHosts: true } },
 	themeConfig: {
 		sidebar: sidebar(),
 		outline: { level: [2, 3], label: "On this page" },
