@@ -79,7 +79,7 @@ Make the draft the live version. Unpublish takes the page down.
 _Avoid_: deploy, go live, release, save (autosave keeps the draft)
 
 **Preview**:
-Open the draft in a new tab as a visitor would see it. View Page, on the dashboard, opens the live page.
+Open the draft on the preview screen as a visitor would see it. View Page, on the dashboard, opens the live page in a new tab.
 _Avoid_: test, render, view draft
 
 **Version**:

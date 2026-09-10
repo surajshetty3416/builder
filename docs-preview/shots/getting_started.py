@@ -9,6 +9,7 @@ from capture import (
 	DIALOG,
 	LEFT_PANEL,
 	RIGHT_PANEL,
+	SITE,
 	TOOLBAR,
 	VIEWPORT,
 	annotate,

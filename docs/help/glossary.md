@@ -30,7 +30,7 @@ Every term these docs use, one line each, with a link to the page that explains 
 - **Unpublished**: a page that is not served to visitors, whether never published or taken down.
 - **Draft**: the working copy of a page holding edits since the last publish. A published page can have a draft.
 - **Publish**: make the draft the live version. **Unpublish** takes the page down.
-- **Preview**: open the draft in a new tab as a visitor would see it. **View Page** opens the live page from the dashboard.
+- **Preview**: open the draft on the preview screen as a visitor would see it. **View Page** opens the live page from the dashboard.
 - **Version**: a saved copy of a page in **Version History**, made by publishing, by saving one by hand, or by Bob before an edit. See [Version history](../pages-and-publishing/version-history.md).
 - **Revert**: undo one Bob edit by restoring the version saved before it. See [Approvals, sessions and revert](../bob/approvals-and-revert.md).
 - **Folder**: a named group of pages on the dashboard. See [Organize pages with folders](../pages-and-publishing/folders.md).
