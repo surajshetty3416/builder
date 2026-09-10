@@ -1,0 +1,337 @@
+<title>Builder Docs Sidebar</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root {
+    --ground: #f6f6f4;
+    --surface: #ffffff;
+    --ink: #18181b;
+    --ink-2: #4b4b52;
+    --muted: #7a7a82;
+    --line: #e5e5e1;
+    --line-strong: #cfcfca;
+    --accent: #0f6e56;
+    --accent-ink: #ffffff;
+    --active-bg: #ecece8;
+    --k-tutorial: #b8620a;
+    --k-guide: #0f6e56;
+    --k-reference: #3c5ccf;
+    --k-explanation: #8a3fc4;
+    --chip-bg: #f0f0ec;
+    --pre-bg: #f0f0ec;
+    --shadow: 0 10px 30px rgba(20, 20, 24, 0.14), 0 1px 2px rgba(20, 20, 24, 0.08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground: #141416;
+      --surface: #1b1b1f;
+      --ink: #ededea;
+      --ink-2: #c3c3c8;
+      --muted: #8f8f97;
+      --line: #2a2a30;
+      --line-strong: #3a3a42;
+      --accent: #3fbf9c;
+      --accent-ink: #0f1a16;
+      --active-bg: #26262c;
+      --k-tutorial: #e8974a;
+      --k-guide: #3fbf9c;
+      --k-reference: #8aa2ff;
+      --k-explanation: #c48cf0;
+      --chip-bg: #26262c;
+      --pre-bg: #111114;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 1px 2px rgba(0, 0, 0, 0.4);
+    }
+  }
+  :root[data-theme="dark"] {
+    --ground: #141416;
+    --surface: #1b1b1f;
+    --ink: #ededea;
+    --ink-2: #c3c3c8;
+    --muted: #8f8f97;
+    --line: #2a2a30;
+    --line-strong: #3a3a42;
+    --accent: #3fbf9c;
+    --accent-ink: #0f1a16;
+    --active-bg: #26262c;
+    --k-tutorial: #e8974a;
+    --k-guide: #3fbf9c;
+    --k-reference: #8aa2ff;
+    --k-explanation: #c48cf0;
+    --chip-bg: #26262c;
+    --pre-bg: #111114;
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 1px 2px rgba(0, 0, 0, 0.4);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    padding-inline: 16px;
+    padding-block: 0 96px;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  button { font: inherit; color: inherit; }
+  .mono { font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace; }
+
+  .top {
+    display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap;
+    padding-block: 18px 14px; border-bottom: 1px solid var(--line);
+    max-width: 1280px; margin: 0 auto;
+  }
+  .top h1 { font-size: 15px; font-weight: 600; margin: 0; letter-spacing: -0.01em; }
+  .top .variant-name { color: var(--ink-2); }
+  .top .meta { color: var(--muted); font-size: 12px; margin-left: auto; }
+  .top .meta b { color: var(--ink-2); font-weight: 500; font-variant-numeric: tabular-nums; }
+
+  .frame {
+    display: grid; grid-template-columns: 264px minmax(0, 1fr) 256px; gap: 32px;
+    max-width: 1280px; margin: 0 auto; padding-top: 20px;
+  }
+  @media (max-width: 1000px) { .frame { grid-template-columns: 240px minmax(0, 1fr); } .aside { grid-column: 1 / -1; } }
+  @media (max-width: 720px) { .frame { grid-template-columns: 1fr; } .side { position: static; max-height: none; } }
+
+  .side { position: sticky; top: 0; align-self: start; max-height: 100vh; overflow-y: auto; padding-bottom: 24px; }
+  .sec { margin-bottom: 18px; }
+  .sec-title {
+    font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--muted); padding: 6px 10px 4px;
+  }
+  .grp-title { font-size: 12.5px; font-weight: 600; color: var(--ink-2); padding: 8px 10px 2px; }
+  .row {
+    display: flex; align-items: center; gap: 8px; width: 100%;
+    padding: 5px 10px; border: 0; background: none; border-radius: 6px; text-align: left; cursor: pointer;
+    color: var(--ink-2); line-height: 1.35;
+  }
+  .row:hover { background: var(--active-bg); color: var(--ink); }
+  .row:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .row.active { background: var(--active-bg); color: var(--ink); font-weight: 500; }
+  .row .t { flex: 1; }
+  .dot { width: 6px; height: 6px; border-radius: 50%; flex: none; background: var(--k, var(--muted)); opacity: 0.9; }
+  .row .gen { font-size: 10px; color: var(--muted); }
+  .grp .row { padding-left: 18px; }
+
+  .main { min-width: 0; }
+  .crumbs { color: var(--muted); font-size: 12px; margin-bottom: 8px; }
+  .crumbs span + span::before { content: " / "; color: var(--line-strong); }
+  .page-title { font-size: 26px; font-weight: 600; letter-spacing: -0.02em; margin: 0 0 10px; text-wrap: balance; line-height: 1.2; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+  .chip {
+    font-size: 11.5px; padding: 3px 8px; border-radius: 999px; background: var(--chip-bg); color: var(--ink-2);
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+  .chip.kind { color: var(--ink); }
+  .chip.flag { border: 1px dashed var(--line-strong); background: transparent; }
+  .brief { font-size: 16px; line-height: 1.55; max-width: 62ch; margin: 0 0 22px; color: var(--ink); }
+  .slug { color: var(--muted); font-size: 12.5px; margin-bottom: 26px; }
+  .slug code { color: var(--ink-2); }
+  h3.sub { font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+  .xmap { display: grid; gap: 6px; margin-bottom: 26px; }
+  .xmap div { display: grid; grid-template-columns: 24px 1fr; gap: 10px; align-items: baseline; }
+  .xmap .v { font-weight: 600; color: var(--ink-2); }
+  .xmap .p { color: var(--ink-2); }
+  .xmap .p b { font-weight: 500; color: var(--ink); }
+  .xmap .p.here { color: var(--accent); }
+  .kinds { display: grid; gap: 4px; max-width: 62ch; color: var(--ink-2); }
+  .kinds div { display: grid; grid-template-columns: 14px 1fr; gap: 8px; align-items: baseline; }
+
+  pre.md {
+    background: var(--pre-bg); border: 1px solid var(--line); border-radius: 8px; padding: 16px;
+    font-size: 12.5px; line-height: 1.55; white-space: pre-wrap; word-break: break-word; margin: 0; color: var(--ink-2);
+    user-select: text;
+  }
+
+  .aside { font-size: 13px; color: var(--ink-2); }
+  .aside .card { border-top: 1px solid var(--line); padding-block: 14px; }
+  .aside .card:first-child { border-top: 0; padding-top: 4px; }
+  .thesis { font-size: 14px; color: var(--ink); line-height: 1.5; margin: 0 0 10px; }
+  .pc { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; }
+  .pc li { display: grid; grid-template-columns: 14px 1fr; gap: 8px; }
+  .pc .pl { color: var(--accent); font-weight: 600; }
+  .pc .mi { color: var(--k-tutorial); font-weight: 600; }
+  .tally { display: grid; gap: 5px; }
+  .tally div { display: grid; grid-template-columns: 14px 1fr auto; gap: 8px; align-items: center; font-variant-numeric: tabular-nums; }
+  .tally .bar { height: 4px; border-radius: 2px; background: var(--k, var(--line-strong)); }
+  .tally .n { color: var(--muted); min-width: 2ch; text-align: right; }
+  .tally .lab { display: flex; align-items: center; gap: 8px; }
+  .tally .lab .bar { flex: none; }
+
+  .bar-wrap { position: fixed; left: 0; right: 0; bottom: 18px; display: flex; justify-content: center; pointer-events: none; padding-inline: 16px; }
+  .switch {
+    pointer-events: auto; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: center;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 8px 6px 14px;
+    box-shadow: var(--shadow); max-width: 100%;
+  }
+  .switch .lbl { font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin-right: 4px; }
+  .seg { display: flex; gap: 2px; background: var(--chip-bg); border-radius: 999px; padding: 2px; }
+  .seg button {
+    border: 0; background: transparent; border-radius: 999px; padding: 6px 12px; cursor: pointer; color: var(--ink-2);
+    display: inline-flex; gap: 6px; align-items: baseline;
+  }
+  .seg button b { font-weight: 600; }
+  .seg button small { font-size: 11px; color: var(--muted); }
+  .seg button.on { background: var(--ink); color: var(--ground); }
+  .seg button.on small { color: var(--ground); opacity: 0.8; }
+  .seg button:focus-visible, .tgl:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .tgl {
+    border: 1px solid var(--line-strong); background: transparent; border-radius: 999px; padding: 5px 12px; cursor: pointer; color: var(--ink-2);
+  }
+  .tgl.on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  @media (max-width: 720px) { .seg button small { display: none; } }
+  @media (prefers-reduced-motion: no-preference) { .row, .seg button, .tgl { transition: background-color 120ms ease, color 120ms ease; } }
+</style>
+
+<header class="top">
+  <h1>Builder docs sidebar <span class="variant-name" id="variantName"></span></h1>
+  <div class="meta" id="meta"></div>
+</header>
+
+<div class="frame">
+  <nav class="side" id="side" aria-label="Docs sidebar"></nav>
+  <main class="main" id="main"></main>
+  <aside class="aside" id="aside"></aside>
+</div>
+
+<div class="bar-wrap">
+  <div class="switch" role="group" aria-label="Prototype controls">
+    <span class="lbl">Prototype</span>
+    <div class="seg" id="seg"></div>
+    <button class="tgl" id="mdToggle" type="button" aria-pressed="false">Outline as Markdown</button>
+  </div>
+</div>
+
+<script>
+/* Three sidebar structures over one page inventory, switchable via ?variant=A|B|C. Throwaway prototype. */
+const DATA = /*DATA*/;
+
+const byId = Object.fromEntries(DATA.pages.map(p => [p.id, p]));
+const state = { variant: "A", page: null, md: false };
+
+function readState() {
+  const u = new URL(location.href);
+  const v = u.searchParams.get("variant");
+  let stored = null;
+  try { stored = localStorage.getItem("sidebar-proto-variant"); } catch (e) {}
+  state.variant = DATA.variants[v] ? v : (DATA.variants[stored] ? stored : "A");
+  const p = u.searchParams.get("page");
+  state.page = byId[p] ? p : DATA.pages[0].id;
+  state.md = u.searchParams.get("view") === "md";
+}
+function writeState() {
+  const u = new URL(location.href);
+  u.searchParams.set("variant", state.variant);
+  u.searchParams.set("page", state.page);
+  if (state.md) u.searchParams.set("view", "md"); else u.searchParams.delete("view");
+  history.replaceState(null, "", u);
+  try { localStorage.setItem("sidebar-proto-variant", state.variant); } catch (e) {}
+}
+
+function flatten(variant) {
+  const out = [];
+  for (const s of variant.sections) {
+    if (s.pages) s.pages.forEach(id => out.push({ id, section: s.title, group: null }));
+    if (s.groups) s.groups.forEach(g => g.pages.forEach(id => out.push({ id, section: s.title, group: g.title })));
+  }
+  return out;
+}
+function locate(variantKey, id) {
+  return flatten(DATA.variants[variantKey]).find(x => x.id === id);
+}
+function esc(s) { return s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function kindVar(k) { return `--k: var(--k-${k})`; }
+
+function renderSide() {
+  const v = DATA.variants[state.variant];
+  const row = id => {
+    const p = byId[id];
+    const gen = p.flags.includes("generated") ? `<span class="gen mono">gen</span>` : "";
+    return `<button class="row${id === state.page ? " active" : ""}" data-id="${id}" type="button"><span class="t">${esc(p.title)}</span>${gen}<span class="dot" style="${kindVar(p.kind)}"></span></button>`;
+  };
+  let html = "";
+  for (const s of v.sections) {
+    html += `<div class="sec"><div class="sec-title">${esc(s.title)}</div>`;
+    if (s.pages) html += s.pages.map(row).join("");
+    if (s.groups) for (const g of s.groups) html += `<div class="grp"><div class="grp-title">${esc(g.title)}</div>${g.pages.map(row).join("")}</div>`;
+    html += `</div>`;
+  }
+  const side = document.getElementById("side");
+  side.innerHTML = html;
+  side.querySelectorAll(".row").forEach(b => b.addEventListener("click", () => { state.page = b.dataset.id; state.md = false; writeState(); render(); }));
+}
+
+function renderMain() {
+  const main = document.getElementById("main");
+  if (state.md) { main.innerHTML = `<h3 class="sub">Variant ${state.variant} as Markdown, select and copy</h3><pre class="md">${esc(markdown(state.variant))}</pre>`; return; }
+  const p = byId[state.page];
+  const loc = locate(state.variant, p.id);
+  const crumbs = [loc.section, loc.group, p.title].filter(Boolean).map(esc).map(c => `<span>${c}</span>`).join("");
+  const chips = [
+    `<span class="chip kind"><span class="dot" style="${kindVar(p.kind)}"></span>${p.kind}</span>`,
+    `<span class="chip">${esc(DATA.audiences[p.audience])}</span>`,
+    ...p.flags.map(f => `<span class="chip flag mono">${f}</span>`)
+  ].join("");
+  const xmap = Object.keys(DATA.variants).map(k => {
+    const l = locate(k, p.id);
+    const path = [l.section, l.group].filter(Boolean).join(" / ");
+    return `<div><span class="v mono">${k}</span><span class="p${k === state.variant ? " here" : ""}"><b>${esc(path)}</b> <span style="color:var(--muted)">${esc(DATA.variants[k].name)}</span></span></div>`;
+  }).join("");
+  const kinds = Object.entries(DATA.kinds).map(([k, d]) => `<div><span class="dot" style="${kindVar(k)}"></span><span>${esc(d)}</span></div>`).join("");
+  main.innerHTML = `
+    <div class="crumbs">${crumbs}</div>
+    <h2 class="page-title">${esc(p.title)}</h2>
+    <div class="chips">${chips}</div>
+    <p class="brief">${esc(p.brief)}</p>
+    <div class="slug">URL <code class="mono">/builder/${p.id}</code></div>
+    <h3 class="sub">Where this page sits in each variant</h3>
+    <div class="xmap">${xmap}</div>
+    <h3 class="sub">Page kinds</h3>
+    <div class="kinds">${kinds}</div>`;
+}
+
+function renderAside() {
+  const v = DATA.variants[state.variant];
+  const ids = flatten(v).map(x => x.id);
+  const tallyKind = Object.keys(DATA.kinds).map(k => [k, ids.filter(id => byId[id].kind === k).length]);
+  const tallyAud = Object.keys(DATA.audiences).map(a => [a, ids.filter(id => byId[id].audience === a).length]);
+  const max = Math.max(...tallyKind.map(x => x[1]), ...tallyAud.map(x => x[1]));
+  const bar = (n, k) => `<span class="bar" style="width:${Math.max(6, Math.round(90 * n / max))}px;${k ? kindVar(k) : ""}"></span>`;
+  const rows = (arr, labels, kinded) => arr.map(([k, n]) => `<div><span class="dot" style="${kinded ? kindVar(k) : "--k: var(--line-strong)"}"></span><span class="lab">${esc(labels[k].split(".")[0])} ${bar(n, kinded ? k : null)}</span><span class="n">${n}</span></div>`).join("");
+  document.getElementById("aside").innerHTML = `
+    <div class="card"><h3 class="sub">Variant ${state.variant}: ${esc(v.name)}</h3><p class="thesis">${esc(v.thesis)}</p>
+      <ul class="pc">${v.pros.map(x => `<li><span class="pl">+</span><span>${esc(x)}</span></li>`).join("")}${v.cons.map(x => `<li><span class="mi">–</span><span>${esc(x)}</span></li>`).join("")}</ul></div>
+    <div class="card"><h3 class="sub">Pages by kind</h3><div class="tally">${rows(tallyKind, DATA.kinds, true)}</div></div>
+    <div class="card"><h3 class="sub">Pages by reader</h3><div class="tally">${rows(tallyAud, DATA.audiences, false)}</div></div>
+    <div class="card"><h3 class="sub">Legend</h3><div>Dot colour is the page kind. <span class="mono">gen</span> marks a page generated from code. Dashed chips are flags: keep-url, generated, verify.</div></div>`;
+}
+
+function renderTop() {
+  const v = DATA.variants[state.variant];
+  const ids = flatten(v).map(x => x.id);
+  document.getElementById("variantName").textContent = `· ${v.name}`;
+  document.getElementById("meta").innerHTML = `<b>${ids.length}</b> pages · <b>${v.sections.length}</b> sections · today's docs have <b>4</b> pages`;
+  const seg = document.getElementById("seg");
+  seg.innerHTML = Object.entries(DATA.variants).map(([k, vv]) => `<button type="button" data-v="${k}" class="${k === state.variant ? "on" : ""}" aria-pressed="${k === state.variant}"><b>${k}</b><small>${esc(vv.name)}</small></button>`).join("");
+  seg.querySelectorAll("button").forEach(b => b.addEventListener("click", () => { state.variant = b.dataset.v; writeState(); render(); }));
+  const t = document.getElementById("mdToggle");
+  t.classList.toggle("on", state.md); t.setAttribute("aria-pressed", String(state.md));
+}
+
+function markdown(key) {
+  const v = DATA.variants[key];
+  const line = id => { const p = byId[id]; const f = p.flags.length ? ` [${p.flags.join(", ")}]` : ""; return `- **${p.title}** (${p.kind}, ${p.audience})${f}: ${p.brief}`; };
+  let out = `# Variant ${key}: ${v.name}\n\n${v.thesis}\n`;
+  for (const s of v.sections) {
+    out += `\n## ${s.title}\n`;
+    if (s.pages) out += s.pages.map(line).join("\n") + "\n";
+    if (s.groups) for (const g of s.groups) out += `\n### ${g.title}\n` + g.pages.map(line).join("\n") + "\n";
+  }
+  return out;
+}
+
+function render() { renderTop(); renderSide(); renderMain(); renderAside(); }
+document.getElementById("mdToggle").addEventListener("click", () => { state.md = !state.md; writeState(); render(); });
+readState(); writeState(); render();
+</script>

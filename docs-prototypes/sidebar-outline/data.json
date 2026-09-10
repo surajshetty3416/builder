@@ -1,0 +1,167 @@
+{
+  "kinds": {
+    "tutorial": "Tutorial. A guided build the reader follows start to finish.",
+    "guide": "Guide. One task, done the way the product intends.",
+    "reference": "Reference. Every option, terse, generated from code where marked.",
+    "explanation": "Explanation. The model behind a feature, no steps."
+  },
+  "audiences": { "builder": "Site builders", "developer": "Developer users", "admin": "Self-hosters and admins" },
+  "pages": [
+    { "id": "intro", "title": "Introduction", "kind": "explanation", "audience": "builder", "flags": ["keep-url"], "brief": "What Builder is, who it is for, and how these docs are laid out. Keeps the /builder/introduction URL." },
+    { "id": "install", "title": "Install and set up", "kind": "guide", "audience": "admin", "flags": [], "brief": "Frappe Cloud signup versus self-host, first login, and where Builder appears in the desk. Hosting detail stays a pointer." },
+    { "id": "tour", "title": "A tour of the editor", "kind": "explanation", "audience": "builder", "flags": [], "brief": "Dashboard, canvas, toolbar, left panel tabs, properties panel, settings. One annotated screenshot per area." },
+    { "id": "first-site", "title": "Build your first site", "kind": "tutorial", "audience": "builder", "flags": [], "brief": "Twenty minutes from a template to a published page: edit text, swap an image, restyle a button, check mobile, publish." },
+
+    { "id": "dashboard", "title": "The dashboard", "kind": "guide", "audience": "builder", "flags": [], "brief": "Page list, search and sort, page cards, duplicate, move, delete, and the difference between a draft and a published page." },
+    { "id": "folders", "title": "Organise pages with folders", "kind": "guide", "audience": "builder", "flags": [], "brief": "Create folders, move pages, and what a standard folder means." },
+    { "id": "templates", "title": "Start from a template", "kind": "guide", "audience": "builder", "flags": [], "brief": "Browse template groups, preview, create a page from a template, and import a whole group." },
+    { "id": "page-settings", "title": "Page settings", "kind": "reference", "audience": "builder", "flags": [], "brief": "Every field on the page General tab: title, route, protected page, standard page, homepage, dynamic route syntax." },
+    { "id": "meta-seo", "title": "Meta and SEO", "kind": "guide", "audience": "builder", "flags": [], "brief": "Title, description, meta image, canonical URL, and per-page indexing. What search engines and link previews read." },
+    { "id": "preview-publish", "title": "Preview and publish", "kind": "guide", "audience": "builder", "flags": [], "brief": "Preview in a new tab, publish, unpublish, and exactly what changes on the live site when you publish." },
+    { "id": "snapshots", "title": "Snapshots and version history", "kind": "guide", "audience": "builder", "flags": [], "brief": "Save a named snapshot, compare, restore, and how Bob's revert uses snapshots." },
+
+    { "id": "canvas", "title": "Working on the canvas", "kind": "guide", "audience": "builder", "flags": [], "brief": "Select, marquee select, pan, zoom, snap guides, breakpoint switching, and the canvas dark-mode toggle." },
+    { "id": "adding-blocks", "title": "Adding blocks", "kind": "guide", "audience": "builder", "flags": [], "brief": "Drag from the Blocks panel, draw with the container, text and image tools, paste, and the search-blocks shortcut." },
+    { "id": "block-types", "title": "Block types", "kind": "reference", "audience": "builder", "flags": [], "brief": "Container, Text, Image, Video, Button, Link, HTML, Input and Form, Repeater, and what each one's options section adds." },
+    { "id": "arranging", "title": "Arranging and nesting blocks", "kind": "guide", "audience": "builder", "flags": [], "brief": "Drag to reorder, drop into a container, wrap in a container, and how flex versus grid parents change the drop rules." },
+    { "id": "layers", "title": "The Layers panel", "kind": "reference", "audience": "builder", "flags": [], "brief": "Tree view, expand and collapse all, rename, hide, lock, and selecting containers you cannot click on the canvas." },
+    { "id": "block-templates", "title": "Block templates", "kind": "guide", "audience": "builder", "flags": [], "brief": "The shipped templates (hero, navbar, footer, forms, testimonial, grids) and saving your own selection as a template." },
+    { "id": "command-palette", "title": "Command palette", "kind": "reference", "audience": "builder", "flags": ["generated"], "brief": "Every command with its description, generated from the command registry." },
+    { "id": "shortcuts", "title": "Keyboard shortcuts", "kind": "reference", "audience": "builder", "flags": ["generated"], "brief": "The full shortcut table, generated from the command registry, matching the in-app shortcuts modal." },
+
+    { "id": "properties-panel", "title": "How the properties panel works", "kind": "explanation", "audience": "builder", "flags": [], "brief": "Sections, the property search, breakpoint overrides, state overrides, inherited values, and what a reset does." },
+    { "id": "layout-spacing", "title": "Layout and spacing", "kind": "guide", "audience": "builder", "flags": [], "brief": "Flex and grid, direction, wrap, alignment, gap, padding and margin, with the spacing handles on the canvas." },
+    { "id": "typography", "title": "Typography", "kind": "guide", "audience": "builder", "flags": [], "brief": "Font family, uploaded fonts, size, weight, line height, letter spacing, alignment, and text as a design token." },
+    { "id": "style", "title": "Backgrounds, borders and shadows", "kind": "guide", "audience": "builder", "flags": [], "brief": "Fills, gradients, images as backgrounds, border, radius, shadow, opacity, overflow." },
+    { "id": "dimension-position", "title": "Size and position", "kind": "guide", "audience": "builder", "flags": [], "brief": "Width and height, min and max, aspect ratio, position modes, offsets, z-index, sticky headers." },
+    { "id": "states-transitions", "title": "Hover, focus and transitions", "kind": "guide", "audience": "builder", "flags": [], "brief": "Style a block per interaction state without CSS, and animate the change with the Transition section." },
+    { "id": "responsive", "title": "Responsive design", "kind": "guide", "audience": "builder", "flags": [], "brief": "Desktop, tablet and mobile breakpoints, per-breakpoint overrides, hiding blocks per device, testing each view." },
+    { "id": "dark-mode", "title": "Light and dark mode", "kind": "guide", "audience": "builder", "flags": [], "brief": "Automatic system detection, the manual switch, per-token dark values, and the theme switcher block template." },
+    { "id": "design-tokens", "title": "Design tokens", "kind": "guide", "audience": "builder", "flags": [], "brief": "Colour, font and dimension tokens with light and dark values, the token manager, and retheming a site by editing tokens." },
+    { "id": "assets", "title": "Images, video and assets", "kind": "guide", "audience": "builder", "flags": [], "brief": "The Assets panel, uploads, remote import, automatic WebP, image and video options, lazy loading." },
+    { "id": "custom-css", "title": "Custom CSS and attributes", "kind": "guide", "audience": "developer", "flags": [], "brief": "More styles, raw CSS properties, class names, custom attributes, accessibility attributes." },
+    { "id": "property-reference", "title": "Property reference", "kind": "reference", "audience": "builder", "flags": ["generated"], "brief": "Every properties-panel section and control, generated from the section definitions in code." },
+
+    { "id": "dynamic-data-intro", "title": "Dynamic content, explained", "kind": "explanation", "audience": "developer", "flags": [], "brief": "How data scripts, data keys, repeaters and dynamic routes fit together to make a page render from your database." },
+    { "id": "data-script", "title": "Data script", "kind": "guide", "audience": "developer", "flags": ["keep-url"], "brief": "Fetch from doctypes, dynamic routes, other sites and external APIs, process, redirect, and pass data to the browser. Keeps the /builder/data-script URL." },
+    { "id": "data-keys", "title": "Binding blocks to data", "kind": "guide", "audience": "developer", "flags": [], "brief": "The Data key section, binding text, attributes and styles to page data or query parameters, visibility conditions." },
+    { "id": "repeaters", "title": "Repeating content", "kind": "guide", "audience": "developer", "flags": [], "brief": "The Repeater block and Collection options: render a list from data, style the item once." },
+    { "id": "dynamic-routes", "title": "Dynamic routes", "kind": "guide", "audience": "developer", "flags": [], "brief": "Routes like /blog/:slug, reading the parameter in a data script, and building a list page plus a detail page." },
+    { "id": "forms", "title": "Forms and inputs", "kind": "guide", "audience": "developer", "flags": ["verify"], "brief": "Form and input blocks, submitting to a doctype, validation and success states. Verify against the form-support branch before writing." },
+    { "id": "protected-pages", "title": "Protected pages and login", "kind": "guide", "audience": "developer", "flags": [], "brief": "Require login, redirect guests from a data script, and show different content per role." },
+    { "id": "data-script-api", "title": "Data script API", "kind": "reference", "audience": "developer", "flags": ["generated"], "brief": "The allowed modules, helpers and variables inside a data script, generated from the sandbox whitelist." },
+
+    { "id": "components-intro", "title": "Components, explained", "kind": "explanation", "audience": "builder", "flags": [], "brief": "What a component is, instances versus the source, versions, and when to use one instead of a block template." },
+    { "id": "create-component", "title": "Create and reuse a component", "kind": "guide", "audience": "builder", "flags": [], "brief": "Convert a selection, edit the source, sync instances, detach, and version history." },
+    { "id": "component-props", "title": "Component props", "kind": "guide", "audience": "developer", "flags": [], "brief": "Typed props (text, number, boolean, colour, image, select, object, list), per-instance values, binding a prop to a block." },
+    { "id": "component-scripts", "title": "Component scripts and scoped CSS", "kind": "guide", "audience": "developer", "flags": [], "brief": "A client script that runs per instance, reading props, and CSS scoped to the component." },
+    { "id": "component-data", "title": "Components with their own data", "kind": "guide", "audience": "developer", "flags": [], "brief": "A data script on a component, repeaters inside it, and headless embedding in a page." },
+
+    { "id": "scripting-overview", "title": "Scripting, explained", "kind": "explanation", "audience": "developer", "flags": [], "brief": "Global code, page code, block client scripts and data scripts: where each runs, in what order, and what it can reach." },
+    { "id": "client-scripts", "title": "Page scripts and styles", "kind": "guide", "audience": "developer", "flags": [], "brief": "The Code panel, page-level JavaScript and CSS, ordering, and the public URLs they publish to." },
+    { "id": "global-code", "title": "Global scripts and styles", "kind": "guide", "audience": "developer", "flags": [], "brief": "Site-wide JavaScript and CSS from Settings, and when to prefer a token or a component instead." },
+    { "id": "html-embed", "title": "HTML blocks and embeds", "kind": "guide", "audience": "developer", "flags": [], "brief": "Raw HTML, third-party embeds, YouTube and video templates, sanitising rules, inline styles that must use var()." },
+    { "id": "external-editor", "title": "External editor", "kind": "guide", "audience": "developer", "flags": ["keep-url"], "brief": "Edit scripts in VS Code or a fork through the Frappe Script Editor extension. Existing page, folded in." },
+    { "id": "client-script-api", "title": "Client script API", "kind": "reference", "audience": "developer", "flags": ["generated"], "brief": "window.page_data, element and props access, helpers available to page and component scripts." },
+    { "id": "standard-pages", "title": "Standard pages in your app", "kind": "guide", "audience": "developer", "flags": [], "brief": "Mark a page standard, export it into an app, keep it in sync, and ship pages with an app install." },
+
+    { "id": "site-settings", "title": "Site settings", "kind": "reference", "audience": "admin", "flags": [], "brief": "General: favicon, homepage, language, auto WebP, auto dark mode, view tracking, landing page." },
+    { "id": "domains", "title": "Custom domains", "kind": "guide", "audience": "admin", "flags": [], "brief": "Add a domain on Frappe Cloud, DNS records, verification status, and primary domain." },
+    { "id": "redirects", "title": "Redirects", "kind": "guide", "audience": "admin", "flags": [], "brief": "Source and target, status codes, forwarding query parameters, and migrating old URLs." },
+    { "id": "robots-indexing", "title": "Robots and indexing", "kind": "guide", "audience": "admin", "flags": [], "brief": "robots.txt, disable indexing per site or page, and what a protected page tells crawlers." },
+    { "id": "users-invitations", "title": "Users and invitations", "kind": "guide", "audience": "admin", "flags": [], "brief": "Invite a collaborator, roles Builder needs, pending invitations, and read-only sites." },
+    { "id": "analytics", "title": "Analytics", "kind": "guide", "audience": "builder", "flags": [], "brief": "Enable view tracking, page views, unique visitors, top referrers, top clicks and click-through rate, per page and overall." },
+    { "id": "developer-settings", "title": "Developer settings", "kind": "reference", "audience": "developer", "flags": [], "brief": "External editor access, click emulation, and other switches on the Developer tab." },
+    { "id": "collaboration", "title": "Working with others", "kind": "guide", "audience": "builder", "flags": ["verify"], "brief": "Who else is on the page, following a build, and the read-only notice. Verify the collaboration surface is stable before writing." },
+
+    { "id": "bob-intro", "title": "Meet Bob", "kind": "explanation", "audience": "builder", "flags": ["verify"], "brief": "What Bob can build and edit, how it grounds itself in your site, what it reads with your permissions, and what it asks before doing. Verify against convergence." },
+    { "id": "bob-setup", "title": "Set up an AI provider", "kind": "guide", "audience": "admin", "flags": [], "brief": "Providers and models, API keys, the setup wizard, ChatGPT sign-in, testing a key." },
+    { "id": "bob-build", "title": "Build a page with Bob", "kind": "tutorial", "audience": "builder", "flags": ["verify"], "brief": "Write a prompt, improve it, watch the build, keep a partial result, cancel, and review the result on the canvas." },
+    { "id": "bob-edit", "title": "Edit and extend with Bob", "kind": "guide", "audience": "builder", "flags": ["verify"], "brief": "Change an existing page, match the site's style, reuse components and tokens, add related pages and dynamic routes, wire forms and data." },
+    { "id": "bob-approvals", "title": "Approvals, sessions and revert", "kind": "guide", "audience": "builder", "flags": ["verify"], "brief": "Confirm sensitive changes, switch and delete sessions, revert to any message, and what Bob remembers." },
+    { "id": "bob-limits", "title": "What Bob will not do", "kind": "explanation", "audience": "builder", "flags": ["verify"], "brief": "Boundaries, known limits, and how to phrase requests it handles well." },
+
+    { "id": "troubleshooting", "title": "Troubleshooting", "kind": "guide", "audience": "developer", "flags": [], "brief": "Data script attribute errors, build failures on install, the missing Request Access button, pages that will not publish." },
+    { "id": "learning-resources", "title": "Videos and learning resources", "kind": "guide", "audience": "builder", "flags": ["keep-url"], "brief": "Crash course, streams, talks, the Figma plugin, community links. Existing page, re-curated." },
+    { "id": "glossary", "title": "Glossary", "kind": "reference", "audience": "builder", "flags": [], "brief": "Every term used in these docs, one line each, cross-linked." }
+  ],
+  "variants": {
+    "A": {
+      "name": "By kind of help",
+      "thesis": "Top level is the kind of help you need. Guides are grouped by feature underneath.",
+      "pros": ["Reader always knows whether they are in a task page or a lookup page", "Reference stays clean and generatable"],
+      "cons": ["A feature's pages are split across Guides, Concepts and Reference", "Newcomers must already know the vocabulary to pick a group"],
+      "sections": [
+        { "title": "Getting started", "pages": ["intro", "install", "tour", "first-site"] },
+        { "title": "Guides", "groups": [
+          { "title": "Pages", "pages": ["dashboard", "folders", "templates", "meta-seo", "preview-publish", "snapshots"] },
+          { "title": "Canvas and blocks", "pages": ["canvas", "adding-blocks", "arranging", "block-templates"] },
+          { "title": "Styling", "pages": ["layout-spacing", "typography", "style", "dimension-position", "states-transitions", "responsive", "dark-mode", "design-tokens", "assets", "custom-css"] },
+          { "title": "Dynamic content", "pages": ["data-script", "data-keys", "repeaters", "dynamic-routes", "forms", "protected-pages"] },
+          { "title": "Components", "pages": ["create-component", "component-props", "component-scripts", "component-data"] },
+          { "title": "Code", "pages": ["client-scripts", "global-code", "html-embed", "external-editor", "standard-pages"] },
+          { "title": "Site", "pages": ["domains", "redirects", "robots-indexing", "users-invitations", "analytics", "collaboration"] }
+        ] },
+        { "title": "Bob", "pages": ["bob-intro", "bob-setup", "bob-build", "bob-edit", "bob-approvals", "bob-limits"] },
+        { "title": "Concepts", "pages": ["properties-panel", "dynamic-data-intro", "components-intro", "scripting-overview"] },
+        { "title": "Reference", "pages": ["block-types", "layers", "property-reference", "shortcuts", "command-palette", "page-settings", "site-settings", "developer-settings", "data-script-api", "client-script-api", "glossary"] },
+        { "title": "Help", "pages": ["troubleshooting", "learning-resources"] }
+      ]
+    },
+    "B": {
+      "name": "By journey",
+      "thesis": "Top level follows the order a site gets made: start, build, design, add content, reuse, extend, publish. Reference is the tail.",
+      "pros": ["Reads like a course; a newcomer can go top to bottom", "Each section mixes the explainer, the guides and the reference for one stage"],
+      "cons": ["Reference pages are scattered, so lookups take a search", "Sections get long once every feature lands"],
+      "sections": [
+        { "title": "Start", "pages": ["intro", "install", "tour", "first-site", "templates"] },
+        { "title": "Build the page", "pages": ["dashboard", "folders", "canvas", "adding-blocks", "block-types", "arranging", "layers", "block-templates", "snapshots"] },
+        { "title": "Design", "pages": ["properties-panel", "layout-spacing", "typography", "style", "dimension-position", "states-transitions", "responsive", "dark-mode", "design-tokens", "assets", "custom-css"] },
+        { "title": "Add content and data", "pages": ["dynamic-data-intro", "data-script", "data-keys", "repeaters", "dynamic-routes", "forms", "protected-pages"] },
+        { "title": "Reuse", "pages": ["components-intro", "create-component", "component-props", "component-scripts", "component-data"] },
+        { "title": "Extend with code", "pages": ["scripting-overview", "client-scripts", "global-code", "html-embed", "external-editor", "standard-pages"] },
+        { "title": "Publish and grow", "pages": ["preview-publish", "page-settings", "meta-seo", "robots-indexing", "redirects", "domains", "analytics", "users-invitations", "collaboration"] },
+        { "title": "Bob", "pages": ["bob-intro", "bob-setup", "bob-build", "bob-edit", "bob-approvals", "bob-limits"] },
+        { "title": "Reference", "pages": ["property-reference", "shortcuts", "command-palette", "site-settings", "developer-settings", "data-script-api", "client-script-api", "glossary", "troubleshooting", "learning-resources"] }
+      ]
+    },
+    "C": {
+      "name": "By surface",
+      "thesis": "Top level mirrors the product: one section per panel or screen. You find the page for the thing you are looking at.",
+      "pros": ["Maps one to one onto in-product help links", "Nothing is ever hard to place; every feature lives on a surface"],
+      "cons": ["Tasks that cross panels (a data-driven page) have no home", "Reads like a manual, not like learning"],
+      "sections": [
+        { "title": "Overview", "pages": ["intro", "install", "tour", "first-site"] },
+        { "title": "Dashboard", "pages": ["dashboard", "folders", "templates", "snapshots"] },
+        { "title": "Canvas and toolbar", "pages": ["canvas", "adding-blocks", "arranging", "preview-publish", "responsive", "dark-mode", "collaboration", "command-palette", "shortcuts"] },
+        { "title": "Blocks panel", "pages": ["block-types", "block-templates", "components-intro", "create-component", "component-props"] },
+        { "title": "Layers panel", "pages": ["layers"] },
+        { "title": "Assets panel", "pages": ["assets"] },
+        { "title": "Code panel", "pages": ["scripting-overview", "client-scripts", "html-embed", "external-editor", "component-scripts", "client-script-api"] },
+        { "title": "Properties panel", "pages": ["properties-panel", "layout-spacing", "typography", "style", "dimension-position", "states-transitions", "design-tokens", "custom-css", "data-keys", "repeaters", "component-data", "property-reference"] },
+        { "title": "Page settings", "pages": ["page-settings", "meta-seo", "dynamic-data-intro", "data-script", "dynamic-routes", "forms", "protected-pages", "data-script-api", "standard-pages"] },
+        { "title": "Site settings", "pages": ["site-settings", "global-code", "users-invitations", "redirects", "robots-indexing", "domains", "analytics", "developer-settings"] },
+        { "title": "Bob", "pages": ["bob-intro", "bob-setup", "bob-build", "bob-edit", "bob-approvals", "bob-limits"] },
+        { "title": "Help", "pages": ["troubleshooting", "learning-resources", "glossary"] }
+      ]
+    },
+    "D": {
+      "name": "By feature",
+      "thesis": "Top level is the feature area. Inside each one, the explainer comes first, then the guides, then that feature's reference. Framer's developer docs use this shape.",
+      "pros": ["Everything about one feature is on one screen of the sidebar", "Each section can ship complete on its own, so writing can go feature by feature"],
+      "cons": ["No single Reference section to scan, so lookups go through the feature", "Big features (styling) make long sections"],
+      "sections": [
+        { "title": "Getting started", "pages": ["intro", "install", "tour", "first-site", "learning-resources"] },
+        { "title": "Pages and publishing", "pages": ["dashboard", "folders", "templates", "snapshots", "preview-publish", "page-settings", "meta-seo"] },
+        { "title": "Canvas and blocks", "pages": ["canvas", "adding-blocks", "arranging", "block-templates", "block-types", "layers", "shortcuts", "command-palette"] },
+        { "title": "Styling", "pages": ["properties-panel", "layout-spacing", "typography", "style", "dimension-position", "states-transitions", "responsive", "dark-mode", "design-tokens", "assets", "custom-css", "property-reference"] },
+        { "title": "Dynamic content", "pages": ["dynamic-data-intro", "data-script", "data-keys", "repeaters", "dynamic-routes", "forms", "protected-pages", "data-script-api"] },
+        { "title": "Components", "pages": ["components-intro", "create-component", "component-props", "component-scripts", "component-data"] },
+        { "title": "Code", "pages": ["scripting-overview", "client-scripts", "global-code", "html-embed", "external-editor", "standard-pages", "client-script-api", "developer-settings"] },
+        { "title": "Site", "pages": ["site-settings", "domains", "redirects", "robots-indexing", "users-invitations", "analytics", "collaboration"] },
+        { "title": "Bob", "pages": ["bob-intro", "bob-setup", "bob-build", "bob-edit", "bob-approvals", "bob-limits"] },
+        { "title": "Help", "pages": ["troubleshooting", "glossary"] }
+      ]
+    }
+  }
+}
