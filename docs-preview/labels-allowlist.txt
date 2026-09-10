@@ -129,3 +129,15 @@ Frappe Script Editor
 Add Site
 API Key
 API Secret
+
+# Users pane headings built from placeholders in
+# frontend/src/components/Settings/GlobalUsers.vue: __("Pending Invites ({0})")
+# and __("Members ({0})"), so no literal matches the count-free heading.
+Pending Invites
+Members
+# Static label attribute of the Robots pane editor, PageRobots.vue:15
+# (label="robot.txt", lowercase and singular in the product).
+robot.txt
+# Bare text nodes in frontend/src/components/Settings/AIModelList.vue:5,12
+Models
+Add model
