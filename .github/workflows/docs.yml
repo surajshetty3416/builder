@@ -1,0 +1,35 @@
+name: Docs
+
+on:
+  pull_request:
+    paths:
+      - 'docs/**'
+      - 'docs-preview/**'
+  push:
+    paths:
+      - 'docs/**'
+      - 'docs-preview/**'
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: 'Docs checks'
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Check docs pages
+        run: python3 docs-preview/check.py
+
+      - name: Check generated reference pages
+        run: |
+          if [ -f docs-preview/generate_reference.py ]; then
+            python3 docs-preview/generate_reference.py --check
+          fi

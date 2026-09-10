@@ -1,0 +1,66 @@
+# Bold text in written docs pages that the product renders but this script
+# cannot extract from frontend/src or the doctype JSON. One label per line,
+# blank lines and '#' comments ignored. Verify a new entry against the code
+# or the calibration pages (docs/getting-started/) before adding it.
+
+# Frappe framework identity, not a Builder frontend string (builder/hooks.py,
+# builder/api.py list the Website Manager role; Administrator is the
+# well-known default Frappe user, shown as an owner fallback in
+# frontend/src/components/VersionHistory.vue and stores/componentStore.ts).
+Administrator
+Website Manager
+
+# The Container draw tool: the product renders it as "Container (c)"
+# (frontend/src/components/ToolbarItems/ModeSwitcher.vue) or as a block
+# template name (frontend/src/utils/blockTemplate.ts), never as the bare
+# word the doc bolds.
+Container
+
+# The heading-level toolbar shown while editing text renders three separate
+# elements, <code>H1</code>, <code>H2</code>, <code>H3</code>
+# (frontend/src/components/TextBlockBubbleMenu.vue), not one literal string.
+H1 H2 H3
+
+# Fixture content on the docs.localhost site (the Fronds template group),
+# verified against docs-preview/shots/getting_started.py and
+# docs-preview/fixtures.py, not strings in this repo's frontend code.
+Fronds
+Landing
+Bring something growing home
+Browse the collection
+
+# Template catalog category chips: frontend/src/components/Templates/
+# TemplateGallery.vue renders category names from the template catalog's
+# data (group.categories) at runtime, so the literal chip text lives in the
+# catalog, not in this repo.
+Editorial
+Fashion
+Local business
+Marketing
+Portfolio
+Technology
+
+# The template count button is built from a placeholder in code:
+# frontend/src/components/Templates/TemplateGallery.vue renders
+# __("Use all {0} pages", [count]), so no literal string matches any one
+# template group's page count.
+Use all N pages
+
+# Product/brand names and reader-category headings used as bold lead-ins in
+# prose (install options, audience list, feature list). These are not
+# strings the Builder UI renders; they are the writer's own emphasis,
+# verified against docs/getting-started/introduction.md and install.md.
+Frappe Cloud
+Self-hosting
+A development bench
+Site builders
+Developers
+Admins
+A Figma-like editor.
+Responsive by design.
+Light and dark mode.
+A built-in CMS.
+Components and design tokens.
+Bob, the AI site builder.
+One-click publishing.
+Fast pages.
