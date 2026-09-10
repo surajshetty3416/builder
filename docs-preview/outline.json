@@ -1,0 +1,719 @@
+{
+  "kinds": {
+    "tutorial": "Tutorial. A guided build the reader follows start to finish.",
+    "guide": "Guide. One task, done the way the product intends.",
+    "reference": "Reference. Every option, terse, generated from code where marked.",
+    "explanation": "Explanation. The model behind a feature, no steps."
+  },
+  "audiences": {
+    "builder": "Site builders",
+    "developer": "Developer users",
+    "admin": "Self-hosters and admins"
+  },
+  "sections": [
+    {
+      "title": "Getting started",
+      "dir": "getting-started",
+      "pages": [
+        {
+          "id": "intro",
+          "slug": "introduction",
+          "title": "Introduction",
+          "kind": "explanation",
+          "audience": "builder",
+          "flags": [
+            "keep-url"
+          ],
+          "brief": "What Builder is, who it is for, and how these docs are laid out. Keeps the /builder/introduction URL."
+        },
+        {
+          "id": "install",
+          "slug": "install",
+          "title": "Install and set up",
+          "kind": "guide",
+          "audience": "admin",
+          "flags": [],
+          "brief": "Frappe Cloud signup versus self-host, first login, and where Builder appears in the desk. Hosting detail stays a pointer."
+        },
+        {
+          "id": "tour",
+          "slug": "editor-tour",
+          "title": "A tour of the editor",
+          "kind": "explanation",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Dashboard, canvas, toolbar, left panel tabs, properties panel, settings. One annotated screenshot per area."
+        },
+        {
+          "id": "first-site",
+          "slug": "first-site",
+          "title": "Build your first site",
+          "kind": "tutorial",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Twenty minutes from a template to a published page: edit text, swap an image, restyle a button, check mobile, publish."
+        },
+        {
+          "id": "templates",
+          "slug": "templates",
+          "title": "Start from a template",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Browse template groups, preview, create a page from a template, and import a whole group."
+        },
+        {
+          "id": "learning-resources",
+          "slug": "learning-resources",
+          "title": "Videos and learning resources",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [
+            "keep-url"
+          ],
+          "brief": "Crash course, streams, talks, the Figma plugin, community links. Existing page, re-curated."
+        }
+      ]
+    },
+    {
+      "title": "Pages and publishing",
+      "dir": "pages-and-publishing",
+      "pages": [
+        {
+          "id": "dashboard",
+          "slug": "dashboard",
+          "title": "The dashboard",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Page list, search and sort, page cards, duplicate, move, delete, and the difference between a draft and a published page."
+        },
+        {
+          "id": "folders",
+          "slug": "folders",
+          "title": "Organise pages with folders",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Create folders, move pages, and what a standard folder means."
+        },
+        {
+          "id": "snapshots",
+          "slug": "snapshots",
+          "title": "Snapshots and version history",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Save a named snapshot, compare, restore, and how Bob's revert uses snapshots."
+        },
+        {
+          "id": "preview-publish",
+          "slug": "preview-and-publish",
+          "title": "Preview and publish",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Preview in a new tab, publish, unpublish, and exactly what changes on the live site when you publish."
+        },
+        {
+          "id": "page-settings",
+          "slug": "page-settings",
+          "title": "Page settings",
+          "kind": "reference",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Every field on the page General tab: title, route, protected page, standard page, homepage, dynamic route syntax."
+        },
+        {
+          "id": "meta-seo",
+          "slug": "meta-and-seo",
+          "title": "Meta and SEO",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Title, description, meta image, canonical URL, and per-page indexing. What search engines and link previews read."
+        }
+      ]
+    },
+    {
+      "title": "Canvas and blocks",
+      "dir": "canvas-and-blocks",
+      "pages": [
+        {
+          "id": "canvas",
+          "slug": "canvas",
+          "title": "Working on the canvas",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Select, marquee select, pan, zoom, snap guides, breakpoint switching, and the canvas dark-mode toggle."
+        },
+        {
+          "id": "adding-blocks",
+          "slug": "adding-blocks",
+          "title": "Adding blocks",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Drag from the Blocks panel, draw with the container, text and image tools, paste, and the search-blocks shortcut."
+        },
+        {
+          "id": "arranging",
+          "slug": "arranging-blocks",
+          "title": "Arranging and nesting blocks",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Drag to reorder, drop into a container, wrap in a container, and how flex versus grid parents change the drop rules."
+        },
+        {
+          "id": "block-templates",
+          "slug": "block-templates",
+          "title": "Block templates",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "The shipped templates (hero, navbar, footer, forms, testimonial, grids) and saving your own selection as a template."
+        },
+        {
+          "id": "block-types",
+          "slug": "block-types",
+          "title": "Block types",
+          "kind": "reference",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Container, Text, Image, Video, Button, Link, HTML, Input and Form, Repeater, and what each one's options section adds."
+        },
+        {
+          "id": "layers",
+          "slug": "layers",
+          "title": "The Layers panel",
+          "kind": "reference",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Tree view, expand and collapse all, rename, hide, lock, and selecting containers you cannot click on the canvas."
+        },
+        {
+          "id": "shortcuts",
+          "slug": "keyboard-shortcuts",
+          "title": "Keyboard shortcuts",
+          "kind": "reference",
+          "audience": "builder",
+          "flags": [
+            "generated"
+          ],
+          "brief": "The full shortcut table, generated from the command registry, matching the in-app shortcuts modal."
+        },
+        {
+          "id": "command-palette",
+          "slug": "command-palette",
+          "title": "Command palette",
+          "kind": "reference",
+          "audience": "builder",
+          "flags": [
+            "generated"
+          ],
+          "brief": "Every command with its description, generated from the command registry."
+        }
+      ]
+    },
+    {
+      "title": "Styling",
+      "dir": "styling",
+      "pages": [
+        {
+          "id": "properties-panel",
+          "slug": "properties-panel",
+          "title": "How the properties panel works",
+          "kind": "explanation",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Sections, the property search, breakpoint overrides, state overrides, inherited values, and what a reset does."
+        },
+        {
+          "id": "layout-spacing",
+          "slug": "layout-and-spacing",
+          "title": "Layout and spacing",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Flex and grid, direction, wrap, alignment, gap, padding and margin, with the spacing handles on the canvas."
+        },
+        {
+          "id": "typography",
+          "slug": "typography",
+          "title": "Typography",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Font family, uploaded fonts, size, weight, line height, letter spacing, alignment, and text as a design token."
+        },
+        {
+          "id": "style",
+          "slug": "backgrounds-borders-shadows",
+          "title": "Backgrounds, borders and shadows",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Fills, gradients, images as backgrounds, border, radius, shadow, opacity, overflow."
+        },
+        {
+          "id": "dimension-position",
+          "slug": "size-and-position",
+          "title": "Size and position",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Width and height, min and max, aspect ratio, position modes, offsets, z-index, sticky headers."
+        },
+        {
+          "id": "states-transitions",
+          "slug": "states-and-transitions",
+          "title": "Hover, focus and transitions",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Style a block per interaction state without CSS, and animate the change with the Transition section."
+        },
+        {
+          "id": "responsive",
+          "slug": "responsive",
+          "title": "Responsive design",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Desktop, tablet and mobile breakpoints, per-breakpoint overrides, hiding blocks per device, testing each view."
+        },
+        {
+          "id": "dark-mode",
+          "slug": "dark-mode",
+          "title": "Light and dark mode",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Automatic system detection, the manual switch, per-token dark values, and the theme switcher block template."
+        },
+        {
+          "id": "design-tokens",
+          "slug": "design-tokens",
+          "title": "Design tokens",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Colour, font and dimension tokens with light and dark values, the token manager, and retheming a site by editing tokens."
+        },
+        {
+          "id": "assets",
+          "slug": "assets",
+          "title": "Images, video and assets",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "The Assets panel, uploads, remote import, automatic WebP, image and video options, lazy loading."
+        },
+        {
+          "id": "custom-css",
+          "slug": "custom-css",
+          "title": "Custom CSS and attributes",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [],
+          "brief": "More styles, raw CSS properties, class names, custom attributes, accessibility attributes."
+        },
+        {
+          "id": "property-reference",
+          "slug": "property-reference",
+          "title": "Property reference",
+          "kind": "reference",
+          "audience": "builder",
+          "flags": [
+            "generated"
+          ],
+          "brief": "Every properties-panel section and control, generated from the section definitions in code."
+        }
+      ]
+    },
+    {
+      "title": "Dynamic content",
+      "dir": "dynamic-content",
+      "pages": [
+        {
+          "id": "dynamic-data-intro",
+          "slug": "overview",
+          "title": "Dynamic content, explained",
+          "kind": "explanation",
+          "audience": "developer",
+          "flags": [],
+          "brief": "How data scripts, data keys, repeaters and dynamic routes fit together to make a page render from your database."
+        },
+        {
+          "id": "data-script",
+          "slug": "data-script",
+          "title": "Data script",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [
+            "keep-url"
+          ],
+          "brief": "Fetch from doctypes, dynamic routes, other sites and external APIs, process, redirect, and pass data to the browser. Keeps the /builder/data-script URL."
+        },
+        {
+          "id": "data-keys",
+          "slug": "binding-data",
+          "title": "Binding blocks to data",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [],
+          "brief": "The Data key section, binding text, attributes and styles to page data or query parameters, visibility conditions."
+        },
+        {
+          "id": "repeaters",
+          "slug": "repeaters",
+          "title": "Repeating content",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [],
+          "brief": "The Repeater block and Collection options: render a list from data, style the item once."
+        },
+        {
+          "id": "dynamic-routes",
+          "slug": "dynamic-routes",
+          "title": "Dynamic routes",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [],
+          "brief": "Routes like /blog/:slug, reading the parameter in a data script, and building a list page plus a detail page."
+        },
+        {
+          "id": "forms",
+          "slug": "forms",
+          "title": "Forms and inputs",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [
+            "verify"
+          ],
+          "brief": "Form and input blocks, submitting to a doctype, validation and success states. Verify against the form-support branch before writing."
+        },
+        {
+          "id": "protected-pages",
+          "slug": "protected-pages",
+          "title": "Protected pages and login",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [],
+          "brief": "Require login, redirect guests from a data script, and show different content per role."
+        },
+        {
+          "id": "data-script-api",
+          "slug": "data-script-api",
+          "title": "Data script API",
+          "kind": "reference",
+          "audience": "developer",
+          "flags": [
+            "generated"
+          ],
+          "brief": "The allowed modules, helpers and variables inside a data script, generated from the sandbox whitelist."
+        }
+      ]
+    },
+    {
+      "title": "Components",
+      "dir": "components",
+      "pages": [
+        {
+          "id": "components-intro",
+          "slug": "overview",
+          "title": "Components, explained",
+          "kind": "explanation",
+          "audience": "builder",
+          "flags": [],
+          "brief": "What a component is, instances versus the source, versions, and when to use one instead of a block template."
+        },
+        {
+          "id": "create-component",
+          "slug": "create-component",
+          "title": "Create and reuse a component",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Convert a selection, edit the source, sync instances, detach, and version history."
+        },
+        {
+          "id": "component-props",
+          "slug": "props",
+          "title": "Component props",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [],
+          "brief": "Typed props (text, number, boolean, colour, image, select, object, list), per-instance values, binding a prop to a block."
+        },
+        {
+          "id": "component-scripts",
+          "slug": "scripts-and-css",
+          "title": "Component scripts and scoped CSS",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [],
+          "brief": "A client script that runs per instance, reading props, and CSS scoped to the component."
+        },
+        {
+          "id": "component-data",
+          "slug": "component-data",
+          "title": "Components with their own data",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [],
+          "brief": "A data script on a component, repeaters inside it, and headless embedding in a page."
+        }
+      ]
+    },
+    {
+      "title": "Code",
+      "dir": "code",
+      "pages": [
+        {
+          "id": "scripting-overview",
+          "slug": "overview",
+          "title": "Scripting, explained",
+          "kind": "explanation",
+          "audience": "developer",
+          "flags": [],
+          "brief": "Global code, page code, block client scripts and data scripts: where each runs, in what order, and what it can reach."
+        },
+        {
+          "id": "client-scripts",
+          "slug": "page-scripts",
+          "title": "Page scripts and styles",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [],
+          "brief": "The Code panel, page-level JavaScript and CSS, ordering, and the public URLs they publish to."
+        },
+        {
+          "id": "global-code",
+          "slug": "global-scripts",
+          "title": "Global scripts and styles",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [],
+          "brief": "Site-wide JavaScript and CSS from Settings, and when to prefer a token or a component instead."
+        },
+        {
+          "id": "html-embed",
+          "slug": "html-and-embeds",
+          "title": "HTML blocks and embeds",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [],
+          "brief": "Raw HTML, third-party embeds, YouTube and video templates, sanitising rules, inline styles that must use var()."
+        },
+        {
+          "id": "external-editor",
+          "slug": "external-editor",
+          "title": "External editor",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [
+            "keep-url"
+          ],
+          "brief": "Edit scripts in VS Code or a fork through the Frappe Script Editor extension. Existing page, folded in."
+        },
+        {
+          "id": "standard-pages",
+          "slug": "standard-pages",
+          "title": "Standard pages in your app",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [],
+          "brief": "Mark a page standard, export it into an app, keep it in sync, and ship pages with an app install."
+        },
+        {
+          "id": "client-script-api",
+          "slug": "client-script-api",
+          "title": "Client script API",
+          "kind": "reference",
+          "audience": "developer",
+          "flags": [
+            "generated"
+          ],
+          "brief": "window.page_data, element and props access, helpers available to page and component scripts."
+        },
+        {
+          "id": "developer-settings",
+          "slug": "developer-settings",
+          "title": "Developer settings",
+          "kind": "reference",
+          "audience": "developer",
+          "flags": [],
+          "brief": "External editor access, click emulation, and other switches on the Developer tab."
+        }
+      ]
+    },
+    {
+      "title": "Site",
+      "dir": "site",
+      "pages": [
+        {
+          "id": "site-settings",
+          "slug": "site-settings",
+          "title": "Site settings",
+          "kind": "reference",
+          "audience": "admin",
+          "flags": [],
+          "brief": "General: favicon, homepage, language, auto WebP, auto dark mode, view tracking, landing page."
+        },
+        {
+          "id": "domains",
+          "slug": "domains",
+          "title": "Custom domains",
+          "kind": "guide",
+          "audience": "admin",
+          "flags": [],
+          "brief": "Add a domain on Frappe Cloud, DNS records, verification status, and primary domain."
+        },
+        {
+          "id": "redirects",
+          "slug": "redirects",
+          "title": "Redirects",
+          "kind": "guide",
+          "audience": "admin",
+          "flags": [],
+          "brief": "Source and target, status codes, forwarding query parameters, and migrating old URLs."
+        },
+        {
+          "id": "robots-indexing",
+          "slug": "robots-indexing",
+          "title": "Robots and indexing",
+          "kind": "guide",
+          "audience": "admin",
+          "flags": [],
+          "brief": "robots.txt, disable indexing per site or page, and what a protected page tells crawlers."
+        },
+        {
+          "id": "users-invitations",
+          "slug": "users",
+          "title": "Users and invitations",
+          "kind": "guide",
+          "audience": "admin",
+          "flags": [],
+          "brief": "Invite a collaborator, roles Builder needs, pending invitations, and read-only sites."
+        },
+        {
+          "id": "analytics",
+          "slug": "analytics",
+          "title": "Analytics",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Enable view tracking, page views, unique visitors, top referrers, top clicks and click-through rate, per page and overall."
+        },
+        {
+          "id": "collaboration",
+          "slug": "collaboration",
+          "title": "Working with others",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [
+            "verify"
+          ],
+          "brief": "Who else is on the page, following a build, and the read-only notice. Verify the collaboration surface is stable before writing."
+        }
+      ]
+    },
+    {
+      "title": "Bob",
+      "dir": "bob",
+      "pages": [
+        {
+          "id": "bob-intro",
+          "slug": "meet-bob",
+          "title": "Meet Bob",
+          "kind": "explanation",
+          "audience": "builder",
+          "flags": [
+            "verify"
+          ],
+          "brief": "What Bob can build and edit, how it grounds itself in your site, what it reads with your permissions, and what it asks before doing. Verify against convergence."
+        },
+        {
+          "id": "bob-setup",
+          "slug": "ai-provider",
+          "title": "Set up an AI provider",
+          "kind": "guide",
+          "audience": "admin",
+          "flags": [],
+          "brief": "Providers and models, API keys, the setup wizard, ChatGPT sign-in, testing a key."
+        },
+        {
+          "id": "bob-build",
+          "slug": "build-a-page",
+          "title": "Build a page with Bob",
+          "kind": "tutorial",
+          "audience": "builder",
+          "flags": [
+            "verify"
+          ],
+          "brief": "Write a prompt, improve it, watch the build, keep a partial result, cancel, and review the result on the canvas."
+        },
+        {
+          "id": "bob-edit",
+          "slug": "edit-and-extend",
+          "title": "Edit and extend with Bob",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [
+            "verify"
+          ],
+          "brief": "Change an existing page, match the site's style, reuse components and tokens, add related pages and dynamic routes, wire forms and data."
+        },
+        {
+          "id": "bob-approvals",
+          "slug": "approvals-and-revert",
+          "title": "Approvals, sessions and revert",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [
+            "verify"
+          ],
+          "brief": "Confirm sensitive changes, switch and delete sessions, revert to any message, and what Bob remembers."
+        },
+        {
+          "id": "bob-limits",
+          "slug": "limits",
+          "title": "What Bob will not do",
+          "kind": "explanation",
+          "audience": "builder",
+          "flags": [
+            "verify"
+          ],
+          "brief": "Boundaries, known limits, and how to phrase requests it handles well."
+        }
+      ]
+    },
+    {
+      "title": "Help",
+      "dir": "help",
+      "pages": [
+        {
+          "id": "troubleshooting",
+          "slug": "troubleshooting",
+          "title": "Troubleshooting",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [],
+          "brief": "Data script attribute errors, build failures on install, the missing Request Access button, pages that will not publish."
+        },
+        {
+          "id": "glossary",
+          "slug": "glossary",
+          "title": "Glossary",
+          "kind": "reference",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Every term used in these docs, one line each, cross-linked."
+        }
+      ]
+    }
+  ]
+}

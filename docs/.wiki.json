@@ -1,0 +1,65 @@
+{
+  "sidebar": [
+    "index.md",
+    {
+      "label": "Getting started",
+      "autogenerate": {
+        "directory": "getting-started"
+      }
+    },
+    {
+      "label": "Pages and publishing",
+      "autogenerate": {
+        "directory": "pages-and-publishing"
+      }
+    },
+    {
+      "label": "Canvas and blocks",
+      "autogenerate": {
+        "directory": "canvas-and-blocks"
+      }
+    },
+    {
+      "label": "Styling",
+      "autogenerate": {
+        "directory": "styling"
+      }
+    },
+    {
+      "label": "Dynamic content",
+      "autogenerate": {
+        "directory": "dynamic-content"
+      }
+    },
+    {
+      "label": "Components",
+      "autogenerate": {
+        "directory": "components"
+      }
+    },
+    {
+      "label": "Code",
+      "autogenerate": {
+        "directory": "code"
+      }
+    },
+    {
+      "label": "Site",
+      "autogenerate": {
+        "directory": "site"
+      }
+    },
+    {
+      "label": "Bob",
+      "autogenerate": {
+        "directory": "bob"
+      }
+    },
+    {
+      "label": "Help",
+      "autogenerate": {
+        "directory": "help"
+      }
+    }
+  ]
+}
