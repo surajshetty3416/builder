@@ -282,7 +282,7 @@ def check_bold_labels(path, body, label_set, line_offset):
 	findings = []
 	span = faq_span(body)
 	for match in BOLD_PATTERN.finditer(body):
-		bold = match.group(1)
+		bold = match.group(1).replace("\\<", "<").replace("\\>", ">")
 		if bold.strip().endswith("?"):
 			continue
 		if span and span[0] <= match.start() < span[1]:

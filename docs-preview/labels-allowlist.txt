@@ -100,3 +100,12 @@ Basic Forms
 Form parts
 Media
 Advanced
+# Static label attributes with angle brackets; the docs escape them as \<head\> HTML (PageCode.vue:4,14, GlobalCode.vue:4,13)
+<head> HTML
+<body> HTML
+# Version label set on the server in builder/ai/snapshots.py:59
+Before AI edit
+# Bare text node of the revert button in BuilderAIChatPanel.vue:161
+Revert
+# frappe-ui Dialog default action label used by the Move To Folder dialog
+Submit
