@@ -51,7 +51,7 @@ You need a site with Builder installed and a login that can open `/builder`. If 
 
 ![The Style section for the button](images/first-site-4.webp)
 
-*Colours in Fronds come from design tokens, so the swatch shows a token name.*
+*Fronds already lowers the opacity on hover, and the accent swatch is a design token rather than a fixed colour.*
 
 ## 5. Check the mobile view
 

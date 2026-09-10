@@ -50,15 +50,19 @@ def save(image, section, name):
 	print(f"{out.relative_to(DOCS.parent)}  {image.width}x{image.height}")
 
 
-def grab(page: Page, selector=None, padding=0):
+def grab(page: Page, selector=None, padding=0, height=None, from_text=None):
+	"""Crop to an element. `from_text` starts the crop at a label inside it, `height` caps it."""
 	if not selector:
 		return Image.open(io.BytesIO(page.screenshot()))
 	box = page.locator(selector).first.bounding_box()
+	top = box["y"]
+	if from_text:
+		top = page.locator(selector).get_by_text(from_text, exact=True).first.bounding_box()["y"] - 12
 	clip = {
 		"x": max(box["x"] - padding, 0),
-		"y": max(box["y"] - padding, 0),
+		"y": max(top - padding, 0),
 		"width": box["width"] + 2 * padding,
-		"height": box["height"] + 2 * padding,
+		"height": min(height or box["height"], box["y"] + box["height"] - top) + 2 * padding,
 	}
 	return Image.open(io.BytesIO(page.screenshot(clip=clip)))
 
@@ -172,14 +176,14 @@ def insert_panel(page):
 	open_editor(page)
 	page.locator(LEFT_PANEL).locator("button").first.click()
 	settle(page, 1000)
-	save(grab(page, LEFT_PANEL), "getting-started", "editor-tour-4")
+	save(grab(page, LEFT_PANEL, height=640), "getting-started", "editor-tour-4")
 
 
 @shot("getting-started", "editor-tour-5")
 def properties_panel(page):
 	open_editor(page)
 	select_block(page, "Browse the collection")
-	save(grab(page, RIGHT_PANEL), "getting-started", "editor-tour-5")
+	save(grab(page, RIGHT_PANEL, height=640), "getting-started", "editor-tour-5")
 
 
 @shot("getting-started", "editor-tour-6")
@@ -225,16 +229,17 @@ def image_options(page):
 	open_editor(page)
 	page.locator(".canvas img").first.click(force=True)
 	settle(page, 800)
-	save(grab(page, RIGHT_PANEL), "getting-started", "first-site-3")
+	save(grab(page, RIGHT_PANEL, from_text="Image Options", height=185), "getting-started", "first-site-3")
 
 
 @shot("getting-started", "first-site-4")
 def button_style(page):
 	open_editor(page)
 	select_block(page, "Browse the collection")
-	page.locator(RIGHT_PANEL).get_by_text("Style", exact=True).first.scroll_into_view_if_needed()
+	page.locator(RIGHT_PANEL).get_by_text("Style", exact=True).first.evaluate("el => el.scrollIntoView({block: 'start'})")
+	page.locator(RIGHT_PANEL).evaluate("el => el.scrollBy(0, -64)")
 	settle(page, 500)
-	save(grab(page, RIGHT_PANEL), "getting-started", "first-site-4")
+	save(grab(page, RIGHT_PANEL, from_text="Style", height=380), "getting-started", "first-site-4")
 
 
 @shot("getting-started", "first-site-5")
