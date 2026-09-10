@@ -702,7 +702,7 @@
           "kind": "guide",
           "audience": "developer",
           "flags": [],
-          "brief": "Data script attribute errors, build failures on install, the missing Request Access button, pages that will not publish."
+          "brief": "Data script errors, build failures on install, access to the editor, pages that will not publish, broken drafts, uploads and Bob."
         },
         {
           "id": "glossary",
