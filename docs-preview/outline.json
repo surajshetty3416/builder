@@ -91,20 +91,20 @@
         {
           "id": "folders",
           "slug": "folders",
-          "title": "Organise pages with folders",
+          "title": "Organize pages with folders",
           "kind": "guide",
           "audience": "builder",
           "flags": [],
           "brief": "Create folders, move pages, and what a standard folder means."
         },
         {
-          "id": "snapshots",
-          "slug": "snapshots",
-          "title": "Snapshots and version history",
+          "id": "version-history",
+          "slug": "version-history",
+          "title": "Version history",
           "kind": "guide",
           "audience": "builder",
           "flags": [],
-          "brief": "Save a named snapshot, compare, restore, and how Bob's revert uses snapshots."
+          "brief": "Save a named version, restore one as the draft, and how Bob's revert uses versions."
         },
         {
           "id": "preview-publish",
@@ -182,7 +182,7 @@
           "kind": "reference",
           "audience": "builder",
           "flags": [],
-          "brief": "Container, Text, Image, Video, Button, Link, HTML, Input and Form, Repeater, and what each one's options section adds."
+          "brief": "Container, Text, Image, Video, Button, Link, HTML, Input and Form, Collection, and what each one's options section adds."
         },
         {
           "id": "layers",
@@ -300,7 +300,7 @@
           "kind": "guide",
           "audience": "builder",
           "flags": [],
-          "brief": "Colour, font and dimension tokens with light and dark values, the token manager, and retheming a site by editing tokens."
+          "brief": "Color, font and dimension tokens with light and dark values, the token manager, and retheming a site by editing tokens."
         },
         {
           "id": "assets",
@@ -344,7 +344,7 @@
           "kind": "explanation",
           "audience": "developer",
           "flags": [],
-          "brief": "How data scripts, data keys, repeaters and dynamic routes fit together to make a page render from your database."
+          "brief": "How data scripts, data keys, collections and dynamic routes fit together to make a page render from your database."
         },
         {
           "id": "data-script",
@@ -367,13 +367,13 @@
           "brief": "The Data key section, binding text, attributes and styles to page data or query parameters, visibility conditions."
         },
         {
-          "id": "repeaters",
-          "slug": "repeaters",
+          "id": "collections",
+          "slug": "collections",
           "title": "Repeating content",
           "kind": "guide",
           "audience": "developer",
           "flags": [],
-          "brief": "The Repeater block and Collection options: render a list from data, style the item once."
+          "brief": "Collections: repeat a block for every record in page data and style the item once."
         },
         {
           "id": "dynamic-routes",
@@ -446,7 +446,7 @@
           "kind": "guide",
           "audience": "developer",
           "flags": [],
-          "brief": "Typed props (text, number, boolean, colour, image, select, object, list), per-instance values, binding a prop to a block."
+          "brief": "Typed props (text, number, boolean, color, image, select, object, list), per-instance values, binding a prop to a block."
         },
         {
           "id": "component-scripts",
@@ -464,7 +464,7 @@
           "kind": "guide",
           "audience": "developer",
           "flags": [],
-          "brief": "A data script on a component, repeaters inside it, and headless embedding in a page."
+          "brief": "A data script on a component, collections inside it, and headless embedding in a page."
         }
       ]
     },

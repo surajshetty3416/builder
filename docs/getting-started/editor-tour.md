@@ -29,11 +29,11 @@ The Builder logo opens the main menu: back to the dashboard, new page, duplicate
 
 ### 2. Page title and route
 
-The centre of the toolbar shows the page title and its route. Click it to rename the page or change the route, and use the arrow to open the live page in a new tab.
+The center of the toolbar shows the page title and its route. Click it to rename the page or change the route, and use the arrow to open the live page in a new tab.
 
 ![The toolbar](images/editor-tour-3.webp)
 
-*Tools on the left, page on the centre, actions on the right.*
+*Tools on the left, page on the center, actions on the right.*
 
 ### 3. Settings, preview and publish
 
@@ -47,7 +47,7 @@ The strip of icons on the left switches the panel beside it:
 - **Layers** (Ctrl+Shift+L) is the tree of every block on the page. Use it to select containers you cannot click on the canvas, and to rename, hide or lock blocks.
 - **Components** (Ctrl+Shift+A) holds the reusable components and assets of this site.
 - **Code** (Ctrl+Shift+K) is where page scripts, styles and the data script live.
-- **Design Tokens** (Ctrl+Shift+V) opens the token manager for colours, fonts and dimensions.
+- **Design Tokens** (Ctrl+Shift+V) opens the token manager for colors, fonts and dimensions.
 - **Bob AI** (Ctrl+Shift+O) opens the chat panel to build or edit with Bob.
 
 ![The Insert tab with block templates](images/editor-tour-4.webp)

@@ -39,7 +39,7 @@ Templates come in groups. A group is a small, complete site: a home page plus tw
 
 *Blank Page inside a group starts an empty page, the same as Start from scratch.*
 
-The new page is yours. Components used by the template, such as the navbar and footer, are added to your site's **Components** tab, and its colours and fonts appear in the **Design Tokens** manager, so later pages can reuse them.
+The new page is yours. Components used by the template, such as the navbar and footer, are added to your site's **Components** tab, and its colors and fonts appear in the **Design Tokens** manager, so later pages can reuse them.
 
 ## Import a whole group
 
@@ -48,7 +48,7 @@ The new page is yours. Components used by the template, such as the navbar and f
 3. Open each page and set its route. Links between the pages in the templates use relative routes such as `about` and `contact`, so keep those names or update the links.
 
 :::tip[Folders]
-If a folder is selected on the dashboard when you click **New**, the pages created from a template land in that folder. See [Organise pages with folders](../pages-and-publishing/folders.md).
+If a folder is selected on the dashboard when you click **New**, the pages created from a template land in that folder. See [Organize pages with folders](../pages-and-publishing/folders.md).
 :::
 
 ## Frequently asked questions

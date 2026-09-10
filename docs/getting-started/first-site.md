@@ -45,13 +45,13 @@ You need a site with Builder installed and a login that can open `/builder`. If 
 ## 4. Restyle the button
 
 1. Click the **Browse the collection** button.
-2. In the **Style** section, click the **Background** swatch and pick a colour.
+2. In the **Style** section, click the **Background** swatch and pick a color.
 3. Change **Radius** to round the corners more or less.
-4. Click the plus icon next to **Background**, choose **On Hover**, and pick a slightly darker colour for the hover state.
+4. Click the plus icon next to **Background**, choose **On Hover**, and pick a slightly darker color for the hover state.
 
 ![The Style section for the button](images/first-site-4.webp)
 
-*Fronds already lowers the opacity on hover, and the accent swatch is a design token rather than a fixed colour.*
+*Fronds already lowers the opacity on hover, and the accent swatch is a design token rather than a fixed color.*
 
 ## 5. Check the mobile view
 
@@ -76,13 +76,13 @@ You need a site with Builder installed and a login that can open `/builder`. If 
 
 ## What you built
 
-You now have a live page at your route, a draft that autosaves as you work, and a first snapshot in the version history. The other two Fronds pages are one click away in the template picker. From here, read [Adding blocks](../canvas-and-blocks/adding-blocks.md) to add a section of your own, or [Design tokens](../styling/design-tokens.md) to change the colours of the whole site at once.
+You now have a live page at your route, a draft that autosaves as you work, and a first version in Version History. The other two Fronds pages are one click away in the template picker. From here, read [Adding blocks](../canvas-and-blocks/adding-blocks.md) to add a section of your own, or [Design tokens](../styling/design-tokens.md) to change the colors of the whole site at once.
 
 ## Frequently asked questions
 
 **Can I switch templates later?** No. A template is copied into your page, so to change direction create a new page from another template and move your content across.
 
-**What if I made a mess?** Press Ctrl+Z to undo, or open **Version History** from the arrow next to Publish and restore the last snapshot.
+**What if I made a mess?** Press Ctrl+Z to undo, or open **Version History** from the arrow next to Publish and restore the last version.
 
 **Where did the About and Contact pages go?** They are still in the template. Open **New**, pick **Fronds** again and click **Use all 3 pages** to import the set, or use them one at a time.
 

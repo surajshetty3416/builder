@@ -16,10 +16,10 @@ Frappe Builder is a visual website builder that runs on the Frappe Framework. Yo
 - **A Figma-like editor.** Drag blocks onto a canvas, arrange them with flex and grid layouts, and style every property from a panel. No CSS is required, but developers can add it.
 - **Responsive by design.** Desktop, tablet and mobile views sit side by side, and any style can be overridden per breakpoint.
 - **Light and dark mode.** Sites follow the visitor's system preference, with a manual switch and per-token dark values.
-- **A built-in CMS.** Data scripts fetch records from your doctypes, repeaters render lists, and dynamic routes turn one page into a detail page for every record.
-- **Components and design tokens.** Reuse a navbar or a card across pages, and retheme a whole site by editing a colour or font token.
+- **A built-in CMS.** Data scripts fetch records from your doctypes, collections render lists, and dynamic routes turn one page into a detail page for every record.
+- **Components and design tokens.** Reuse a navbar or a card across pages, and retheme a whole site by editing a color or font token.
 - **Bob, the AI site builder.** Describe a page and Bob builds it in your site's own style, reusing your components and tokens, and asks before doing anything sensitive.
-- **One-click publishing.** Publish, unpublish, restore a snapshot, add a custom domain, and read page analytics without leaving the editor.
+- **One-click publishing.** Publish, unpublish, restore a version, add a custom domain, and read page analytics without leaving the editor.
 - **Fast pages.** Builder ships only the HTML and CSS a page needs, so published pages score well on Lighthouse out of the box.
 
 ## Who it is for
@@ -28,17 +28,17 @@ Frappe Builder is a visual website builder that runs on the Frappe Framework. Yo
 - **Developers** who want data-driven pages, scripting hooks, reusable components and pages that ship inside a Frappe app. Start with [Dynamic content](../dynamic-content/index.md) and [Code](../code/index.md).
 - **Admins** who run the site: hosting, domains, users, redirects and indexing. Start with [Install and set up](install.md) and [Site](../site/index.md).
 
-## How these docs are organised
+## How these docs are organized
 
 The sidebar is grouped by feature. Each section opens with a short explainer, then task guides, then that feature's reference pages.
 
 | Section | What you will find |
 | --- | --- |
 | Getting started | Installation, a tour of the editor, the first-site tutorial, templates, videos |
-| Pages and publishing | The dashboard, folders, snapshots, publishing, page settings, SEO |
+| Pages and publishing | The dashboard, folders, versions, publishing, page settings, SEO |
 | Canvas and blocks | Selecting, adding and arranging blocks, block templates, shortcuts |
 | Styling | Every properties panel section, responsive design, dark mode, design tokens, assets |
-| Dynamic content | Data scripts, data binding, repeaters, dynamic routes, forms, protected pages |
+| Dynamic content | Data scripts, data binding, collections, dynamic routes, forms, protected pages |
 | Components | Reusable blocks with props, scripts and their own data |
 | Code | Page and global scripts, HTML embeds, the external editor, standard pages |
 | Site | Site settings, domains, redirects, robots, users, analytics |

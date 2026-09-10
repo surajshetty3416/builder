@@ -12,7 +12,7 @@ generated: true
 - [Hover, focus and transitions](states-and-transitions.md): Style a block per interaction state without CSS, and animate the change with the Transition section.
 - [Responsive design](responsive.md): Desktop, tablet and mobile breakpoints, per-breakpoint overrides, hiding blocks per device, testing each view.
 - [Light and dark mode](dark-mode.md): Automatic system detection, the manual switch, per-token dark values, and the theme switcher block template.
-- [Design tokens](design-tokens.md): Colour, font and dimension tokens with light and dark values, the token manager, and retheming a site by editing tokens.
+- [Design tokens](design-tokens.md): Color, font and dimension tokens with light and dark values, the token manager, and retheming a site by editing tokens.
 - [Images, video and assets](assets.md): The Assets panel, uploads, remote import, automatic WebP, image and video options, lazy loading.
 - [Custom CSS and attributes](custom-css.md): More styles, raw CSS properties, class names, custom attributes, accessibility attributes.
 - [Property reference](property-reference.md): Every properties-panel section and control, generated from the section definitions in code.

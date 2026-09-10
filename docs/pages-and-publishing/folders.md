@@ -1,5 +1,5 @@
 ---
-title: "Organise pages with folders"
+title: "Organize pages with folders"
 slug: "folders"
 sidebar_position: 2
 description: "Create folders, move pages, and what a standard folder means."
