@@ -109,3 +109,8 @@ Before AI edit
 Revert
 # frappe-ui Dialog default action label used by the Move To Folder dialog
 Submit
+
+# The button on the framework's Not Permitted page that a guest gets from a
+# protected page: frappe/website/page_renderers/not_permitted_page.py sets
+# primary_label=_("Login"), so the string lives in frappe, not in this repo.
+Login

@@ -217,7 +217,7 @@ A form block whose inputs submit to a doctype. Verify against the form-support b
 _Avoid_: web form (a Frappe doctype), contact form (an example, not the concept)
 
 **Protected page**:
-A page that requires the visitor to be logged in, set with Authenticated Access.
+A page that requires the visitor to be logged in, set with the Protected Page switch in page settings.
 _Avoid_: private page, authenticated page, gated page, login-only page
 
 ## Code
