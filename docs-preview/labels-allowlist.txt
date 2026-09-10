@@ -64,3 +64,39 @@ Components and design tokens.
 Bob, the AI site builder.
 One-click publishing.
 Fast pages.
+
+# Block template cards in the Insert tab: template_name in
+# builder/builder/builder_block_template/*/*.json, rendered by
+# frontend/src/components/BuilderBlockTemplates.vue.
+Blockquote
+Button
+Embed
+Footer 1
+Form 1
+Form 2
+Form 3
+Heading
+Hero 1
+Hero 2
+Label
+Navbar 1
+Navbar 2
+Paragraph
+Quick Grid
+Quick Stack
+Testimonial 1
+Text Link
+Theme Switcher
+Video
+YouTube
+
+# Insert tab categories: blockTemplateCategoryOptions in
+# frontend/src/stores/blockTemplateStore.ts, a plain string array the
+# extractor does not read.
+Basic
+Structure
+Typography
+Basic Forms
+Form parts
+Media
+Advanced

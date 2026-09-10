@@ -94,6 +94,23 @@ def page_name(page: Page, title):
 	return result[0]["name"]
 
 
+def csrf_headers(page: Page):
+	"""Frappe rejects a POST without the token once the session has one; the editor page exposes it."""
+	if not page.url.startswith(SITE):
+		page.goto(f"{SITE}/builder")
+		page.wait_for_selector("text=Home")
+	return {"X-Frappe-CSRF-Token": page.evaluate("window.csrf_token || ''")}
+
+
+def api(page: Page, method, path, **kwargs):
+	"""Call /api/resource/<path> as the logged-in user; POST, PUT and DELETE carry the CSRF token."""
+	if method != "get":
+		kwargs["headers"] = csrf_headers(page)
+	response = getattr(page.request, method)(f"{SITE}/api/resource/{path}", **kwargs)
+	assert response.ok, f"{path}: {response.status} {response.text()[:200]}"
+	return response.json().get("data")
+
+
 def settle(page: Page, ms=1200):
 	page.wait_for_load_state("networkidle")
 	page.evaluate("document.fonts.ready")
