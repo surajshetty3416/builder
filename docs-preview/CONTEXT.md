@@ -191,8 +191,8 @@ Turn an instance back into plain blocks.
 _Avoid_: unlink, break, eject
 
 **Sync**:
-Push an instance's blocks back into the component. Update pulls the latest component into an instance.
-_Avoid_: publish component, refresh, propagate
+Bring an instance up to date with blocks the component gained; Update to Latest Component moves a pinned instance to the newest version.
+_Avoid_: publish component, refresh, propagate, push
 
 ## Dynamic content
 

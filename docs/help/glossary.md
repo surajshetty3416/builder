@@ -63,7 +63,7 @@ Every term these docs use, one line each, with a link to the page that explains 
 - **Prop**: a named input a component exposes so each instance can differ. See [Component props](../components/props.md).
 - **Override**: a change made on one instance only.
 - **Detach**: turn an instance back into plain blocks.
-- **Sync**: push an instance's blocks back into the component. **Update** pulls the latest component into an instance. See [Create and reuse a component](../components/create-component.md).
+- **Sync**: bring an instance up to date with blocks the component gained. **Update to Latest Component** moves a pinned instance to the newest version. See [Create and reuse a component](../components/create-component.md).
 
 ## Dynamic content
 
