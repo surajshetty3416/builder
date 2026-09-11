@@ -136,9 +136,20 @@ def delete_scratch_script(page: Page, name):
 		fields=json.dumps(["parent"]),
 		filters=json.dumps({"builder_script": name}),
 	)
-	if in_use or not method("frappe.client.get_list", doctype="Builder Client Script", filters=json.dumps({"name": name})):
+	script = method(
+		"frappe.client.get_list", doctype="Builder Client Script", fields=json.dumps(["public_url"]), filters=json.dumps({"name": name})
+	)
+	if in_use or not script:
 		return
-	method("frappe.client.set_value", doctype="Builder Client Script", name=name, fieldname=json.dumps({"public_url": ""}))
+	path = (script[0]["public_url"] or "").split("?")[0]
+	shared = path and method(
+		"frappe.client.get_list",
+		doctype="Builder Client Script",
+		filters=json.dumps({"public_url": ["like", f"{path}%"], "name": ["!=", name]}),
+	)
+	if shared:
+		# a fresh file for the clone, so deleting it leaves the original's file alone
+		method("frappe.client.set_value", doctype="Builder Client Script", name=name, fieldname=json.dumps({"public_url": ""}))
 	method("frappe.client.delete", doctype="Builder Client Script", name=name)
 
 

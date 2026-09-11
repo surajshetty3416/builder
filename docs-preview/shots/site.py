@@ -11,6 +11,7 @@ first use; run "site-cleanup" last to remove it.
 import json
 
 from capture import (
+	delete_scratch_script,
 	DIALOG,
 	RIGHT_PANEL,
 	SITE,
@@ -217,12 +218,10 @@ def cleanup(page):
 	for name in pages:
 		doc = call(page, "frappe.client.get", doctype="Builder Page", name=name)
 		call(page, "frappe.client.delete", doctype="Builder Page", name=name)
-		# blank public_url again before deleting, so a clone that still shares a Nook file cannot delete it
 		for row in doc["client_scripts"]:
 			script = row["builder_script"]
 			if names(page, "Builder Client Script", name=script):
-				call(page, "frappe.client.set_value", doctype="Builder Client Script", name=script, fieldname={"public_url": ""})
-				call(page, "frappe.client.delete", doctype="Builder Client Script", name=script)
+				delete_scratch_script(page, script)
 	if names(page, "Builder Project Folder", folder_name=FOLDER):
 		call(page, "builder.api.delete_folder", folder_name=FOLDER)
 	print(f"deleted {len(pages)} scratch pages")
