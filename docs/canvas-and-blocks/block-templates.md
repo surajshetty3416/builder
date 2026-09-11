@@ -29,7 +29,7 @@ Learn how to build a page section from the block templates in the Insert tab, an
 2. Double-click its headline and paragraph to write your own copy, and select the buttons to change their text and **Link To**.
 3. Drag **Navbar 1** to the top of the page and **Footer 1** to the bottom, then restyle them in the properties panel like any other block.
 
-![Hero 1 dropped above the Features section and selected](images/block-templates-2.webp)
+![Hero 1 dropped above the Selected work section and selected](images/block-templates-2.webp)
 
 *Quick Grid and Quick Stack give you an empty grid or stack of containers to fill; Embed is an HTML block waiting for pasted markup.*
 

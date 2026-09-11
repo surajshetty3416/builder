@@ -33,7 +33,7 @@ Learn how to put new blocks on a page: drag a [block template](block-templates.m
 2. Double-click an image to pick a new file for it, or drag an image from your computer onto the canvas to add an image block where you drop it.
 3. Drop an image file on an existing image to replace its source, or hold Shift and drop it on a container to use it as the background.
 
-![A freshly drawn container selected on an empty page](images/adding-blocks-3.webp)
+![A freshly drawn container selected at the end of the hero section](images/adding-blocks-3.webp)
 
 *A drawn container gets a gray background so you can see it; change it under Style. Drawn narrower than 100 px it stretches to full width, shorter than 100 px it becomes 200 px tall.*
 
@@ -47,7 +47,7 @@ Select a block and press Ctrl+C, then select the block to paste into and press C
 2. Type part of a block's text, name, style, attribute or class, then click a result to scroll the canvas to it.
 3. Switch to **Find & Replace** to change text across every match, and tick **Search inside selected block only** to narrow the search.
 
-![The Search Block popup with results for "plant"](images/adding-blocks-4.webp)
+![The Search Block popup with results for "brand"](images/adding-blocks-4.webp)
 
 *The filter button limits results to Tag, Data, Content, Style, Attributes or CSS Classes.*
 

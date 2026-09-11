@@ -13,7 +13,7 @@ Learn how to move blocks around a page: reorder them by dragging, drop them into
 2. Move over its siblings. A blue line with rounded ends marks where the block will land.
 3. Release to drop it, or press Esc to put it back.
 
-![A feature card being dragged, with the drop line between two cards](images/arranging-blocks-1.webp)
+![A work cover being dragged, with the drop line between two covers](images/arranging-blocks-1.webp)
 
 *The line is vertical between blocks laid out in a row and horizontal between blocks stacked in a column. The whole drag is one undo step.*
 
@@ -30,7 +30,7 @@ A purple line means the target is inside a [component instance](../components/ov
 1. Select one block, or several siblings with Shift and click or with a marquee.
 2. Right-click and choose **Wrap in Container**. A new container takes the place of the first selected block with the selection inside it, and is selected so you can set its layout right away.
 
-![The context menu for a feature card](images/arranging-blocks-2.webp)
+![The context menu for a work cover](images/arranging-blocks-2.webp)
 
 *Repeat Block wraps a block in a collection instead, so it repeats once per record; see [Collections](../dynamic-content/collections.md).*
 
@@ -40,7 +40,7 @@ A purple line means the target is inside a [component instance](../components/ov
 2. In a stack, set **Direction** to run the children across or down; the drop line follows the direction, and wrapped rows are read row by row.
 3. In a grid, set **Columns** and **Rows**. Children fill the cells in order, the drop line marks the cell a dragged block will take, and a child selected inside a grid shows no resize handles: give it a **Col Span** and **Row Span** instead.
 
-![The Layout section of the Features Grid with Type set to Grid](images/arranging-blocks-3.webp)
+![The Layout section of a row of work covers after switching Type to Grid](images/arranging-blocks-3.webp)
 
 *Switching to Grid sets two columns and a 10 px gap when the container had none. Children of a stack get Grow, Shrink and Order in their own Layout section.*
 

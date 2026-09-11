@@ -14,9 +14,9 @@ Learn how to select blocks, move around a page and check it at every breakpoint 
 3. Press an arrow key to walk the tree: Up and Down for the previous and next block, Left for the parent, Right for the first child.
 4. Click the gray area beside the page to clear the selection.
 
-![The hero image selected on the canvas, with corner handles and the Image Options section](images/canvas-1.webp)
+![The Volt Mobility cover selected on the canvas, with corner handles and its padding shaded](images/canvas-1.webp)
 
-*An image gets four corner handles plus padding and margin handles; a text block gets one corner handle, which changes its font size.*
+*A container or image gets four corner handles plus padding and margin handles; a text block gets one corner handle, which changes its font size.*
 
 ## Select with a marquee
 
@@ -24,7 +24,7 @@ Learn how to select blocks, move around a page and check it at every breakpoint 
 2. Let go. Blocks fully inside the rectangle are selected, and so is any block more than half covered.
 3. Hold Shift while dragging to add to the current selection instead of replacing it.
 
-![A marquee drawn over the Features section](images/canvas-2.webp)
+![A marquee drawn over the Selected work section](images/canvas-2.webp)
 
 *The marquee picks the outermost blocks it covers: when a container is fully inside, you get the container, not its children.*
 
@@ -49,7 +49,7 @@ While you drag a resize handle, a pink guide appears when the edge lines up with
 
 Click the moon icon at the left of the breakpoint bar, or press Ctrl+Shift+D, to see the page with the dark values of its [design tokens](../styling/design-tokens.md) and images; the sun icon goes back. Giving them those values is covered in [Light and dark mode](../styling/dark-mode.md).
 
-![The canvas in dark mode](images/canvas-4.webp)
+![The Denim page on the canvas in dark mode](images/canvas-4.webp)
 
 *Images without a dark-mode file are dimmed slightly, exactly as the published page dims them.*
 

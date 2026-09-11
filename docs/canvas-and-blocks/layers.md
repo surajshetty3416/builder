@@ -11,7 +11,7 @@ This page lists everything the Layers tab does: the tree of every block on the p
 
 Press Ctrl+Shift+L or click the Layers icon in the tab strip. Selecting a block on the canvas opens the tab as well, unless Code or Bob AI is open. The label at the top names the active [breakpoint](../styling/responsive.md), Desktop, Tablet or Mobile, which is the view your edits apply to.
 
-![The Layers tab with the Features section expanded down to a text block](images/layers-1.webp)
+![The Layers tab with the Services section expanded down to a text block](images/layers-1.webp)
 
 *Component instances are purple. The root is the first row and cannot be deleted, moved or hidden.*
 
