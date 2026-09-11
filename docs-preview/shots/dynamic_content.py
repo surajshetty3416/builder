@@ -10,6 +10,7 @@ detail page on the dynamic route docs-listing/:slug. Run the
 import json
 
 from capture import (
+	delete_scratch_script,
 	DIALOG,
 	LEFT_PANEL,
 	RIGHT_PANEL,
@@ -252,7 +253,7 @@ def cleanup(page):
 		doc = call(page, "frappe.client.get", doctype="Builder Page", name=name)
 		call(page, "frappe.client.delete", doctype="Builder Page", name=name)
 		for row in doc["client_scripts"]:
-			call(page, "frappe.client.delete", doctype="Builder Client Script", name=row["builder_script"])
+			delete_scratch_script(page, row["builder_script"])
 	if names(page, "Builder Project Folder", folder_name=FOLDER):
 		call(page, "builder.api.delete_folder", folder_name=FOLDER)
 	print(f"deleted {len(pages)} scratch pages")

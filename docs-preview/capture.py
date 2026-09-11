@@ -119,6 +119,29 @@ def api(page: Page, method, path, **kwargs):
 	return response.json().get("data")
 
 
+def delete_scratch_script(page: Page, name):
+	"""Delete a client script a scratch page carried, without touching a template group's file or record.
+
+	duplicate_page clones keep the source's public_url, so a clone is first given its own file,
+	and a script still attached to any other page is left alone."""
+	def method(path, **data):
+		response = page.request.post(f"{SITE}/api/method/{path}", headers=csrf_headers(page), data=data)
+		assert response.ok, f"{path}: {response.status} {response.text()[:200]}"
+		return response.json().get("message")
+
+	in_use = method(
+		"frappe.client.get_list",
+		doctype="Builder Page Client Script",
+		parent_doctype="Builder Page",
+		fields=json.dumps(["parent"]),
+		filters=json.dumps({"builder_script": name}),
+	)
+	if in_use or not method("frappe.client.get_list", doctype="Builder Client Script", filters=json.dumps({"name": name})):
+		return
+	method("frappe.client.set_value", doctype="Builder Client Script", name=name, fieldname=json.dumps({"public_url": ""}))
+	method("frappe.client.delete", doctype="Builder Client Script", name=name)
+
+
 def settle(page: Page, ms=1200):
 	page.wait_for_load_state("networkidle")
 	page.evaluate("document.fonts.ready")

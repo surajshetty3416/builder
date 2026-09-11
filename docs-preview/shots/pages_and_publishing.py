@@ -11,6 +11,7 @@ import json
 from PIL import Image
 
 from capture import (
+	delete_scratch_script,
 	DIALOG,
 	RIGHT_PANEL,
 	SITE,
@@ -304,9 +305,8 @@ def cleanup(page):
 		for name in names(page, "Builder Page", page_title=title):
 			doc = page.request.get(f"{SITE}/api/resource/Builder Page/{name}").json()["data"]
 			api(page, "frappe.client.delete", doctype="Builder Page", name=name)
-			# duplicate_page clones the page's client scripts, and deleting the page leaves them behind
 			for row in doc["client_scripts"]:
-				api(page, "frappe.client.delete", doctype="Builder Client Script", name=row["builder_script"])
+				delete_scratch_script(page, row["builder_script"])
 	if names(page, "Builder Project Folder", folder_name=FOLDER):
 		api(page, "builder.api.delete_folder", folder_name=FOLDER)
 	print("scratch state removed")

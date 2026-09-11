@@ -13,6 +13,7 @@ import json
 from PIL import Image
 
 from capture import (
+	delete_scratch_script,
 	BREAKPOINT_BAR,
 	DIALOG,
 	LEFT_PANEL,
@@ -569,7 +570,7 @@ def cleanup(page):
 		doc = call(page, "frappe.client.get", doctype="Builder Page", name=name)
 		call(page, "frappe.client.delete", doctype="Builder Page", name=name)
 		for row in doc.get("client_scripts", []):
-			call(page, "frappe.client.delete", doctype="Builder Client Script", name=row["builder_script"])
+			delete_scratch_script(page, row["builder_script"])
 	for name in names(page, "Builder Project Folder", folder_name=FOLDER):
 		call(page, "frappe.client.delete", doctype="Builder Project Folder", name=name)
 	print("scratch state removed")
