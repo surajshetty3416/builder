@@ -13,7 +13,7 @@ Learn how to add images and video to a page, keep them light with automatic WebP
 2. Or press I, draw the image block, and pick a file in the popover that opens.
 3. Or select an existing image, open **Image Options** and paste an address into **Image URL**.
 
-![Image Options for the Fronds hero photo](images/assets-1.webp)
+![Image Options for the Lull arch photo](images/assets-1.webp)
 
 *Serve Locally appears for a picture hosted elsewhere: it copies the file to your site as WebP so the page no longer depends on the other server.*
 

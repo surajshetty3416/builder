@@ -17,7 +17,7 @@ Click the tablet or phone icon in the small bar above the page to show that view
 
 ![Desktop and Tablet side by side](images/responsive-1.webp)
 
-*Fronds already reflows: the hero stacks its copy above the image on tablet.*
+*Lull already reflows: its headline drops from 96 to 72 px on tablet.*
 
 ## Override a property for one breakpoint
 

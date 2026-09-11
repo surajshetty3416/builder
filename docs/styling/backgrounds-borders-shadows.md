@@ -13,7 +13,7 @@ Learn how to fill a block with a color, gradient or image, give it a border and 
 2. Type into **Background**: a hex color, the name of a [color token](design-tokens.md) from the list, or an image address. Or click the color square in front of the field to open the picker.
 3. Use the picker's three tabs: a color tab with a spectrum and recently used colors, an image tab, and a gradient tab with **Linear** and **Radial** gradients built from color stops.
 
-![The background picker on a Fronds feature card](images/backgrounds-borders-shadows-2.webp)
+![The background picker on a Lull plan card](images/backgrounds-borders-shadows-2.webp)
 
 *A text block gets an extra Clip Background to Text switch, which paints the letters with the fill instead of the box.*
 
@@ -31,7 +31,7 @@ You can also hold Shift and drop an image file from your computer onto a contain
 2. Type one width for all sides, or click **Set separately** for a field per side. Choose **Solid**, **Dashed** or **Dotted**.
 3. Set a **Radius**, again for all corners or separately for TL, TR, BR and BL. Setting a radius also turns **Overflow X** and **Overflow Y** to **Hidden**, so children are clipped to the rounded corners.
 
-![The Style section of a feature card](images/backgrounds-borders-shadows-1.webp)
+![The Style section of a plan card](images/backgrounds-borders-shadows-1.webp)
 
 *Both the fill and the border color are tokens, so the card follows the site's dark values on its own. Clearing Border Color removes width and style with it.*
 

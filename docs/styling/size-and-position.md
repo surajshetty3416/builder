@@ -13,7 +13,7 @@ Learn how to size a block with fixed, relative and content-driven values, keep i
 2. Type a **Width** or **Height** in px, %, vw or vh, or pick **Auto**, **Fit Content** or **Stretch** from the list.
 3. Drag the label up or down to scrub the number while you watch the canvas.
 
-![The Dimension section of the Fronds hero image](images/size-and-position-1.webp)
+![The Dimension section of the Lull arch photo](images/size-and-position-1.webp)
 
 *Stretch is 100 % of the parent. Height stays Auto on most blocks, so the content decides.*
 

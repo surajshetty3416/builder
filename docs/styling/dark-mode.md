@@ -19,7 +19,7 @@ A published page tells the browser it supports both schemes. Every design token 
 
 ![The canvas in dark mode](images/dark-mode-1.webp)
 
-*The Fronds page needs no extra work because every color on it is a token.*
+*Lull needs almost no extra work: every color on it is a token except the cream label on its buttons, which stays fixed.*
 
 ## Give a token a dark value
 
@@ -51,7 +51,7 @@ The published page serves the right file to the visitor's scheme and skips the d
 1. Open **Insert** (Ctrl+Shift+I) and drag the **Theme Switcher** [block template](../canvas-and-blocks/block-templates.md) from **Basic** onto the page, usually into the navbar.
 2. Publish. The switch flips the page between light and dark and remembers the choice in the visitor's browser.
 
-The Fronds navbar already carries one, next to its button.
+The Lull navbar already carries one, next to its button.
 
 ## Frequently asked questions
 

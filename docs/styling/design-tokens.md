@@ -13,7 +13,7 @@ Learn how to define the colors, fonts and dimensions of a site once as design to
 2. Switch between **Colors**, **Fonts** and **Dimensions**; each tab shows how many tokens it holds.
 3. Type in **Search tokens** to filter by name or group.
 
-![The Design Tokens popup with the Fronds palette](images/design-tokens-1.webp)
+![The Design Tokens popup filtered to the Lull palette](images/design-tokens-1.webp)
 
 *Tokens are listed under their group; ungrouped tokens come first. A token that ships with an app is marked read-only.*
 

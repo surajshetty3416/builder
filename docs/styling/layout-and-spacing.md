@@ -13,7 +13,7 @@ Learn how to lay out a container as a stack or a grid, align and space its child
 2. In **Layout**, set **Type** to **Stack** to line the children up in one direction, or **Grid** for rows and columns.
 3. For a stack, pick a **Direction**: the right arrow places children side by side, the down arrow one under the other.
 
-![The Layout section of the Fronds hero buttons](images/layout-and-spacing-1.webp)
+![The Layout section of the Lull hero buttons](images/layout-and-spacing-1.webp)
 
 *Switching to Grid starts you with two columns and a 10 px gap, and clears a fixed height on a container that has children so the rows can grow.*
 
@@ -32,7 +32,7 @@ Select a child of a stack and its own **Layout** section shows **Grow**, whether
 2. Or choose **Auto** and set an **Item Width**: Builder fits as many columns of that width as the row allows, so the grid reflows on its own.
 3. Select a child and set **Col Span** or **Row Span** to let it cover more than one cell.
 
-![The Layout section of the Fronds feature grid](images/layout-and-spacing-2.webp)
+![The Layout section of the Lull plans grid](images/layout-and-spacing-2.webp)
 
 *Three fixed columns with a 20 px gap. Rows are left unset, so the grid adds them as cards arrive.*
 

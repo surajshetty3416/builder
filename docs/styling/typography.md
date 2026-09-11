@@ -13,7 +13,7 @@ Learn how to set the typeface, weight, size and spacing of text, bring in your o
 2. In **Typography**, click **Family** and type to search. The list shows the site's font tokens under **Design tokens**, uploaded fonts under **Custom**, then the **Default** catalog of Google Fonts, each name drawn in its own typeface.
 3. Pick a **Weight**. The list holds only the weights the chosen family provides.
 
-![The Typography section for the Fronds headline](images/typography-1.webp)
+![The Typography section for the Lull headline](images/typography-1.webp)
 
 *Content edits the words without opening the block on the canvas; the root is a container too, so a font set there covers the whole page.*
 

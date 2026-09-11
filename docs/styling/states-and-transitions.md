@@ -17,7 +17,7 @@ Learn how to style a block for the moment a visitor hovers, presses or focuses i
 
 *Set Dynamic Value appears only on properties that can be bound to page data.*
 
-![Opacity with its On Hover row on the Fronds button](images/states-and-transitions-1.webp)
+![Background and Text Color with their On Hover rows on the Denim SHOP ALL button](images/states-and-transitions-1.webp)
 
 *The first state you add also gives the block a Normal, Smooth transition on all properties, so the change fades instead of jumping.*
 
