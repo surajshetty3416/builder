@@ -381,7 +381,7 @@ def state_dropdown(page):
 def transition_section(page):
 	def edit(blocks):
 		button = set_styles(
-			blocks, "Board Link", transitionDuration="300ms", transitionTimingFunction="ease-out", transitionProperty="all"
+			blocks, "Board Link", transitionDuration="300ms", transitionTimingFunction="ease", transitionProperty="all"
 		)
 		button["baseStyles"].pop("transition", None)
 

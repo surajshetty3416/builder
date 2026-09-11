@@ -29,9 +29,9 @@ In a [data script](../dynamic-content/data-script.md), `data.title` only changes
 1. Click the gear icon in the toolbar and open **Meta** under **Current Page**.
 2. Fill **Description** and upload a **Meta Image** anyway. They serve the page whenever the script sets nothing, for example when a record has no cover.
 
-![The head of the published post in view-source, with the title and the description filled from the record](images/dynamic-metadata-1.webp)
+![The head of the published post in view-source with line wrap on, showing the title, description and image tags filled from the record and their og and twitter copies](images/dynamic-metadata-1.webp)
 
-*Further down the head, Frappe repeats the values as og and twitter tags and sets the card type to summary_large_image when an image exists.*
+*Frappe sets og:type to article unless the dictionary sets its own, and the card type to summary only when there is no image.*
 
 ## Check the live page
 

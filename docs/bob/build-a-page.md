@@ -46,7 +46,7 @@ Bob asks only for what the prompt left open; a page that should match the rest o
 
 The top of the panel shows what Bob is doing, and a row appears for each step: thinking, setting a design token, searching for photos, building the page. During the build the page streams onto the canvas section by section and the canvas follows the newest part. The canvas does not accept edits until the build ends. To stop, click the square button in place of the send arrow; Bob keeps what it built so far and says so. When the page is complete, Bob looks at it, fixes obvious breakage, and writes a short summary.
 
-![The canvas mid-build with the panel showing Building the page](images/build-a-page-4.webp)
+![The canvas mid-build with the panel showing Building the page](images/build-a-page-3.webp)
 
 *What has streamed so far is a preview; the finished page replaces it and is saved as the draft by the server, not by autosave.*
 
@@ -61,7 +61,7 @@ The top of the panel shows what Bob is doing, and a row appears for each step: t
 3. Check the page title and route in the toolbar; Bob names the page after the brand and sets a route to match.
 4. Click **Revert** under the reply if the build missed, or send a follow-up change instead.
 
-![A finished build in the Bob AI tab with its steps, summary and Revert](images/build-a-page-3.webp)
+![A finished build in the Bob AI tab with its steps, summary and Revert](images/build-a-page-4.webp)
 
 *Every step shows its time; the activity icon at the right of the reply opens a breakdown of the turn.*
 

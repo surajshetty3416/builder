@@ -555,7 +555,7 @@ def typed_prompt(page):
 	save(composer(page, 215), SECTION, "build-a-page-2")
 
 
-@shot(SECTION, "build-a-page-4")
+@shot(SECTION, "build-a-page-3")
 def build_stream(page):
 	"""The Walks page arriving on the canvas mid-build: the stream is replayed from the
 	bench console, exactly as the server sends it, cumulative offsets and all."""
@@ -571,14 +571,14 @@ def build_stream(page):
 		page.wait_for_timeout(1200)
 	page.wait_for_selector("text=Building the page")
 	settle(page, 1500)
-	save(grab(page), SECTION, "build-a-page-4")
+	save(grab(page), SECTION, "build-a-page-3")
 
 
-@shot(SECTION, "build-a-page-3")
+@shot(SECTION, "build-a-page-4")
 def finished_build(page):
 	open_bob(page, title=WALKS)
 	page.wait_for_selector("text=Built the page")
-	save(grab(page, LEFT_PANEL), SECTION, "build-a-page-3")
+	save(grab(page, LEFT_PANEL), SECTION, "build-a-page-4")
 
 
 @shot(SECTION, "edit-and-extend-1")

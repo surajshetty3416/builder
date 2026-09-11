@@ -11,9 +11,12 @@ other writer's pages remain in it.
 """
 
 import copy
+import io
 import json
 import uuid
 from pathlib import Path
+
+from PIL import Image
 
 from capture import (
 	DIALOG,
@@ -21,6 +24,7 @@ from capture import (
 	RIGHT_PANEL,
 	SITE,
 	TOOLBAR,
+	VIEWPORT,
 	api,
 	csrf_headers,
 	grab,
@@ -695,9 +699,16 @@ def post_view_source(page):
 	setup(page)
 	page.goto(f"view-source:{SITE}/docs-blog/{ARTICLES[0]['slug']}")
 	settle(page, 1500)
-	page.get_by_text("<title>", exact=False).first.evaluate("el => el.scrollIntoView({block: 'start'})")
+	# every meta tag, og and twitter copies included, sits on one source line
+	page.get_by_label("Line wrap").check()
 	settle(page, 500)
-	save(grab(page), SECTION, "dynamic-metadata-1")
+	title = page.locator("tr", has_text="<title>").first
+	title.evaluate("el => el.scrollIntoView({block: 'center'})")
+	settle(page, 500)
+	top = title.bounding_box()["y"]
+	end = page.locator("tr", has_text="reset.css").first.bounding_box()
+	clip = {"x": 0, "y": top, "width": VIEWPORT["width"], "height": end["y"] + end["height"] - top}
+	save(Image.open(io.BytesIO(page.screenshot(clip=clip))), SECTION, "dynamic-metadata-1")
 
 
 # Structured data

@@ -22,6 +22,7 @@ from capture import (
 	SITE,
 	TOOLBAR,
 	VIEWPORT,
+	delete_scratch_script,
 	grab,
 	open_editor,
 	save,
@@ -232,7 +233,8 @@ def code_tab(page):
 	setup_cv(page)
 	open_editor(page, CV_PAGE, folder=FOLDER)
 	open_tab(page, 3)
-	save(grab(page, LEFT_PANEL, height=420), SECTION, "page-scripts-1")
+	# the tab alone is identical on any page without a data script, so the canvas stays in frame
+	save(grab(page), SECTION, "page-scripts-1")
 
 
 @shot(SECTION, "page-scripts-2")
@@ -360,11 +362,9 @@ def cleanup(page):
 	for name in pages:
 		doc = call(page, "frappe.client.get", doctype="Builder Page", name=name)
 		call(page, "frappe.client.delete", doctype="Builder Page", name=name)
-		# duplicate_page clones the page's client scripts, and deleting the page leaves them behind;
-		# scratch_page gave each clone its own file, so this does not touch the Vitae files
+		# duplicate_page clones the page's client scripts, and deleting the page leaves them behind
 		for row in doc["client_scripts"]:
-			if names(page, "Builder Client Script", name=row["builder_script"]):
-				call(page, "frappe.client.delete", doctype="Builder Client Script", name=row["builder_script"])
+			delete_scratch_script(page, row["builder_script"])
 	if names(page, "Builder Project Folder", folder_name=FOLDER):
 		call(page, "builder.api.delete_folder", folder_name=FOLDER)
 	print(f"deleted {len(pages)} scratch pages")

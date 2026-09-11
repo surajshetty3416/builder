@@ -12,7 +12,7 @@ Learn how to attach JavaScript and CSS to a page from the Code tab, reuse one sc
 1. Open the page in the editor and click **Code** in the left panel, or press Ctrl+Shift+K.
 2. Click **Client Script** to open the client script dialog. **Data Script** next to it opens the Python editor covered in [Data scripts](../dynamic-content/data-script.md).
 
-![The Code tab with its two buttons and the Page Data Preview](images/page-scripts-1.webp)
+![The Code tab with its two buttons and the Page Data Preview, open on a CV page with a print button](images/page-scripts-1.webp)
 
 *The Page Data Preview below the buttons shows what the data script returned; empty braces mean this page has none.*
 

@@ -527,6 +527,9 @@ def edit_component_mode(page):
 	setup(page)
 	open_editor(page, INSTANCES_PAGE, folder=FOLDER)
 	edit_component(page, CARD_NAME)
+	# the list holds every group's components, so filter it down to the scratch pair
+	page.locator(LEFT_PANEL).get_by_placeholder("Search component").fill("Docs components")
+	settle(page, 800)
 	save(grab(page), SECTION, "create-component-3")
 
 
