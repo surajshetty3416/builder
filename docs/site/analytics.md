@@ -9,14 +9,14 @@ Learn how to turn on Builder's built-in analytics and read what they show: views
 
 ## Enable view tracking
 
-1. Open **Settings** from the dashboard sidebar and click **General**.
+1. Open **Settings** from the dashboard sidebar and click [**General**](site-settings.md).
 2. Turn on **Enable View Tracking**. The **Analytics** pane offers the same switch as a button while tracking is off.
 
 ![The Analytics pane while tracking is off](images/analytics-1.webp)
 
 *Tracking is off on a new site.*
 
-From then on every visit to a published page records a view with its route, referrer, browser, time zone and any `source`, `medium` and `campaign` parameters in the address. Each visitor also gets an anonymous id, and a view counts as unique the first time that id is seen on the site. Previews are never counted. Records are folded into the analytics store every ten minutes, so the numbers lag a visit by up to that long.
+From then on every visit to a [published](../pages-and-publishing/preview-and-publish.md) page records a view with its route, referrer, browser, time zone and any `source`, `medium` and `campaign` parameters in the address. Each visitor also gets an anonymous id, and a view counts as unique the first time that id is seen on the site. Previews are never counted. Records are folded into the analytics store every ten minutes, so the numbers lag a visit by up to that long.
 
 ## Track clicks
 

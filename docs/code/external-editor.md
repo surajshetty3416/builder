@@ -5,7 +5,7 @@ sidebar_position: 6
 description: "Edit scripts in VS Code or a fork through the Frappe Script Editor extension."
 ---
 
-Learn how to open a site's scripts, styles, data scripts and head and body HTML in VS Code with the Frappe Script Editor extension, edit them there, and sync each save back to the site.
+Learn how to open a site's [page scripts](page-scripts.md), styles, [data scripts](../dynamic-content/data-script.md) and head and body HTML in VS Code with the Frappe Script Editor extension, edit them there, and sync each save back to the site.
 
 ## Install the extension
 
@@ -30,9 +30,9 @@ Learn how to open a site's scripts, styles, data scripts and head and body HTML 
 
 ## Find a script in the tree
 
-Opening the site lists the site settings first, then the first fifteen pages by name; a search entry filters them and an eye icon shows or hides pages.
+Opening the site lists the site settings first, then the first 15 pages by name; a search entry filters them and an eye icon shows or hides pages.
 
-- The settings entry holds `client-script.js`, `style.css`, `head-code.html` and `body-code.html`: the global script, global style and the site's head and body HTML.
+- The settings entry holds `client-script.js`, `style.css`, `head-code.html` and `body-code.html`: the [global script](global-scripts.md), global style and the site's head and body HTML.
 - Each page holds a `Client Scripts` folder with one `.js` or `.css` file per attached page script, then `data-script.py`, `head-code.html` and `body-code.html`.
 - A `Page Blocks` folder lists every block on the page that carries a block client script, as `client-script.js` inside a folder named after the block.
 
@@ -54,6 +54,6 @@ The editor has no button that opens a script in VS Code. Pick the file in the ex
 
 **Can I create a new script from VS Code?** No. Create the script in the Code tab, then reload the site in the sidebar and it appears under the page.
 
-**Why is a component's script missing from the tree?** The tree covers the site settings, page scripts and the blocks of each page. A block client script that belongs to a component is edited in Builder, as described in [Page scripts and styles](page-scripts.md).
+**Why is a component's script missing from the tree?** The tree covers the site settings, page scripts and the blocks of each page. A block client script that belongs to a component is edited in Builder, as described in [Component scripts and scoped CSS](../components/scripts-and-css.md).
 
 **Where are the keys stored?** In VS Code's secret storage on your machine. Remove the site from the sidebar to forget them, and regenerate the keys in the desk if you suspect they leaked.

@@ -36,10 +36,10 @@ Publishing does three things. It marks the page as published so its route serves
 
 Only the blocks on the canvas are staged. Everything else you change in the editor is saved immediately and, on a published page, visible to the next visitor without a publish:
 
-- Page settings: title, route, favicon, protected page, indexing, folder.
-- Meta description, meta image, canonical URL and language.
-- The head and body HTML, the data script, and page scripts and styles.
-- Design tokens and site settings, which are shared across pages.
+- [Page settings](page-settings.md): title, route, favicon, protected page, indexing, folder.
+- [Meta description, meta image, canonical URL and language](meta-and-seo.md).
+- The head and body HTML, the [data script](../dynamic-content/data-script.md), and [page scripts and styles](../code/page-scripts.md).
+- [Design tokens](../styling/design-tokens.md) and [site settings](../site/site-settings.md), which are shared across pages.
 
 So renaming a route on a live page moves it at once, while a headline you rewrote waits in the draft until you click **Publish Changes**.
 

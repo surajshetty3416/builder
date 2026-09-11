@@ -40,7 +40,7 @@ A block can hold several bound attributes at once, one per property.
 ## Show a block only when a value is truthy
 
 1. Select the block and open **Options**.
-2. Pick a key under **Condition**. The list offers every value in page data; inside a collection it offers the fields of one record.
+2. Pick a key under **Condition**. The list offers every value in page data; inside a [collection](collections.md) it offers the fields of one record.
 3. The block dims on the canvas when the value is falsy and is left out of the rendered page entirely.
 
 Use it for an empty-state message bound to `not_found`, or a badge bound to `is_featured`. The condition takes a key, not a comparison, so compute the boolean in the data script.

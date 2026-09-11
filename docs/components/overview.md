@@ -11,11 +11,11 @@ After this page you can say what a component is, how an instance differs from it
 
 A component is a block, with everything nested inside it, stored under a name so it can be placed on any page. Fronds ships two: the navbar and the footer sit on Home, About and Contact, yet each exists only once. You make one with **Save as Component** on a block's context menu, and the **Components** tab in the left panel lists every component the current page may use. A component saved with **Global Component** unticked is listed on the page it was made on and nowhere else; tick it and every page sees it.
 
-Along with its blocks a component can carry three things of its own: props, a client script with scoped CSS, and a data script. The guides in this section cover each.
+Along with its blocks a component can carry three things of its own: [props](props.md), a [client script with scoped CSS](scripts-and-css.md), and a [data script](component-data.md).
 
 ## Instances follow the component
 
-Dragging a component from the **Components** tab onto the canvas places an instance. An instance is not a copy of the blocks. It records which component it shows, and the canvas and the published page render the component's blocks in its place. Layers paints instances and everything inside them purple, and the blocks inside cannot be deleted, renamed or turned into a collection.
+Dragging a component from the **Components** tab onto the canvas places an instance. An instance is not a copy of the blocks. It records which component it shows, and the canvas and the published page render the component's blocks in its place. Layers paints instances and everything inside them purple, and the blocks inside cannot be deleted, renamed or turned into a [collection](../dynamic-content/collections.md).
 
 ![Home with the Fronds Navbar instance selected in Layers](images/overview-1.webp)
 
@@ -25,9 +25,9 @@ What you can change on an instance is an override: a style, a text, an HTML attr
 
 ## Versions pin what a page shows
 
-Every save of a component records a version, and Builder keeps the last fifty. An instance placed from the editor is pinned to the version current at that moment. When the component is saved again, the instance keeps rendering its pinned version until you update it, so a change to a shared navbar never rewrites a page behind your back. The editor tells you a newer version exists with the arrow badge in the toolbar, **Component updates available**, and updating an instance re-pins it while keeping its overrides.
+Every save of a component records a version, and Builder keeps the last 50. An instance placed from the editor is pinned to the version current at that moment. When the component is saved again, the instance keeps rendering its pinned version until you update it, so a change to a shared navbar never rewrites a page behind your back. The editor tells you a newer version exists with the arrow badge in the toolbar, **Component updates available**, and updating an instance re-pins it while keeping its overrides.
 
-A version in Version History records the pinned component versions too, so restoring an old page brings back the components as they were then.
+A version in [Version History](../pages-and-publishing/version-history.md) records the pinned component versions too, so restoring an old page brings back the components as they were then.
 
 ## Component or block template?
 

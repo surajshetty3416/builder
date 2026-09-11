@@ -33,7 +33,7 @@ Or start from a color you already like: type it into any color field, open the f
 
 1. Click into any color field, such as **Background** or **Text Color**, and type part of a token's name. Pick it from the list, which shows each token's color.
 2. For fonts, open **Family** and choose a token under **Design tokens**.
-3. For dimensions, hover the token's row in the manager and click the copy icon. Paste the copied `var(--…)` handle into any field: **Padding**, **Gap**, **Width** or a row in **More Styles**.
+3. For dimensions, hover the token's row in the manager and click the copy icon. Paste the copied `var(--…)` handle into any field: **Padding**, **Gap**, **Width** or a row in [**More Styles**](custom-css.md).
 
 ![The color token list in a Text Color field](images/design-tokens-2.webp)
 

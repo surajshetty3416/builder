@@ -23,13 +23,13 @@ Publishing saves a version, and **Version History** in the arrow menu next to **
 
 ## The read-only notice
 
-While the site is being updated it accepts no writes. The editor shows **Site is in read-only mode**, with the message that editing is disabled, and holds your changes. Builder checks every ten seconds; when the site is writable again it shows **Site is back online** and saves the draft you were working on. See [Users and invitations](users.md).
+While the site is being updated it accepts no writes, so the editor shows **Site is in read-only mode** and holds your changes until **Site is back online** appears; [Users and invitations](users.md) explains the notice.
 
 ## Frequently asked questions
 
-**Can two people work on one site at once?** Yes, on different pages. Components and design tokens are shared, so an edit to either shows up for everyone on the next load.
+**Can two people work on one site at once?** Yes, on different pages. [Components](../components/overview.md) and [design tokens](../styling/design-tokens.md) are shared, so an edit to either shows up for everyone on the next load.
 
-**Can I watch Bob build a page for someone else?** No. Bob's progress streams only to the person who asked. Open the page once the build is done to see the result.
+**Can I watch [Bob](../bob/meet-bob.md) build a page for someone else?** No. Bob's progress streams only to the person who asked. Open the page once the build is done to see the result.
 
 **Someone overwrote my changes. Can I get them back?** If a version was saved, restore it from **Version History**. Autosaved drafts between versions are not kept.
 

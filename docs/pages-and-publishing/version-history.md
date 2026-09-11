@@ -5,13 +5,13 @@ sidebar_position: 3
 description: "Save a named version, restore one as the draft, and how Bob's revert uses versions."
 ---
 
-Learn how to save a version of a page by hand, look at older versions without touching your work, and restore one as the draft when an edit went wrong. A version is a saved copy of the page's blocks and data script; Builder makes one on every publish, you can make one at will, and Bob makes one before each edit.
+Learn how to save a version of a page by hand, look at older versions without touching your work, and restore one as the draft when an edit went wrong. A version is a saved copy of the page's blocks and data script; Builder makes one on every publish, you can make one at will, and [Bob](../bob/meet-bob.md) makes one before each edit.
 
 ## Open Version History
 
 1. In the editor, click the arrow next to **Publish** and choose **Version History**. The panel replaces the properties panel.
 2. Read the list from the top: **Current version** is your draft, then every saved version, newest first.
-3. Click the back chevron in the panel header to return to the properties panel.
+3. Click the back chevron at the top of the panel to return to the properties panel.
 
 ![The Version History panel with a draft, two publish versions and a named version](images/version-history-1.webp)
 
@@ -21,7 +21,7 @@ A version made by publishing is labeled **Publish**. Builder keeps the 25 most r
 
 ## Save a version by hand
 
-1. Click the bookmark icon in the panel header.
+1. Click the bookmark icon at the top of the panel.
 2. Type a name such as `Before the redesign`, or leave the field empty to label the version by its time.
 3. Click **Save** or press Enter. The toast **Version saved** confirms it.
 
@@ -51,7 +51,7 @@ Restoring replaces the draft's blocks and data script with the version's. The dr
 
 ## Bob's versions
 
-Before every edit Bob makes, Builder saves a version labeled **Before AI edit**. These stay out of the Version History list; they power the **Revert** button on each of Bob's messages in the **Bob AI** tab, which restores the page to that version and removes the message and everything after it. Builder keeps the ten most recent per page. See [Approvals and revert](../bob/approvals-and-revert.md).
+Before every edit Bob makes, Builder saves a version labeled **Before AI edit**. These stay out of the Version History list; they power the **Revert** button on each of Bob's messages in the **Bob AI** tab, which restores the page to that version and removes the message and everything after it. Builder keeps the 10 most recent per page. See [Approvals and revert](../bob/approvals-and-revert.md).
 
 ## Frequently asked questions
 
@@ -59,4 +59,4 @@ Before every edit Bob makes, Builder saves a version labeled **Before AI edit**.
 
 **Where did my versions go after I deleted a page?** Versions belong to their page and are deleted with it.
 
-**Does a version include a component's design?** Yes. A version pins the component versions the page used at the time, so restoring brings back their old look on that page, and warns you if a component was deleted since.
+**Does a version include a component's design?** Yes. A version pins the [component](../components/overview.md) versions the page used at the time, so restoring brings back their old look on that page, and warns you if a component was deleted since.

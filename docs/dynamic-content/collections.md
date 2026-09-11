@@ -16,7 +16,7 @@ Learn how to repeat a block for every record of a list in page data and style th
 
 ![The canvas showing six repeated cards with the collection selected](images/collections-1.webp)
 
-*The canvas renders up to a hundred records; the Layers tab lists the child once, because there is only one design.*
+*The canvas renders up to 100 records; the Layers tab lists the child once, because there is only one design.*
 
 **Convert to Collection**, on a container's context menu, turns the selected container itself into the collection instead of putting it inside a new one. Use it when the container already holds exactly one child that should repeat. Either way Builder asks you to pick a key, and the collection stays empty until you do.
 
@@ -56,4 +56,4 @@ Right-click the collection and choose **Remove Collection**. The block becomes a
 
 **Does a collection work inside a component?** Yes. A collection in a component can repeat over page data, over the component's own data script, or over a prop whose type is an array or an object. See [Components with their own data](../components/component-data.md).
 
-**Is there a limit on records?** The canvas stops at a hundred so the editor stays responsive. The published page renders every record the data script returns, so cap the list with `limit_page_length` in the script.
+**Is there a limit on records?** The canvas stops at 100 so the editor stays responsive. The published page renders every record the data script returns, so cap the list with `limit_page_length` in the script.

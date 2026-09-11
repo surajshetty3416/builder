@@ -19,9 +19,9 @@ Learn how to run one script and one stylesheet on every page of the site, add ta
 
 ## Write the global script and style
 
-The global script and global style live in the site settings and are treated like a page script and page style that every page attaches. On save, Builder writes them to `/files/page_scripts/builder-asset-script.js` and `/files/page_styles/builder-asset-style.css` with a fresh version query, and every page links them before its own page scripts and styles. Clearing an editor deletes its file.
+The global script and global style live in the site settings and are treated like a [page script and page style](page-scripts.md) that every page attaches. On save, Builder writes them to `/files/page_scripts/builder-asset-script.js` and `/files/page_styles/builder-asset-style.css` with a fresh version query, and every page links them before its own page scripts and styles. Clearing an editor deletes its file.
 
-Like page scripts, the global script and global style run on the preview screen and on the published page, not on the canvas.
+Like page scripts, the global script and global style run on the [preview screen](../pages-and-publishing/preview-and-publish.md) and on the published page, not on the canvas.
 
 ## Add head and body HTML
 

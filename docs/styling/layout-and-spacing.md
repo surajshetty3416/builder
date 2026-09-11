@@ -9,7 +9,7 @@ Learn how to lay out a container as a stack or a grid, align and space its child
 
 ## Choose a layout type
 
-1. Select a container, on the canvas or in the Layers tab.
+1. Select a container, on the canvas or in the [Layers](../canvas-and-blocks/layers.md) tab.
 2. In **Layout**, set **Type** to **Stack** to line the children up in one direction, or **Grid** for rows and columns.
 3. For a stack, pick a **Direction**: the right arrow places children side by side, the down arrow one under the other.
 

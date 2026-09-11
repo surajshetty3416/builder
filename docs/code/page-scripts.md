@@ -40,17 +40,13 @@ Page scripts and styles run on the preview screen and on the published page, not
 
 ## Write a block client script
 
-A block client script belongs to a component or a block template, so you write it while editing the component.
-
-1. Right-click an instance and choose **Edit Component**, or double-click the component in the **Components** tab.
-2. Open **Code** and click **Client Script**. The dialog now shows **Block JavaScript**, with a **Block CSS** pane behind the tabs in its title.
-3. Write the JavaScript with `this` as the block's element, click **Save**, then click **Save Component** in the toolbar.
+A block client script belongs to a [component](../components/overview.md) or a block template, so you write it while editing the component: the same **Client Script** button then opens **Block JavaScript** and **Block CSS** instead. [Component scripts and scoped CSS](../components/scripts-and-css.md) walks through it.
 
 ![The client script dialog while editing a component, showing Block JavaScript](images/page-scripts-3.webp)
 
 *Block CSS is scoped to the block on the published page, so a plain `.year` selector cannot leak into the rest of the page.*
 
-On the canvas the script runs inside a sandbox whose strictness the [developer settings](developer-settings.md) choose. See [Client script API](client-script-api.md) for what `this`, `component_data`, `props` and `events` hold.
+On the canvas the script runs inside a sandbox whose strictness the [developer settings](developer-settings.md) choose; [Client script API](client-script-api.md) lists what `this`, `component_data`, `props` and `events` hold.
 
 ## Frequently asked questions
 

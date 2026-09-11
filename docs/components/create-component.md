@@ -5,7 +5,7 @@ sidebar_position: 2
 description: "Convert a selection, edit the source, sync instances, detach, and version history."
 ---
 
-Learn how to save a block as a component, place it on other pages, edit it once for every instance, bring instances up to date, and take an instance back to plain blocks when it should stop following the component.
+Learn how to save a block as a component, place it on other pages, edit it once for every instance, bring instances up to date, and take an instance back to plain blocks.
 
 ## Save a block as a component
 
@@ -26,9 +26,9 @@ Learn how to save a block as a component, place it on other pages, edit it once 
 
 ![The Components tab listing Fronds Footer and Fronds Navbar](images/create-component-2.webp)
 
-*Hover an entry to reveal its delete icon; a search box appears once there are more than ten.*
+*Hover an entry to reveal its delete icon; a search box appears once there are more than 10.*
 
-Layers shows the instance and the blocks inside it in purple. You can restyle any of those blocks, double-click a text to change it, or set a prop, and each change is an override on this instance alone. What you cannot do inside an instance is delete, rename or repeat a block.
+[Layers](../canvas-and-blocks/layers.md) shows the instance and its blocks in purple. Restyle any of them, double-click a text to change it, or set a [prop](props.md): each change is an override on this instance alone. Inside an instance you cannot delete, rename or repeat a block.
 
 ## Edit the component
 
@@ -40,7 +40,7 @@ Layers shows the instance and the blocks inside it in purple. You can restyle an
 
 *The Code tab in this mode holds the component's props, client script and data script.*
 
-The toast that confirms the save offers **Sync in all pages**. It adds any block the component gained to every instance on every page, draft and live, and clears those pages from the cache.
+The toast that confirms the save offers **Sync in all pages**, which adds any block the component gained to every instance on every page, draft and live.
 
 ## Update the instances
 
@@ -70,7 +70,7 @@ The context menu of an instance holds the rest.
 
 ## Delete a component
 
-Hover the component in the **Components** tab and click the delete icon. Builder refuses while the current page uses it; detach or delete those instances first. Instances on other pages lose their content: the canvas shows a Component Missing placeholder, the published page renders nothing for them, and restoring a version that used the component warns you.
+Hover the component in the **Components** tab and click the delete icon. Builder refuses while the current page uses it; detach or delete those instances first. Instances on other pages lose their content: the canvas shows a Component Missing placeholder, the published page renders nothing for them, and restoring a [version](../pages-and-publishing/version-history.md) that used the component warns you.
 
 ## Frequently asked questions
 
@@ -80,4 +80,4 @@ Hover the component in the **Components** tab and click the delete icon. Builder
 
 **Can a component contain another component?** Yes. Place an instance inside the block before you save it, and every instance of the outer component renders the inner one.
 
-**Where does a component live outside Builder?** In a Builder Component record on the site. A page marked as a standard page exports the components it uses with it; see [Standard pages in your app](../code/standard-pages.md).
+**Where does a component live outside Builder?** In a Builder Component record on the site; a [standard page](../code/standard-pages.md) exports the components it uses with it.

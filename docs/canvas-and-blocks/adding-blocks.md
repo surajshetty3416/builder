@@ -5,7 +5,7 @@ sidebar_position: 2
 description: "Drag from the Blocks panel, draw with the container, text and image tools, paste, and the search-blocks shortcut."
 ---
 
-Learn how to put new blocks on a page: drag a block template from the Insert tab, draw with the container, text and image tools, paste from the clipboard, and find any block again with search.
+Learn how to put new blocks on a page: drag a [block template](block-templates.md) from the Insert tab, draw with the container, text and image tools, paste from the clipboard, and find any block again with search.
 
 ## Drag from the Insert tab
 
@@ -21,7 +21,7 @@ Learn how to put new blocks on a page: drag a block template from the Insert tab
 
 1. Press C, or click the **Container** tool, then press on the page and drag out a rectangle. It becomes a child of the container under the pointer.
 2. Press T for **Text** and click where the words should go. The new text block opens for typing straight away.
-3. Press I for **Image**, draw the frame, then pick a file in the upload popover that opens.
+3. Press I for **Image**, draw the image block, then pick a file in the upload popover that opens.
 
 ![The toolbar with the Container tool active](images/adding-blocks-2.webp)
 
@@ -39,7 +39,7 @@ Learn how to put new blocks on a page: drag a block template from the Insert tab
 
 ## Paste blocks
 
-Select a block and press Ctrl+C, then select the block to paste into and press Ctrl+V. The copy goes inside the selected block or, when that block cannot hold children, its nearest container; with nothing selected it lands at the end of the page. Copied blocks carry their components and design tokens, so they paste into another page or another site. An image on the clipboard becomes an image block and HTML becomes an HTML block. Copying with nothing selected offers to copy the whole page, settings and scripts included.
+Select a block and press Ctrl+C, then select the block to paste into and press Ctrl+V. The copy goes inside the selected block or, when that block cannot hold children, its nearest container; with nothing selected it lands at the end of the page. Copied blocks carry their [components](../components/overview.md) and [design tokens](../styling/design-tokens.md), so they paste into another page or another site. An image on the clipboard becomes an image block and HTML becomes an [HTML block](../code/html-and-embeds.md). Copying with nothing selected offers to copy the whole page, settings and scripts included.
 
 ## Find a block
 

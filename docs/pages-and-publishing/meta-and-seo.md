@@ -36,7 +36,7 @@ Builder writes these three values as the page's `title`, `description` and `imag
 
 *The switch adds a robots meta tag with noindex and nofollow; the page stays reachable by anyone who has the link.*
 
-Use it for thank-you pages, drafts you share by link, and campaign variants. If the whole site should stay private, rules in **Global**, **Robots** and a protected page are stronger tools; see [Robots and indexing](../site/robots-indexing.md).
+Use it for thank-you pages, drafts you share by link, and campaign variants. If the whole site should stay private, rules in **Global**, **Robots** and a [protected page](../dynamic-content/protected-pages.md) are stronger tools; see [Robots and indexing](../site/robots-indexing.md).
 
 ## Add tags Builder has no field for
 

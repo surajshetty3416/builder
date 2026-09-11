@@ -23,7 +23,7 @@ Learn how to move blocks around a page: reorder them by dragging, drop them into
 2. Drag over the outer edges of a container instead to drop beside it, in its parent. This is how you reorder past a container that sits flush against its neighbors.
 3. Drag over an empty container to drop inside it at the position its first child will take.
 
-A purple line means the target is inside a component instance. Blocks inside a component cannot be dragged, and the root cannot move. A block with an absolute or fixed **Position** moves freely by the pointer instead of reordering; drop rules do not apply to it.
+A purple line means the target is inside a [component instance](../components/overview.md). Blocks inside a component cannot be dragged, and the root cannot move. A block with an absolute or fixed [**Position**](../styling/size-and-position.md) moves freely by the pointer instead of reordering; drop rules do not apply to it.
 
 ## Wrap in a container
 
@@ -36,7 +36,7 @@ A purple line means the target is inside a component instance. Blocks inside a c
 
 ## Stack versus grid parents
 
-1. Select the parent container and, under **Layout**, switch **Type** between **Stack** and **Grid**.
+1. Select the parent container and, under [**Layout**](../styling/layout-and-spacing.md), switch **Type** between **Stack** and **Grid**.
 2. In a stack, set **Direction** to run the children across or down; the drop line follows the direction, and wrapped rows are read row by row.
 3. In a grid, set **Columns** and **Rows**. Children fill the cells in order, the drop line marks the cell a dragged block will take, and a child selected inside a grid shows no resize handles: give it a **Col Span** and **Row Span** instead.
 

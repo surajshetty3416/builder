@@ -19,7 +19,7 @@ The [data script](../dynamic-content/data-script.md) raised. A key you never set
 
 1. Open the page in the editor and read the toast's description; it names the failing line.
 2. Open the **Code** tab and guard the lookup, for example `if not data.post: redirect("/blog")`; `redirect(location)` is available inside the script.
-3. Reload the editor until the toast stops, then click **Publish Changes**.
+3. Reload the editor until the toast stops, then click [**Publish Changes**](../pages-and-publishing/preview-and-publish.md).
 
 ## A data script fails with `module has no attribute 'get_list'`
 
@@ -86,7 +86,7 @@ The editor parses the draft blocks, falling back to the live blocks, before draw
 
 1. Open **Version History** from the arrow next to **Publish** and restore an earlier version; each restore rewrites the draft.
 2. If every version fails, clear the draft from `bench --site <site> console` with `frappe.db.set_value("Builder Page", "<page name>", "draft_blocks", None)` and `frappe.db.commit()`; the editor then loads the live blocks.
-3. For the component warning, delete the instance or recreate the component from the **Components** tab.
+3. For the component warning, delete the instance or recreate the [component](../components/create-component.md) from the **Components** tab.
 
 ## Images are not converted to WebP, or an upload fails
 

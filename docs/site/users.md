@@ -18,7 +18,7 @@ Learn how to give someone else access to Builder on your site, what the invitati
 
 *One dialog, any number of addresses.*
 
-Each address receives an email with a link that stays valid for three days. Accepting it creates the user if they are new, grants the Website Manager role, and opens the dashboard.
+Each address receives an email with a link that stays valid for three days. Accepting it creates the user if they are new, grants the Website Manager role, and opens the [dashboard](../pages-and-publishing/dashboard.md).
 
 ## Roles Builder needs
 
@@ -42,6 +42,6 @@ While a site is being updated, for example during a migration on Frappe Cloud, i
 
 **Can I give someone access to one page only?** No. Every member can open every page on the site.
 
-**The invitee says the link does not work.** Invitations expire after three days, and a cancelled one shows the same error. Send a new invitation with **Resend**, or invite the address again.
+**The invitee says the link does not work.** Invitations expire after three days, and a canceled one shows the same error. Send a new invitation with **Resend**, or invite the address again.
 
 **Why is the list empty on my site?** It shows only enabled users of the system type with one of the two roles. The built-in Administrator account is never listed.

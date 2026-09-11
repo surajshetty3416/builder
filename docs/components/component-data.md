@@ -38,7 +38,7 @@ It runs on the server for every instance on every render, in the sandbox describ
 
 A single value binds like a prop: select the block, click the plus icon next to **Content**, choose **Set Dynamic Value**, and pick the key from the same list as the props.
 
-A list becomes a collection:
+A list becomes a [collection](../dynamic-content/collections.md):
 
 1. Design one row inside the component, then right-click it and choose **Repeat Block**.
 2. In the properties panel, open **Collection** and pick `rows` under **Key**. The list offers every list in component data, and every Array or Object prop.
@@ -63,7 +63,7 @@ A page's blocks are JSON, and an instance is a block that names its component. W
 }
 ```
 
-`extendedFromComponent` is the component's ID from the Builder Component record. `props` holds the declarations you override, each with its `value` filled in. `children` must mirror the component's blocks, one entry per block with `referenceBlockId` set to that block's ID and `isChildOfComponent` set to the component ID; **Sync Component** on the instance fills them in. Without a `componentVersion` the instance is not pinned and always renders the latest save.
+`extendedFromComponent` is the component's ID from the Builder Component record. `props` holds the declarations you override, each with its `value` filled in. `children` must mirror the component's blocks, one entry per block with `referenceBlockId` set to that block's ID and `isChildOfComponent` set to the component ID; [**Sync Component**](create-component.md) on the instance fills them in. Without a `componentVersion` the instance is not pinned and always renders the latest save.
 
 ## Frequently asked questions
 

@@ -15,7 +15,7 @@ This page lists every option under **Developer** in the **Global** group of the 
 
 | Label | Field | Values | Default | Effect |
 | --- | --- | --- | --- | --- |
-| **Execute Block Client Scripts in Editor** | `execute_block_scripts_in_editor` | `Don't Execute`, `Restricted`, `Unrestricted` | `Restricted` | How the canvas runs the JavaScript of a block client script. `Don't Execute` also stops the block's HTML attributes from being applied on the canvas. |
+| **Execute Block Client Scripts in Editor** | `execute_block_scripts_in_editor` | `Don't Execute`, `Restricted`, `Unrestricted` | `Restricted` | How the canvas runs the JavaScript of a [block client script](../components/scripts-and-css.md). `Don't Execute` also stops the block's HTML attributes from being applied on the canvas. |
 | **Prevent Click Emulation** | `restrict_click_handlers` | On, off | On | In `Restricted` mode, adding or removing a `click` or `dblclick` listener from a block script throws, so a script cannot swallow the clicks you use to select blocks. |
 
 The pane closes with a note: block scripts are executed in a sandboxed environment, which may have limitations and might not perfectly replicate live site behavior, and executing untrusted scripts could be unsafe.
@@ -45,6 +45,6 @@ Developer mode is a site setting, `developer_mode` in the site config, not an op
 | --- | --- |
 | The **Standard Page** switch and the **App** select | **Settings**, **Current Page**, **General**; see [Standard pages in your app](standard-pages.md) |
 | Export of standard pages, their scripts and components into the app on every save | Server side, on save |
-| **Save as Block Template** on a block, and editing a block template by double-clicking it in **Insert** | Block context menu and the Insert tab |
-| The **Domains** entry in site settings, also shown on Frappe Cloud sites | **Settings**, **Global** |
-| Editing and deleting the source pages of a shipped template group | The editor |
+| [**Save as Block Template**](../canvas-and-blocks/block-templates.md) on a block, and editing a block template by double-clicking it in **Insert** | Block context menu and the Insert tab |
+| The [**Domains**](../site/domains.md) entry in site settings, also shown on Frappe Cloud sites | **Settings**, **Global** |
+| Editing and deleting the source pages of a shipped [template group](../getting-started/templates.md) | The editor |

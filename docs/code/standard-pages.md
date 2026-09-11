@@ -9,7 +9,7 @@ Learn how to mark a page as standard so Builder exports it into a Frappe app's s
 
 ## Before you start
 
-Exporting writes into the app's source tree, so it only happens on a site with developer mode on. Run `bench --site <site> set-config developer_mode 1` on your bench and restart. Without developer mode the **Standard Page** switch is hidden, unless the page is already standard, in which case it shows locked.
+Exporting writes into the app's source tree, so it only happens on a site with [developer mode](developer-settings.md) on. Run `bench --site <site> set-config developer_mode 1` on your bench and restart. Without developer mode the **Standard Page** switch is hidden, unless the page is already standard, in which case it shows locked.
 
 ## Mark the page
 
@@ -31,9 +31,9 @@ Everything lands under `builder_files` in the app:
 | --- | --- |
 | `builder_files/pages/<page>/<page>.json` | The page record with its draft blocks |
 | `builder_files/pages/<page>/data_script.py` | The data script |
-| `builder_files/client_scripts/<script>/` | A `.json` record plus `client_script.js` or `client_script.css` for each attached page script |
-| `builder_files/components/` | Each component the page uses |
-| `builder_files/fonts/` and `builder_files/variables/` | Fonts and design tokens the blocks reference |
+| `builder_files/client_scripts/<script>/` | A `.json` record plus `client_script.js` or `client_script.css` for each attached [page script](page-scripts.md) |
+| `builder_files/components/` | Each [component](../components/overview.md) the page uses |
+| `builder_files/fonts/` and `builder_files/variables/` | Fonts and [design tokens](../styling/design-tokens.md) the blocks reference |
 | `public/builder_assets/` | Images and other files the blocks link to, with the links rewritten |
 
 The export takes the draft, not the live version, so what ships is what you see on the canvas. Attached page scripts and components export again on their own saves as well, so the app stays current without touching the page.
@@ -50,7 +50,7 @@ The exported files are ordinary source files. Commit them with the app, and chec
 
 ## Frequently asked questions
 
-**Why does saving fail with "Template pages can only be modified in developer mode"?** That page belongs to a shipped template group, which is a different mechanism from standard pages. Such pages are read-only without developer mode; create a page from the template instead of editing the original.
+**Why does saving fail with "Template pages can only be modified in developer mode"?** That page belongs to a shipped [template group](../getting-started/templates.md), which is a different mechanism from standard pages. Such pages are read-only without developer mode; create a page from the template instead of editing the original.
 
 **Can a standard page be published?** Yes. Publish it as usual. The published flag is part of the exported record, so a site that installs the app gets the page in the same state.
 

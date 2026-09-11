@@ -9,7 +9,7 @@ Learn how to select blocks, move around a page and check it at every breakpoint 
 
 ## Select blocks
 
-1. Click a block to select it. The Layers tab opens on it and the properties panel shows its sections.
+1. Click a block to select it. The [Layers](layers.md) tab opens on it and the properties panel shows its sections.
 2. Hold Shift and click another block in the same container to select every block between them.
 3. Press an arrow key to walk the tree: Up and Down for the previous and next block, Left for the parent, Right for the first child.
 4. Click the gray area beside the page to clear the selection.
@@ -39,7 +39,7 @@ While you drag a resize handle, a pink guide appears when the edge lines up with
 1. Click the tablet or phone icon in the bar above the page to show that view next to the desktop one; click again to hide it.
 2. Hold Ctrl or Cmd and click an icon to show only that view.
 3. Click a view's label, or any block inside it, to make it the active breakpoint. The Layers tab names the active one at the top.
-4. Change a property while Tablet or Mobile is active and it applies to that breakpoint only. Right-click the block and choose **Reset Overrides** to drop those changes.
+4. Change a property while Tablet or Mobile is active and it applies to that breakpoint only; [Responsive design](../styling/responsive.md) covers overrides and how to take them back.
 
 ![Desktop and Mobile views side by side](images/canvas-3.webp)
 
@@ -47,8 +47,7 @@ While you drag a resize handle, a pink guide appears when the edge lines up with
 
 ## Preview dark mode
 
-1. Click the moon icon at the left of the breakpoint bar, or press Ctrl+Shift+D.
-2. Check the page: design tokens switch to their dark values and images to their dark-mode files. Click the sun icon to go back.
+Click the moon icon at the left of the breakpoint bar, or press Ctrl+Shift+D, to see the page with the dark values of its [design tokens](../styling/design-tokens.md) and images; the sun icon goes back. Giving them those values is covered in [Light and dark mode](../styling/dark-mode.md).
 
 ![The canvas in dark mode](images/canvas-4.webp)
 
@@ -62,4 +61,3 @@ While you drag a resize handle, a pink guide appears when the edge lines up with
 
 **Why does Delete only hide my block on mobile?** While Tablet or Mobile is active, Delete hides the block for that breakpoint so the desktop layout stays intact. Hold Shift and press Delete to remove it everywhere.
 
-**Does the canvas dark mode change what visitors see?** No, it is a preview. Visitors get dark mode from their system setting, or from a **Theme Switcher** block template if you add one.

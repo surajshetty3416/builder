@@ -40,7 +40,7 @@ The published page serves the right file to the visitor's scheme and skips the d
 ## Turn automatic dark mode off
 
 1. Click the gear in the toolbar to open **Settings**.
-2. Under Global, open **General** and switch on **Disable Auto Dark Mode**.
+2. Under Global, open [**General**](../site/site-settings.md) and switch on **Disable Auto Dark Mode**.
 
 ![The Disable Auto Dark Mode switch](images/dark-mode-2.webp)
 
@@ -48,7 +48,7 @@ The published page serves the right file to the visitor's scheme and skips the d
 
 ## Add a switch for visitors
 
-1. Open **Insert** (Ctrl+Shift+I) and drag **Theme Switcher** from **Basic** onto the page, usually into the navbar.
+1. Open **Insert** (Ctrl+Shift+I) and drag the **Theme Switcher** [block template](../canvas-and-blocks/block-templates.md) from **Basic** onto the page, usually into the navbar.
 2. Publish. The switch flips the page between light and dark and remembers the choice in the visitor's browser.
 
 The Fronds navbar already carries one, next to its button.

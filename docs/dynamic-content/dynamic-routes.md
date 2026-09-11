@@ -18,7 +18,7 @@ Learn how to serve one page for many records by putting a route variable in its 
 
 *The sample value is stored in your browser for this page, so each editor keeps its own and a visitor never sees it.*
 
-The same field is **Page Route** under **General** in **Settings**. Builder marks the page as a dynamic route when the route contains a colon, and the mark clears when you remove it.
+The same field is [**Page Route**](../pages-and-publishing/page-settings.md) under **General** in **Settings**. Builder marks the page as a dynamic route when the route contains a colon, and the mark clears when you remove it.
 
 ## Read the variable in the data script
 
@@ -52,7 +52,7 @@ Make the card a collection over `countries`, bind its title to `name`, and give 
 
 ## Publish and check
 
-1. Click **Publish** on both pages. A dynamic route only answers once the page is published; before that, use the preview.
+1. Click **Publish** on both pages. A dynamic route only answers once the page is published; before that, use the [preview](../pages-and-publishing/preview-and-publish.md).
 2. Open `/docs-countries` and follow a link. The address `/docs-country/in` renders India; `/docs-country/zz` redirects to the list.
 
 A fixed route always wins over a dynamic one, so a page at `docs-country/all` is served for that address even while `docs-country/:code` exists.
@@ -65,7 +65,7 @@ Every rendered address gets a `<link rel="canonical">` pointing at itself, which
 
 **Can I use a query parameter instead?** Yes, and the script reads it the same way, `frappe.form_dict.get("code")`. A route variable gives each record a clean address that search engines index separately, which a query parameter does not.
 
-**Why does the editor show the wrong record?** The sample value under **URL Variables** is stale. Open the **Route** popover and change it; the **Data Preview** refreshes at once. Opening the editor from a live dynamic page passes that page's variables along automatically.
+**Why does the editor show the wrong record?** The sample value under **URL Variables** is stale. Open the **Route** popover and change it; the **Data Preview** refreshes at once. Opening the editor from a live dynamic page passes that page's route variables along automatically.
 
 **What does a visitor get for a value with no record?** Whatever your script decides. Without a `redirect`, the page renders with `country` unset and every bound block falls back to its designed text, so add the redirect or a visibility condition on an empty-state block.
 

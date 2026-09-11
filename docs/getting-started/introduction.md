@@ -17,8 +17,8 @@ Frappe Builder is a visual website builder that runs on the Frappe Framework. Yo
 - **Responsive by design.** Desktop, tablet and mobile views sit side by side, and any style can be overridden per breakpoint.
 - **Light and dark mode.** Sites follow the visitor's system preference, with a manual switch and per-token dark values.
 - **A built-in CMS.** [Data scripts](../dynamic-content/data-script.md) fetch records from your doctypes, [collections](../dynamic-content/collections.md) render lists, and [dynamic routes](../dynamic-content/dynamic-routes.md) turn one page into a detail page for every record.
-- **[Components](../components/overview.md) and [design tokens](../styling/design-tokens.md).** Reuse a navbar or a card across pages, and retheme a whole site by editing a color or font token.
-- **[Bob](../bob/meet-bob.md), the AI site builder.** Describe a page and Bob builds it in your site's own style, reusing your components and tokens, and asks before doing anything sensitive.
+- **Components and design tokens.** Reuse a navbar or a card across pages as a [component](../components/overview.md), and retheme a whole site by editing a color or font [token](../styling/design-tokens.md).
+- **Bob, the AI site builder.** Describe a page and [Bob](../bob/meet-bob.md) builds it in your site's own style, reusing your components and tokens, and asks before doing anything sensitive.
 - **One-click publishing.** Publish, unpublish, restore a [version](../pages-and-publishing/version-history.md), add a [custom domain](../site/domains.md), and read page [analytics](../site/analytics.md) without leaving the editor.
 - **Fast pages.** Builder ships only the HTML and CSS a page needs, so published pages score well on Lighthouse out of the box.
 

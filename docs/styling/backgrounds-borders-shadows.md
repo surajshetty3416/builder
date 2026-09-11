@@ -10,7 +10,7 @@ Learn how to fill a block with a color, gradient or image, give it a border and 
 ## Set a background
 
 1. Select the block and open **Style**.
-2. Type into **Background**: a hex color, the name of a color token from the list, or an image address. Or click the color square in front of the field to open the picker.
+2. Type into **Background**: a hex color, the name of a [color token](design-tokens.md) from the list, or an image address. Or click the color square in front of the field to open the picker.
 3. Use the picker's three tabs: a color tab with a spectrum and recently used colors, an image tab, and a gradient tab with **Linear** and **Radial** gradients built from color stops.
 
 ![The background picker on a Fronds feature card](images/backgrounds-borders-shadows-2.webp)
@@ -23,7 +23,7 @@ Learn how to fill a block with a color, gradient or image, give it a border and 
 2. Switch between **Fill & crop**, **Fit** and **Auto**. With **Fill & crop**, drag the dot on the preview to choose the focal point that always stays visible.
 3. With **Fit** or **Auto**, pick a repeat mode from the four icons. The trash icon clears the image and its settings.
 
-You can also hold Shift and drop an image file from your computer onto a container to make it the background. For an image hosted elsewhere, the **Serve Locally** button under **Background** copies it to your site as WebP.
+You can also hold Shift and drop an image file from your computer onto a container to make it the background. For an image hosted elsewhere, the **Serve Locally** button under **Background** copies it to your site as WebP; see [Assets](assets.md).
 
 ## Borders and corners
 

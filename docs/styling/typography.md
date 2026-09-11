@@ -45,7 +45,7 @@ The color of text is not here: set **Text Color** in the **Style** section, wher
 
 **Why is the family gray?** A gray value is inherited: from the desktop breakpoint while you edit tablet or mobile, or from the component an instance comes from. Type over it to store a value for this block, or leave it to keep following the source.
 
-**Can I change the heading level?** Yes, but not here. Double-click the text and use the H1, H2, H3 toolbar, or change **Tag** in the **Accessibility** section.
+**Can I change the heading level?** Yes, but not here. Double-click the text and use the H1, H2, H3 toolbar, or change **Tag** in the [**Accessibility**](custom-css.md) section.
 
 **How do I make one word bold?** Double-click the text, select the word and use the toolbar that appears. **Weight** applies to the whole block.
 

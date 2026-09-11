@@ -18,9 +18,9 @@ This page lists every kind of block Builder places on a page, what each one rend
 | Dimension | Width, Min Width, Max Width, Height, Min Height, Max Height | |
 | Spacing | Margin, Padding | Margin is hidden for the root |
 | Transition | Speed, then Timing and Properties once a speed is set | Multiple selection |
-| Options | Class, and a visibility Condition evaluated in preview | Condition is hidden for the root |
+| Options | Class, and a visibility Condition that dims the block on the canvas and leaves it out of the rendered page | Condition is hidden for the root |
 | Position | Position and the offsets | Root, multiple selection |
-| Data Key | Key, Type, Property: the page data value the block shows | Collections |
+| Data Key | Key, Type, Property: the [page data](../dynamic-content/binding-data.md) value the block shows | Collections |
 | Accessibility | Tag, Aria Label, Role, Tab Index | Tag is hidden for the root |
 | HTML Attributes | Raw attributes set on the block's tag | |
 | More Styles | Any CSS property by name | Multiple selection |
@@ -30,9 +30,9 @@ This page lists every kind of block Builder places on a page, what each one rend
 ## Container
 
 - Renders a `div` or `section` and holds other blocks. **Type** under Layout decides whether its children stack or fill a grid.
-- Add it with the **Container** tool (C), with **Quick Stack** or **Quick Grid** from the Insert tab, or by selecting blocks and choosing **Wrap in Container**. Double-click an empty container to put a text block inside it.
+- Add it with the **Container** tool (C), with **Quick Stack** or **Quick Grid** from the [Insert tab](block-templates.md), or by selecting blocks and choosing **Wrap in Container**. Double-click an empty container to put a text block inside it.
 - Adds nothing beyond the common sections, but it is the only kind whose Typography sets a **Family** and **Weight** that the text inside inherits, and the only kind the context menu offers **Convert to Collection** for.
-- In the Layers tab its icon shows its layout: columns for a row, rows for a column, a grid for a grid.
+- In the [Layers](layers.md) tab its icon shows its layout: columns for a row, rows for a column, a grid for a grid.
 
 ## Text
 
@@ -45,7 +45,7 @@ This page lists every kind of block Builder places on a page, what each one rend
 
 - Renders an `img`.
 - Add it with the **Image** tool (I), by dropping or pasting an image file onto the canvas, or by setting **Image URL** on a placeholder. Dropping a file on an existing image replaces its source, and double-clicking one opens the file picker.
-- Adds **Image Options**: **Image URL** with **Upload**, a **Dark Mode** file, **Image Fit** (**Fit Inside**, **Fill & Crop**, **Stretch**, **Original Size**) and a focal point, plus **Alt Text**. A **Serve Locally** button appears for a remote image and **Convert to WebP** for a local JPEG or PNG.
+- Adds **Image Options**: **Image URL** with **Upload**, a **Dark Mode** file, **Image Fit** (**Fit Inside**, **Fill & Crop**, **Stretch**, **Original Size**) and a focal point, plus **Alt Text**. A **Serve Locally** button appears for a remote image and **Convert to WebP** for a local JPEG or PNG; see [Assets](../styling/assets.md).
 - Has no Layout or Typography section.
 
 ## Link
@@ -83,7 +83,7 @@ This page lists every kind of block Builder places on a page, what each one rend
 
 ## HTML
 
-- Renders whatever markup it holds. Any block whose content starts with a tag counts, so an inline SVG icon is an HTML block too.
+- Renders whatever markup it holds; see [HTML blocks and embeds](../code/html-and-embeds.md). Any block whose content starts with a tag counts, so an inline SVG icon is an HTML block too.
 - Add it with **Embed** from the Advanced category, or by pasting HTML or an SVG onto the canvas. Pasting HTML while an HTML block is selected replaces its content.
 - Adds **HTML Options**: the **HTML** editor with an **Expand** button that opens it in a dialog, which double-clicking the block or choosing **Edit HTML** also opens. An inline SVG larger than the limit gets **Convert to Image File**, which uploads it and swaps in an image block.
 - Has no Layout section, and a Link section only when it is an SVG. It shows no resize handles unless it is an SVG or an `iframe`.

@@ -9,7 +9,7 @@ This page lists everything the Layers tab does: the tree of every block on the p
 
 ## Open the tab
 
-Press Ctrl+Shift+L or click the Layers icon in the tab strip. Selecting a block on the canvas opens the tab as well, unless Code or Bob AI is open. The label at the top names the active breakpoint, Desktop, Tablet or Mobile, which is the view your edits apply to.
+Press Ctrl+Shift+L or click the Layers icon in the tab strip. Selecting a block on the canvas opens the tab as well, unless Code or Bob AI is open. The label at the top names the active [breakpoint](../styling/responsive.md), Desktop, Tablet or Mobile, which is the view your edits apply to.
 
 ![The Layers tab with the Features section expanded down to a text block](images/layers-1.webp)
 
@@ -21,11 +21,11 @@ Press Ctrl+Shift+L or click the Layers icon in the tab strip. Selecting a block 
 | --- | --- |
 | Name | The block's own name, or its tag followed by its text when it has no name. Give blocks names so the tree reads like a table of contents. |
 | Chevron | Shown on any block with children. Click it to expand or collapse that block. |
-| Icon | The block kind: a hash for the root, a square for a container, columns or rows for a container laid out as a row or column, a grid for a grid, a type glyph for text, an image, a film strip for video, a link, code for an HTML block, an aperture for an SVG, a database for a collection, and a dashboard for a component instance. |
+| Icon | The block kind: a hash for the root, a square for a container, columns or rows for a container laid out as a row or column, a grid for a grid, a type glyph for text, an image, a film strip for video, a link, code for an [HTML block](../code/html-and-embeds.md), an aperture for an SVG, a database for a [collection](../dynamic-content/collections.md), and a dashboard for a [component instance](../components/overview.md). |
 | Dimmed row | The block is hidden on the active breakpoint, or one of its parents is. |
 | Blue ring | The selected block. A row also highlights when you hover its block on the canvas, and the canvas highlights the block when you hover its row. |
 
-Selecting a block expands every parent above it. Press Left with a block selected to collapse it, and Right to expand it and move to its first child. **Expand All Layers** and **Collapse All Layers** are commands in the command palette, opened with Ctrl+K.
+Selecting a block expands every parent above it. Press Left with a block selected to collapse it, and Right to expand it and move to its first child. **Expand All Layers** and **Collapse All Layers** are commands in the [command palette](command-palette.md), opened with Ctrl+K.
 
 ## Select
 
@@ -40,7 +40,7 @@ Because a click on the canvas selects the innermost block under the pointer, the
 
 ## Rename
 
-Double-click a name, type the new one and press Enter, or right-click the row and choose **Rename**. The name is shown in the tree and in Search Block results.
+Double-click a name, type the new one and press Enter, or right-click the row and choose **Rename**. The name is shown in the tree and in [Search Block](adding-blocks.md) results.
 
 ## Hide and show
 
@@ -56,4 +56,4 @@ Right-click a row for the same menu the canvas offers, plus **Rename**. For a co
 
 ## Read-only tree
 
-While a version is previewed, or on a page you cannot edit, the tree still shows and selects blocks but renaming, hiding and every menu action that changes the page are disabled.
+While a [version](../pages-and-publishing/version-history.md) is previewed, or on a page you cannot edit, the tree still shows and selects blocks but renaming, hiding and every menu action that changes the page are disabled.

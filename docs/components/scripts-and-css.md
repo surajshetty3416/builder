@@ -23,8 +23,8 @@ Learn how to give a component behavior and styles of its own: a client script th
 Builder wraps the JavaScript as `async function (component_data, props)` and calls it once for each rendered instance, with `this` set to the instance's root in the DOM.
 
 - `props` holds the instance's prop values, already typed: numbers, booleans, and parsed arrays and objects.
-- `component_data` holds whatever the component's data script put under `component.component_data`, or an empty object.
-- The call happens right after the instance's own markup, before page scripts run and before `window.page_data` exists.
+- `component_data` holds whatever the component's [data script](component-data.md) put under `component.component_data`, or an empty object.
+- The call happens right after the instance's own markup, before [page scripts](../code/page-scripts.md) run and before `window.page_data` exists.
 
 ```javascript
 const price = this.querySelector(".card-price");
@@ -33,7 +33,7 @@ price.textContent = "$" + Math.round(Number(props.price)) + " / month";
 
 Give the blocks the script needs a **Class** under **Options** and find them with `this.querySelector`. Never search from `document`: the same code runs for every instance, and two instances on one page must not touch each other's blocks.
 
-On the canvas the script runs too, in the Restricted mode set under the developer settings, and again whenever a prop or the component data changes. There `window`, `setTimeout` and `setInterval` are undefined and writing `innerHTML` throws, so set what is visible first and wire timers and listeners after, guarded with `typeof window !== "undefined"`. Return a function and the canvas calls it before the next run; the full rules are in [Client script API](../code/client-script-api.md).
+On the canvas the script runs too, in the Restricted mode set under the [developer settings](../code/developer-settings.md), and again whenever a prop or the component data changes. There `window`, `setTimeout` and `setInterval` are undefined and writing `innerHTML` throws, so set what is visible first and wire timers and listeners after, guarded with `typeof window !== "undefined"`. Return a function and the canvas calls it before the next run; the full rules are in [Client script API](../code/client-script-api.md).
 
 ## Scoped CSS
 

@@ -40,7 +40,7 @@ Learn how to give a component props, bind the blocks inside it to those props, a
 
 *Page data is absent from this list while you edit a component, because a component must render on any page.*
 
-The same plus icon sits on **Image URL**, **Link To**, **Background** and the other properties that accept a value from data, so a prop can drive an image, a link or a color. Under **Options**, **Condition** takes a boolean prop to show a block only when it is true. A collection can repeat over an Array or Object prop; see [Components with their own data](component-data.md).
+The same plus icon sits on **Image URL**, **Link To**, **Background** and the other properties that accept a value from data, so a prop can drive an image, a link or a color. Under **Options**, **Condition** takes a boolean prop to show a block only when it is true. A [collection](../dynamic-content/collections.md) can repeat over an Array or Object prop; see [Components with their own data](component-data.md).
 
 ## Set values per instance
 
@@ -56,7 +56,7 @@ Every prop also reaches the component's scripts as `props`; see [Component scrip
 
 ## Frequently asked questions
 
-**Can an instance take a prop value from page data?** Yes. The plus icon next to a prop under **Component Options** offers **Set Dynamic Value** with the page's data keys, so a card on a detail page can show the record's title.
+**Can an instance take a prop value from page data?** Yes. The plus icon next to a prop under **Component Options** offers **Set Dynamic Value** with the page's [data keys](../dynamic-content/binding-data.md), so a card on a detail page can show the record's title.
 
 **Do blocks inside the component see props of an outer component?** Yes. Props are passed down, so an instance nested inside another component can bind to the outer one's props, and its own win when names clash.
 

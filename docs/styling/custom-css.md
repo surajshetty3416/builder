@@ -2,7 +2,7 @@
 title: "Custom CSS and attributes"
 slug: "custom-css"
 sidebar_position: 11
-description: "More styles, raw CSS properties, class names, custom attributes, accessibility attributes."
+description: "More styles, custom CSS properties, class names, custom attributes, accessibility attributes."
 ---
 
 Learn how to reach CSS the panel has no control for, name blocks with CSS classes and HTML attributes, set accessibility attributes, and attach a stylesheet to one page or to the whole site.
@@ -20,11 +20,11 @@ Learn how to reach CSS the panel has no control for, name blocks with CSS classe
 ## Name a block
 
 1. Open **Options** and type one or more names into **Class**, separated by commas.
-2. Refer to them from a stylesheet or a client script. Builder styles the block through a class of its own, so yours stays free for your rules.
+2. Refer to them from a stylesheet or a [client script](../code/page-scripts.md). Builder styles the block through a class of its own, so yours stays free for your rules.
 
 ## Set attributes
 
-1. Open **HTML Attributes**, type a name and a value, and click **Add**. Use it for `data-` attributes, `id` or anything a script or an embed needs. A value can also be bound to page data.
+1. Open **HTML Attributes**, type a name and a value, and click **Add**. Use it for `data-` attributes, `id` or anything a script or an embed needs. A value can also be bound to [page data](../dynamic-content/binding-data.md).
 2. Open **Accessibility** to change the block's **Tag**, for example to `nav`, `section` or `header`, and to set **Aria Label**, **Role** and **Tab Index**.
 
 ![Options, Accessibility and HTML Attributes on a button](images/custom-css-2.webp)

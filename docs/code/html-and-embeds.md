@@ -2,7 +2,7 @@
 title: "HTML blocks and embeds"
 slug: "html-and-embeds"
 sidebar_position: 5
-description: "Raw HTML, third-party embeds, YouTube and video templates, sanitising rules, inline styles that must use var()."
+description: "The HTML block for embeds and hand-written markup, inline style and script tags, and what the canvas renders versus the published page."
 ---
 
 Learn how to add an HTML block, edit its markup in the HTML dialog, embed a video or a map with an iframe, and know what the canvas shows compared with the published page.
@@ -39,18 +39,18 @@ Any embed code from a third party works as the block's markup, for example a You
 
 A map or a form from another service pastes in the same way. Set the block's own width and height in the properties panel and let the iframe fill it with `width="100%"`.
 
-For the two common cases the Insert tab has block templates under **Media**: **YouTube** takes a video address as a prop and builds the embed for you, and **Video** is a video block that plays a file with the **Video Options** section.
+For the two common cases the Insert tab has [block templates](../canvas-and-blocks/block-templates.md) under **Media**: **YouTube** takes a video address as a prop and builds the embed for you, and **Video** is a [video block](../styling/assets.md) that plays a file with the **Video Options** section.
 
 ## Style and script tags inside the block
 
 The markup is inserted into the published page as you wrote it, so a `<style>` or `<script>` tag inside the block works there. Two habits keep it tidy:
 
 - Add a CSS class to the outer tag and start your selectors with it; a bare `p` rule in an HTML block styles every paragraph on the page.
-- Write colors as `var(--token)` rather than fixed values. A design token has a light and a dark value, so the embed follows dark mode; a hex value does not.
+- Write colors as `var(--token)` rather than fixed values. A [design token](../styling/design-tokens.md) has a light and a dark value, so the embed follows dark mode; a hex value does not.
 
 ## Canvas versus published page
 
-On the canvas the block renders its markup, but any `<script>` inside it does not run, and an overlay catches clicks so you can select the block. On the preview screen and on the published page the scripts run and the overlay is gone.
+On the canvas the block renders its markup, but any `<script>` inside it does not run, and an overlay catches clicks so you can select the block. On the [preview screen](../pages-and-publishing/preview-and-publish.md) and on the published page the scripts run and the overlay is gone.
 
 Inline SVG pasted as an HTML block gets a **Convert to Image File** button in the properties panel once it grows past 20 KB, which uploads the drawing as a file and swaps in an image block.
 

@@ -35,7 +35,7 @@ A route can hold a variable, `docs-country/:code`. The page then answers every a
 
 ## What the visitor receives
 
-The server puts the values into the HTML and sends it. A page with a data script or a dynamic route is never served from the page cache, so the data is always current. Only `data.page_data` is copied to the browser, as `window.page_data`, for your client scripts; everything else stays on the server. A protected page checks the visitor's login before the script runs, and inside the script `frappe.session.user` tells you who is looking. See [Protected pages and login](protected-pages.md).
+The server puts the values into the HTML and sends it. A page with a data script or a dynamic route is never served from the page cache, so the data is always current. Only `data.page_data` is copied to the browser, as `window.page_data`, for your [client scripts](../code/page-scripts.md); everything else stays on the server. A protected page checks the visitor's login before the script runs, and inside the script `frappe.session.user` tells you who is looking. See [Protected pages and login](protected-pages.md).
 
 ## Where to go next
 

@@ -36,7 +36,7 @@ A [protected page](../dynamic-content/protected-pages.md) answers a visitor who 
 
 ## The sitemap
 
-The framework serves `/sitemap.xml` listing every published page that has a fixed route, with the date it was last modified. Pages with a dynamic route, unpublished pages and routes that robots.txt disallows are left out. **Disable Indexing** does not remove a page from the sitemap; the robots tag on the page does that job when the crawler arrives. The list is cached for six hours, so a newly published page can take that long to appear.
+The framework serves `/sitemap.xml` listing every published page that has a fixed route, with the date it was last modified. Pages with a [dynamic route](../dynamic-content/dynamic-routes.md), unpublished pages and routes that robots.txt disallows are left out. **Disable Indexing** does not remove a page from the sitemap; the robots tag on the page does that job when the crawler arrives. The list is cached for six hours, so a newly published page can take that long to appear.
 
 ## Frequently asked questions
 

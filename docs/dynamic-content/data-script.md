@@ -26,7 +26,7 @@ data.heading = "Countries"
 data.total = frappe.db.count("Country")
 ```
 
-Set `data.title` to change the browser title of the page, and `data.metatags` to a dict with `title`, `description` or `image` to override the meta tags.
+Set `data.title` to change the browser title of the page, and `data.metatags` to a dict with `title`, `description` or `image` to override the [meta tags](../pages-and-publishing/meta-and-seo.md).
 
 ## Fetch a list
 
@@ -111,8 +111,8 @@ The script runs under RestrictedPython. There is no `import`, and the helpers in
 
 **Why is the data in my page stale?** It is not the script: a page with a data script is never served from the page cache. Check the editor's **Data Preview** and the saved script; the preview uses the last saved version, not unsaved edits.
 
-**Can the script write to the database?** Not in the default sandbox. With `server_script_enabled` on, `frappe.new_doc` and `frappe.db.set_value` become available, but a data script runs on every visit, so keep writes in a whitelisted method called from a client script.
+**Can the script write to the database?** Not in the default sandbox. With `server_script_enabled` on, `frappe.new_doc` and `frappe.db.set_value` become available, but a data script runs on every visit, so keep writes in a whitelisted method called from a [client script](../code/page-scripts.md).
 
 **Where does an error show?** Saving does not run the script; the **Data Preview** does, and a failure shows a toast, **There was an error while fetching page data**, with the last line of the traceback. On the live page a failing script renders the error page; fix it in the editor and reload.
 
-**Does the script run for a guest on a protected page?** No. The login check happens before rendering, so a guest is sent to the login page and the script never runs. See [Protected pages and login](protected-pages.md).
+**Does the script run for a guest on a protected page?** No. The check happens before rendering, so a guest gets the 403 page with its **Login** button and the script never runs. See [Protected pages and login](protected-pages.md).

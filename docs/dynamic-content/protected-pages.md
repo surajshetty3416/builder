@@ -11,7 +11,7 @@ Learn how to require a login for a page, send guests somewhere else from the dat
 
 1. Open the page in the editor and click the gear icon to open **Settings**.
 2. Under **General**, turn on **Protected Page**.
-3. Publish the page if it is not published yet. The toolbar shows a shield next to the title, the dashboard card shows the same shield, and **Status** reads **Published with limited access**.
+3. [Publish](../pages-and-publishing/preview-and-publish.md) the page if it is not published yet. The toolbar shows a shield next to the title, the dashboard card shows the same shield, and **Status** reads **Published with limited access**.
 
 ![The Protected Page and Disable Indexing switches in page settings](images/protected-pages-1.webp)
 
@@ -21,7 +21,7 @@ A guest who opens the route gets a 403 response with the message "Please log in 
 
 ## Know who is looking
 
-Inside the data script, `frappe.session.user` is the visitor's user id, or `Guest` when nobody is logged in:
+Inside the [data script](data-script.md), `frappe.session.user` is the visitor's user id, or `Guest` when nobody is logged in:
 
 ```python
 data.is_guest = frappe.session.user == "Guest"

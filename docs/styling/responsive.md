@@ -2,16 +2,14 @@
 title: "Responsive design"
 slug: "responsive"
 sidebar_position: 7
-description: "Desktop, tablet and mobile breakpoints, per-breakpoint overrides, hiding blocks per device, testing each view."
+description: "Desktop, tablet and mobile breakpoints, per-breakpoint overrides, hiding blocks per breakpoint, testing each view."
 ---
 
 Learn how to check a page at the tablet and mobile breakpoints, change a property for one breakpoint only, hide a block on small screens, and take those changes back.
 
 ## Show the other breakpoints
 
-1. Click the tablet or phone icon in the small bar above the page. The view appears next to the desktop one, at 800 or 420 px wide.
-2. Hold Ctrl or Cmd and click an icon to show only that view.
-3. Click a block inside a view, or the view's label, to make it the active breakpoint. The Layers tab names the active one at the top.
+Click the tablet or phone icon in the small bar above the page to show that view next to the desktop one, at 800 or 420 px wide, then click a block inside a view, or the view's label, to make it the active breakpoint; the [Layers](../canvas-and-blocks/layers.md) tab names the active one at the top. [Working on the canvas](../canvas-and-blocks/canvas.md) covers the rest of the bar.
 
 ![The breakpoint bar with Tablet shown](images/responsive-2.webp)
 
@@ -51,4 +49,4 @@ Click the x in a field to remove that one value for the active breakpoint; the i
 
 **Why does the desktop view not change when I edit?** Check the label at the top of the Layers tab. If it says Tablet or Mobile, that is where your edits go; click inside the desktop view to switch.
 
-**Do components follow the breakpoints?** Yes. A component carries its own tablet and mobile values, and an instance can override them the same way.
+**Do components follow the breakpoints?** Yes. A [component](../components/overview.md) carries its own tablet and mobile values, and an instance can override them the same way.

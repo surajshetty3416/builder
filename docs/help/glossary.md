@@ -71,7 +71,7 @@ Every term these docs use, one line each, with a link to the page that explains 
 - **Page data**: the values a data script returns, exposed as `data`, that blocks bind to.
 - **Data key**: the name of a page data value a block property is bound to, set in the **Data Key** section. See [Binding blocks to data](../dynamic-content/binding-data.md).
 - **Collection**: a block that repeats its children once per record of a list in page data. See [Repeating content](../dynamic-content/collections.md).
-- **Form**: a form block whose inputs submit to a doctype. See [Forms and inputs](../dynamic-content/forms.md).
+- **Form**: a form block holding inputs and a submit button, whose values a client script sends to the site. See [Forms and inputs](../dynamic-content/forms.md).
 - **Protected page**: a page that requires the visitor to be logged in. See [Protected pages and login](../dynamic-content/protected-pages.md).
 
 ## Code
