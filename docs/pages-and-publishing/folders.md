@@ -47,7 +47,7 @@ When a Frappe app ships standard pages, installing or updating the app creates a
 
 ## Frequently asked questions
 
-**Do folders change the page address?** No. A page in the `Campaigns` folder with the route `spring-sale` is still served at `/spring-sale`. Use the route itself for nesting, such as `campaigns/spring-sale`, and the **Route Tree** view to see that structure.
+**Do folders change the page address?** No. A page in the `Quill` folder with the route `slow-web` is still served at `/slow-web`. Use the route itself for nesting, such as `essays/slow-web`, and the **Route Tree** view to see that structure.
 
 **Can I nest folders?** No. Folders are one level deep.
 

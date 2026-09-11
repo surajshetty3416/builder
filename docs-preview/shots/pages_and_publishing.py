@@ -1,8 +1,8 @@
 """Pages and publishing screenshots. One @shot per frame, named <slug>-<n>.
 
-Folder and version frames need state, so they build scratch pages in the folder
-"Docs pages-and-publishing" on first use. Run the "pages-and-publishing-cleanup"
-shot last to remove them.
+Frames are shot on the Quill template group. Folder and version frames need state,
+so they copy Quill pages into the folder "Docs reshoot pages-and-publishing" on
+first use. Run the "pages-and-publishing-cleanup" shot last to remove them.
 """
 
 import io
@@ -25,7 +25,8 @@ from capture import (
 )
 
 SECTION = "pages-and-publishing"
-FOLDER = "Docs pages-and-publishing"
+GROUP = "Quill"
+FOLDER = "Docs reshoot pages-and-publishing"
 VERSIONS = "Docs pages-and-publishing versions"
 DETAIL = "Docs pages-and-publishing detail"
 LAUNCH = "Docs pages-and-publishing launch"
@@ -61,16 +62,17 @@ def run(page, name, method, **args):
 	return api(page, "run_doc_method", dt="Builder Page", dn=name, method=method, args=json.dumps(args))
 
 
-def scratch_page(page, title, route):
+def scratch_page(page, title, route, source):
 	found = names(page, "Builder Page", page_title=title)
 	if found:
 		return found[0]
-	name = api(page, "builder.api.create_page_from_template", template_page="fronds_landing", project_folder=FOLDER)
-	set_value(page, name, page_title=title, route=route)
+	source_name = names(page, "Builder Page", page_title=source, project_folder=GROUP)[0]
+	name = api(page, "builder.api.duplicate_page", page_name=source_name)["name"]
+	set_value(page, name, page_title=title, route=route, project_folder=FOLDER)
 	return name
 
 
-HEADLINES = ["Bring something<br>growing home.", "Bring the<br>garden indoors.", "Grow something<br>at home."]
+HEADLINES = ["Considered writing<br>for the patient reader.", "Writing worth<br>the wait.", "Slow reads<br>for fast times."]
 
 
 def edit_headline(page, name, text):
@@ -85,19 +87,18 @@ def build_versions(page, name):
 	if names(page, "Builder Snapshot", reference_name=name):
 		return
 	run(page, name, "publish")
-	edit_headline(page, name, "Bring the<br>garden indoors.")
+	edit_headline(page, name, HEADLINES[1])
 	run(page, name, "create_manual_snapshot", label="Before the redesign")
 	run(page, name, "publish")
-	edit_headline(page, name, "Grow something<br>at home.")
-	set_value(page, name, meta_description="Houseplants, pots and advice, delivered to your door.")
+	edit_headline(page, name, HEADLINES[2])
 
 
 def setup(page):
 	if not names(page, "Builder Project Folder", folder_name=FOLDER):
 		api(page, "frappe.client.insert", doc={"doctype": "Builder Project Folder", "folder_name": FOLDER})
-	versions = scratch_page(page, VERSIONS, "docs-pp-versions")
-	scratch_page(page, DETAIL, "docs-pp/:slug")
-	scratch_page(page, LAUNCH, "docs-pp-launch")
+	versions = scratch_page(page, VERSIONS, "docs-pp-versions", "Quill - Latest")
+	scratch_page(page, DETAIL, "docs-pp/:slug", "The case for the slow web - Quill")
+	scratch_page(page, LAUNCH, "docs-pp-launch", "About - Quill")
 	build_versions(page, versions)
 
 
@@ -118,7 +119,7 @@ def open_folder(page):
 
 
 def open_publish_menu(page, title):
-	open_editor(page, title)
+	open_editor(page, title, folder=FOLDER)
 	page.locator(TOOLBAR).locator("button").last.click()
 	settle(page, 800)
 
@@ -131,7 +132,7 @@ def open_version_history(page):
 
 
 def open_settings(page, title, pane=None):
-	open_editor(page, title)
+	open_editor(page, title, folder=FOLDER)
 	page.locator(f"{TOOLBAR} .right-3 button").first.click()
 	page.wait_for_selector(DIALOG)
 	settle(page, 1500)
@@ -158,8 +159,9 @@ def dashboard_list(page):
 
 @shot(SECTION, "dashboard-3")
 def card_actions(page):
+	setup(page)
 	set_view(page)
-	card = page.locator(".grid-col > a", has_text="About").first
+	card = page.locator(".grid-col > a", has_text=VERSIONS).first
 	card.hover()
 	card.locator("button").first.click()
 	settle(page, 800)
@@ -191,8 +193,7 @@ def new_folder_dialog(page):
 
 @shot(SECTION, "folders-3")
 def move_to_folder(page):
-	setup(page)
-	set_view(page)
+	open_folder(page)
 	cards = page.locator(".grid-col > a")
 	first = cards.filter(has_text=DETAIL).first.bounding_box()
 	page.mouse.move(first["x"] + first["width"] / 2, first["y"] + first["height"] / 2)
@@ -217,7 +218,7 @@ def version_panel(page):
 def save_version_row(page):
 	open_version_history(page)
 	page.locator(RIGHT_PANEL).locator("button").nth(1).click()
-	page.locator(RIGHT_PANEL).locator("input").first.fill("Spring campaign")
+	page.locator(RIGHT_PANEL).locator("input").first.fill("New masthead")
 	settle(page, 600)
 	save(grab(page, RIGHT_PANEL, height=420), SECTION, "version-history-2")
 
@@ -233,7 +234,7 @@ def version_preview(page):
 @shot(SECTION, "preview-and-publish-1")
 def preview_screen(page):
 	setup(page)
-	open_editor(page, VERSIONS)
+	open_editor(page, VERSIONS, folder=FOLDER)
 	page.get_by_role("link", name="Preview").click()
 	page.wait_for_selector("iframe")
 	settle(page, 3000)
@@ -274,7 +275,7 @@ def settings_code(page):
 @shot(SECTION, "page-settings-3")
 def route_popover(page):
 	setup(page)
-	open_editor(page, DETAIL)
+	open_editor(page, DETAIL, folder=FOLDER)
 	page.locator(f"{TOOLBAR} > div:nth-child(2)").click()
 	page.wait_for_selector("text=URL Variables")
 	settle(page, 800)
@@ -301,7 +302,11 @@ def indexing_switch(page):
 def cleanup(page):
 	for title in (VERSIONS, DETAIL, LAUNCH):
 		for name in names(page, "Builder Page", page_title=title):
+			doc = page.request.get(f"{SITE}/api/resource/Builder Page/{name}").json()["data"]
 			api(page, "frappe.client.delete", doctype="Builder Page", name=name)
+			# duplicate_page clones the page's client scripts, and deleting the page leaves them behind
+			for row in doc["client_scripts"]:
+				api(page, "frappe.client.delete", doctype="Builder Client Script", name=row["builder_script"])
 	if names(page, "Builder Project Folder", folder_name=FOLDER):
 		api(page, "builder.api.delete_folder", folder_name=FOLDER)
 	print("scratch state removed")

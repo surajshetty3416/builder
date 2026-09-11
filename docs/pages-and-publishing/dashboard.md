@@ -9,7 +9,7 @@ Learn how to find, sort, copy, move and delete pages from the dashboard, and how
 
 ## Read the cards
 
-![The dashboard in grid view with four page cards](images/dashboard-1.webp)
+![The dashboard in grid view with template group pages and their folders](images/dashboard-1.webp)
 
 *Cards show the page's meta image when one is set, otherwise a preview Builder renders after each publish.*
 
@@ -21,9 +21,9 @@ The three icons on the right switch the layout:
 - **List** adds the route, a green **Published** badge and who last updated the page.
 - **Route Tree** groups pages by route segment, so `blog` and `blog/:slug` sit together, with **Expand** and **Collapse** for every branch.
 
-![The list view with routes and Published badges](images/dashboard-2.webp)
+![The list view with routes and who last updated each page](images/dashboard-2.webp)
 
-*In list and tree views an unpublished page shows a crossed globe next to its route.*
+*In list view only a published page shows a globe or shield before its route and a green Published badge.*
 
 ## Search, filter and sort
 
