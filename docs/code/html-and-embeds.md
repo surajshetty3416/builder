@@ -19,7 +19,7 @@ Learn how to add an HTML block, edit its markup in the HTML dialog, embed a vide
 2. Replace the placeholder with your markup and click **Save**.
 3. For small changes, select the block and use the **HTML** field in the **HTML Options** section of the properties panel; **Expand** opens the same dialog.
 
-![The HTML dialog with an iframe embed](images/html-and-embeds-1.webp)
+![The HTML dialog with an OpenStreetMap iframe embed](images/html-and-embeds-1.webp)
 
 *The dialog asks before closing if the markup has unsaved edits.*
 
@@ -29,15 +29,15 @@ Learn how to add an HTML block, edit its markup in the HTML dialog, embed a vide
 
 ## Embed a video or a map
 
-Any embed code from a third party works as the block's markup, for example a YouTube share embed:
+Any embed code from a third party works as the block's markup, for example an OpenStreetMap embed that marks an office:
 
 ```html
-<iframe width="560" height="315"
-  src="https://www.youtube.com/embed/aqz-KE-bpKQ"
-  title="Big Buck Bunny" allowfullscreen></iframe>
+<iframe width="100%" height="100%"
+  src="https://www.openstreetmap.org/export/embed.html?bbox=8.52,47.365,8.56,47.385&layer=mapnik&marker=47.3769,8.5417"
+  title="Office in Zurich" style="border: 0"></iframe>
 ```
 
-A map or a form from another service pastes in the same way. Set the block's own width and height in the properties panel and let the iframe fill it with `width="100%"`.
+A video or a form from another service pastes in the same way. Set the block's own width and height in the properties panel and let the iframe fill it with `width="100%"` and `height="100%"`.
 
 For the two common cases the Insert tab has [block templates](../canvas-and-blocks/block-templates.md) under **Media**: **YouTube** takes a video address as a prop and builds the embed for you, and **Video** is a [video block](../styling/assets.md) that plays a file with the **Video Options** section.
 
