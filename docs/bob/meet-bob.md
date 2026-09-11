@@ -11,7 +11,7 @@ After this page you will be able to say what Bob can build and change, where it 
 
 Bob builds and edits pages in the **Bob AI** tab of the left panel (Ctrl+Shift+O). You describe a page or a change in plain language; Bob edits the draft of the page you have open, and the canvas updates while it works. Each page keeps its own sessions, so a request always refers to the page in front of you. Bob runs on a model from a provider you connect once for the whole site, as described in [Set up an AI provider](ai-provider.md).
 
-![The editor with the Bob AI tab open beside a page Bob built](images/meet-bob-1.webp)
+![The editor with the Bob AI tab open beside a Fetch page Bob has edited](images/meet-bob-1.webp)
 
 *Each reply lists the steps Bob took and how long each one took; Revert returns the page to before that edit.*
 

@@ -27,9 +27,9 @@ A provider must be connected, see [Set up an AI provider](ai-provider.md). Creat
 3. Pick a model from the picker under the prompt box.
 4. Press Ctrl+Enter, or click the arrow, to send.
 
-![A prompt for a yoga studio typed into the prompt box](images/build-a-page-2.webp)
+![A prompt for a dog-walking page typed into the prompt box](images/build-a-page-2.webp)
 
-*A prompt that names the purpose, mood and sections goes straight to a build; a bare request such as "a yoga studio" gets one card of questions first.*
+*A prompt that names the purpose, mood and sections goes straight to a build; a bare request such as "a dog-walking page" gets one card of questions first.*
 
 :::tip[What a good prompt contains]
 A name and what the page should get you (bookings, signups, orders), the mood in a few words, the sections in order, and any real details: the signature dish, the neighborhood, the founding year. Bob puts those details into the copy.

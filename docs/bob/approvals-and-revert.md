@@ -15,7 +15,7 @@ Five changes reach beyond the open page, and Bob proposes them instead of making
 2. Click the button to apply it, or **Skip** to leave things as they are.
 3. Wait while Bob records the outcome as a message and carries on with what it was doing.
 
-![An approval card asking to connect a booking form](images/approvals-and-revert-1.webp)
+![An approval card asking to create a place to store dog-walker bookings](images/approvals-and-revert-1.webp)
 
 *Applying a card needs write access to site settings; the card stays answerable only while it is the last message.*
 
