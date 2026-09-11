@@ -5,16 +5,16 @@ sidebar_position: 4
 description: "Collections: repeat a block for every record in page data and style the item once."
 ---
 
-Learn how to repeat a block for every record of a list in page data and style the item once. You need a data script that sets a list, for example `data.countries = frappe.db.get_all("Country", fields=["name", "code"], limit_page_length=10)`.
+Learn how to repeat a block for every record of a list in page data and style the item once. You need a data script that sets a list, for example `data.listings = [{"name": "Casa Branca", "town": "Cascais"}, {"name": "Pátio 12", "town": "Alfama, Lisbon"}]`.
 
 ## Turn a block into a collection
 
 1. Design one item on the canvas: a container with a title, a line of text and a link.
 2. Right-click the item and choose **Repeat Block**. Builder wraps it in a new collection and selects the collection.
-3. In the properties panel, open **Collection** and pick `countries` under **Key**. The list offers every list in page data, marked with a lightning icon.
+3. In the properties panel, open **Collection** and pick `listings` under **Key**. The list offers every list in page data, marked with a lightning icon.
 4. Watch the canvas: the item now appears once per record.
 
-![The canvas showing six repeated cards with the collection selected](images/collections-1.webp)
+![The canvas showing six repeated listing rows with the collection selected](images/collections-1.webp)
 
 *The canvas renders up to 100 records; the Layers tab lists the child once, because there is only one design.*
 
@@ -25,7 +25,7 @@ Learn how to repeat a block for every record of a list in page data and style th
 Inside a collection, a data key is relative to the current record, not to the whole of page data.
 
 1. Select the title inside the item and open **Data Key**.
-2. Set **Key** to `name`. Every copy now prints its own country.
+2. Set **Key** to `name`. Every copy now prints its own listing.
 3. Select the link, open **Data Key**, and set **Key** to `route`, **Type** to `attribute` and **Property** to `href`.
 
 The lists under **Condition** and **Set Dynamic Value** already narrow to the fields of the first record, so you can pick instead of typing. A field that is itself a dict works with a dot, `address.city`.
