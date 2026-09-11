@@ -5,7 +5,7 @@ sidebar_position: 10
 description: "Fetch JSON from an external service in the data script, cache it, bind it to blocks, and handle failures."
 ---
 
-Learn how to fetch JSON from another service in the data script, bind the values to blocks, and keep the page rendering when the service does not answer. The example reads a repository from GitHub's API, which needs no key.
+Learn how to fetch JSON from another service in the [data script](../dynamic-content/data-script.md), bind the values to blocks, and keep the page rendering when the service does not answer. The example reads a repository from GitHub's API, which needs no key.
 
 ## Fetch in the data script
 
@@ -36,7 +36,7 @@ except Exception:
 
 ## Bind and handle failure
 
-1. Add a heading bound to `repo.name`, a paragraph bound to `repo.description`, and two text blocks bound to `repo.stars` and `repo.forks` through **Data Key**.
+1. Add a heading bound to `repo.name`, a paragraph bound to `repo.description`, and two text blocks bound to `repo.stars` and `repo.forks` through [**Data Key**](../dynamic-content/binding-data.md).
 2. Add a link and bind its `href` to `repo.url` with **Type** `attribute`.
 3. Add a paragraph bound to `error`, open **Options** and pick `error` under **Condition**, so it only renders when the request failed.
 4. Click **Publish**.

@@ -21,17 +21,19 @@ Each file is registered under the name written inside it, so a bold cut uploaded
 
 ## Make it a font token
 
-1. Press Ctrl+Shift+V to open **Design Tokens**, switch to **Fonts** and click **Add Token**.
-2. Name it, for example `display`, and pick the uploaded family from the list.
-3. Back in **Typography**, open **Family** and choose the token under **Design tokens**. Or, with the family already set on a block, open the **Family** list and click **Save as Token** to create the token from that value.
+A font token lets every heading switch typeface in one edit; [Typography](../styling/typography.md) covers creating one from the token manager. The quickest route starts from the block you just styled:
+
+1. With the block still selected, open the **Family** list and click **Save as Token**.
+2. Name the token, for example `display`, and save it. The block now uses the token instead of the family.
+3. On any other block, open **Family** and choose the token under **Design tokens**.
 
 ![The Fonts tab of Design Tokens with a token pointing at the uploaded font](images/custom-font-2.webp)
 
-*Headings bound to the token switch typeface together when you change the token's value. See [Design tokens](../styling/design-tokens.md).*
+*The token lives under Fonts in Design Tokens (Ctrl+Shift+V). Change its family there and every block that uses it follows.*
 
 ## What the published page loads
 
-When a page uses an uploaded font, directly or through a token, its head gets an `@font-face` rule for that family pointing at the uploaded file, with `font-display: swap`, so text shows in a fallback face until the file arrives. Fonts from the Google catalog get a Google Fonts stylesheet link instead. A font that no block on the page uses is not loaded at all.
+When a page uses an uploaded font, directly or through a token, its head gets an `@font-face` rule for that family pointing at the uploaded file, with `font-display: swap`, so text shows in a fallback face until the file arrives. Fonts from the Google catalog get a Google Fonts stylesheet link instead. A font that no block on the page uses is not loaded at all. [How a page is rendered](../code/how-a-page-renders.md) shows where these tags sit.
 
 ## Frequently asked questions
 

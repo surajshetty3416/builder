@@ -9,14 +9,15 @@ Learn how to put an enquiry form on a page, post what the visitor types with a p
 
 ## Add the form
 
-1. Open **Insert** (Ctrl+Shift+I), scroll to **Basic Forms** and drag **Form 1** onto the canvas.
-2. Select the email input. **Input Options** shows its **Type** as `email` and its **Placeholder**; change the placeholders to suit.
-3. Open **HTML Attributes** for each input: Form 1 already names them `full_name`, `email_id` and `message` and marks them `required`, which is what the script reads.
-4. Add a text block below the form for the status message and give it two HTML attributes: `data-role` with the value `message`, and `hidden` with an empty value.
+Form 1, described in [Forms and inputs](../dynamic-content/forms.md), already gives its inputs the `name` attributes the script reads, `full_name`, `email_id` and `message`, and marks them `required`.
+
+1. Open **Insert** (Ctrl+Shift+I) and drag **Form 1** from **Basic Forms** onto the canvas.
+2. Select the email input and change its **Placeholder** under **Input Options**, where **Type** is already `email`.
+3. Add a text block below the form for the status message and give it two [HTML attributes](../styling/custom-css.md): `data-role` with the value `message`, and `hidden` with an empty value.
 
 ![The form on the canvas with the email input selected](images/contact-form-1.webp)
 
-*Inputs are read only on the canvas; type into them on the preview screen or the live page.*
+*Inputs are read only on the canvas, so type into them on the preview screen or the live page.*
 
 ![The Input Options section for the email input](images/contact-form-2.webp)
 
@@ -24,7 +25,7 @@ Learn how to put an enquiry form on a page, post what the visitor types with a p
 
 ## Write the page script
 
-1. Open **Code** (Ctrl+Shift+K), click **Client Script**, then **New Script** and **JavaScript**.
+1. Open **Code** (Ctrl+Shift+K), click **Client Script**, then **New Script** and **JavaScript** to add a [page script](../code/page-scripts.md).
 2. Paste the script and click **Save**.
 
 ```javascript
@@ -62,7 +63,7 @@ form.addEventListener("submit", async (event) => {
 
 3. Click **Publish**, open the live page, and send a message. The form clears and the success line appears.
 
-`frappe.www.contact.send_message` accepts guests, allows a hundred submissions an hour per visitor, and stores each one as a Communication you can read in the desk. It only answers while Contact Us Settings in the desk has its disabled flag off; the same record holds an address to forward messages to. The CSRF token is ignored for a guest and required for a logged-in visitor; every page that Builder serves to a session defines `frappe.csrf_token`.
+`frappe.www.contact.send_message` accepts guests, allows 100 submissions an hour per visitor, and stores each one as a Communication you can read in the desk. It only answers while Contact Us Settings in the desk has its disabled flag off; the same record holds an address to forward messages to. The CSRF token is ignored for a guest and required for a logged-in visitor; every page that Builder serves to a session defines `frappe.csrf_token`.
 
 ## Other targets
 
@@ -80,6 +81,6 @@ The framework endpoints are rate limited. For more, add an extra text input hidd
 
 **How do I send the visitor to a thank-you page?** Replace the success line with `window.location.href = "/thanks"`.
 
-**Can the form live in a component?** Yes. Move the script into the component's block client script, where `this` is the form itself, so every instance carries it. See [Component scripts and scoped CSS](../components/scripts-and-css.md).
+**Can the form live in a component?** Yes. Wrap the form and its message in a container, save it as a component, and move the script into its block client script with `this.querySelector` in place of `document.querySelector`, so every instance handles its own form. See [Component scripts and scoped CSS](../components/scripts-and-css.md).
 
 **The message block is invisible on the canvas. Is that right?** Yes. The `hidden` attribute applies there too; select it from the **Layers** tab when you need to edit it.

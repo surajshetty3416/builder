@@ -19,7 +19,7 @@ Learn how to move blocks around a page: reorder them by dragging, drop them into
 
 <video src="https://raw.githubusercontent.com/frappe/builder/develop/docs/canvas-and-blocks/clips/arranging-blocks-1.mp4" controls muted loop playsinline></video>
 
-*The dragged block keeps its slot until you let go, so nothing shifts mid-drag; the blue box around the target appears only when the drop lands in a different container.*
+*The blue box around the target appears only when the drop lands in a different container than the one the block left.*
 
 ## Drop into another container
 

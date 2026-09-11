@@ -39,7 +39,7 @@ Learn how to put new blocks on a page: drag a [block template](block-templates.m
 
 ## Paste blocks
 
-Select a block and press Ctrl+C, then select the block to paste into and press Ctrl+V. The copy goes inside the selected block or, when that block cannot hold children, its nearest container; with nothing selected it lands at the end of the page. Copied blocks carry their [components](../components/overview.md) and [design tokens](../styling/design-tokens.md), so they paste into another page or another site. An image on the clipboard becomes an image block and HTML becomes an [HTML block](../code/html-and-embeds.md). Copying with nothing selected offers to copy the whole page, settings and scripts included.
+Select a block and press Ctrl+C, then select the block to paste into and press Ctrl+V. The copy goes inside the selected block or, when that block cannot hold children, its nearest container; with nothing selected it lands at the end of the page. Copied blocks carry their [components](../components/overview.md) and [design tokens](../styling/design-tokens.md), so they paste into another page or another site. An image on the clipboard becomes an image block and HTML becomes an [HTML block](../code/html-and-embeds.md). Copying with nothing selected offers to copy the whole page, settings and scripts included. [Paste designs, images and SVG from the clipboard](../recipes/paste-from-clipboard.md) covers every kind of paste.
 
 ## Find a block
 

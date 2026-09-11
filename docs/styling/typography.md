@@ -49,4 +49,4 @@ The color of text is not here: set **Text Color** in the **Style** section, wher
 
 **How do I make one word bold?** Double-click the text, select the word and use the toolbar that appears. **Weight** applies to the whole block.
 
-**Do uploaded fonts work on the published page?** Yes. Every uploaded font used on a page is written into its head as an `@font-face` rule with `font-display: swap`, so text shows in a fallback face until the file arrives.
+**Do uploaded fonts work on the published page?** Yes. Every uploaded font used on a page is written into its head as an `@font-face` rule with `font-display: swap`, so text shows in a fallback face until the file arrives. [Add a custom font](../recipes/custom-font.md) covers uploading one.

@@ -13,7 +13,7 @@ A page is a `Builder Page` record. Two fields hold the block tree as JSON: `draf
 
 ![The Code tab of a template page, with the Page Data Preview below the two buttons](images/how-a-page-renders-1.webp)
 
-*An empty Page Data Preview means the page has no data script.*
+*An empty Page Data Preview means no data script, or one that sets nothing.*
 
 ## What publishing does
 
@@ -30,11 +30,11 @@ A page is a `Builder Page` record. Two fields hold the block tree as JSON: `draf
 
 ## What the browser receives
 
-The head links the reset stylesheet, the fonts, the page's own `<style>`, the token stylesheet at `/builder_assets/tokens.css`, the global style, each page style, and finally the head HTML. The body holds the blocks, then the block client scripts, the global script, the page scripts in Code tab order, `window.page_data`, `frappe.csrf_token` for a visitor with a session, and the body HTML. [Client script API](client-script-api.md) has the exact order.
+The head links the reset stylesheet, the fonts, the page's own `<style>`, the token stylesheet at `/builder_assets/tokens.css`, the global style, each page style, and finally the head HTML. The body holds the blocks, each followed by the call to its block client script, then the global script, the page scripts in Code tab order, `window.page_data`, `frappe.csrf_token` for a visitor with a session, and the body HTML. [Client script API](client-script-api.md) has the exact order.
 
 ## Caching and when it is cleared
 
-Frappe keeps the rendered HTML of a route for thirty minutes, per language, but only when the address has no query string, the bench is not in developer mode, and the page is not marked uncacheable, which Builder does for any page with a dynamic route, a data script or page data. So only fully static pages are cached. A page whose route, published state, blocks or indexing flag changed clears its own route; a changed component clears every published page using it; **Disable Auto Dark Mode** clears the whole site. The token stylesheet is cached for ten days, until a token changes. A saved page script or style simply gets a new version query.
+Frappe keeps the rendered HTML of a route for 30 minutes, per language, but only when the address has no query string, the bench is not in developer mode, and the page is not marked uncacheable, which Builder does for any page with a dynamic route, a data script or page data. A page whose route, published state, blocks or indexing flag changed clears its own route; a changed component clears every published page using it; **Disable Auto Dark Mode** clears the whole site. The token stylesheet is cached for 10 days, until a token changes. A saved page script or style gets a new version query.
 
 ## Dark mode
 

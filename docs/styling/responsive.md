@@ -33,7 +33,7 @@ Click the tablet or phone icon in the small bar above the page to show that view
 
 *Left arrow climbs from the first button to its row: it selects the previous block, or the parent when there is no previous one.*
 
-Values cascade from desktop to tablet to mobile. A tablet override therefore applies to mobile too, until mobile sets its own value. Set the desktop design first, then narrow.
+Values cascade from desktop to tablet to mobile. A tablet override therefore applies to mobile too, until mobile sets its own value. Set the desktop design first, then narrow; [Build a responsive image grid](../recipes/image-grid.md) does exactly that with a column count.
 
 ## Hide a block on one breakpoint
 

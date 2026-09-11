@@ -52,7 +52,7 @@ The top of the panel shows what Bob is doing, and a row appears for each step: t
 
 <video src="https://raw.githubusercontent.com/frappe/builder/develop/docs/bob/clips/build-a-page-1.mp4" controls muted loop playsinline></video>
 
-*Streamed blocks redraw at most five times a second.*
+*Streamed blocks redraw at most 5 times a second.*
 
 ## 5. Review the result
 

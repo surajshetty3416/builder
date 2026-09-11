@@ -5,7 +5,7 @@ sidebar_position: 9
 description: "Tabs, an accordion or a counter built with a page script that selects blocks by class, listens to events and toggles styles."
 ---
 
-Learn how to build tabs from plain blocks and a page script that finds them by CSS class, listens for clicks and toggles which panel shows. The same pattern gives you an accordion or a counter.
+Learn how to build tabs from plain blocks and a [page script](../code/page-scripts.md) that finds them by CSS class, listens for clicks and toggles which panel shows. The same pattern gives you an accordion or a counter.
 
 ## Mark the blocks
 
@@ -14,7 +14,7 @@ Learn how to build tabs from plain blocks and a page script that finds them by C
 3. Below the row, add three containers, one per plan, each with a heading and a paragraph.
 4. Give each container the class `panel` and an HTML attribute `data-panel` with the matching value.
 
-The class is how the script finds the blocks and the HTML attribute is how it pairs a button with a panel. Neither changes how the blocks look.
+The [CSS class](../styling/custom-css.md) is how the script finds the blocks and the HTML attribute is how it pairs a button with a panel. Neither changes how the blocks look.
 
 ## Write the script and the style
 
@@ -51,7 +51,7 @@ show(tabs[0].dataset.tab);
 
 ![The client script dialog with the tabs script](images/interactivity-1.webp)
 
-*The list on the left is the load order; the style loads in the head, the script after the blocks.*
+*The list on the left is the load order. The style loads in the head and the script after the blocks.*
 
 The first rule matters. Every block ships with its own `display` value, `flex` for a container, and that rule outranks the browser's default for `hidden`; without it the panels stay visible whatever the script sets.
 

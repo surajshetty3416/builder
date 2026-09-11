@@ -14,7 +14,7 @@ Learn how to attach JavaScript and CSS to a page from the Code tab, reuse one sc
 
 ![The Code tab with its two buttons and the Page Data Preview](images/page-scripts-1.webp)
 
-*The Page Data Preview below the buttons shows what the data script returned for this page.*
+*The Page Data Preview below the buttons shows what the data script returned; empty braces mean this page has none.*
 
 ## Add a page script or page style
 
@@ -28,7 +28,7 @@ Learn how to attach JavaScript and CSS to a page from the Code tab, reuse one sc
 
 On save, Builder minifies JavaScript, compresses CSS, and writes the result to a file under `/files/page_scripts` or `/files/page_styles` with a new version query, so visitors never see a stale copy. The list order is the load order.
 
-Page scripts and styles run on the preview screen and on the published page, not on the canvas, so click the play icon in the toolbar to see them work.
+Page scripts and styles run on the preview screen and on the published page, not on the canvas, so click the play icon in the toolbar to see them work. [Add interactivity with a client script](../recipes/interactivity.md) builds tabs this way.
 
 ## Reuse a script on another page
 

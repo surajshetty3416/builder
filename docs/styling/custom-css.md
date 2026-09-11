@@ -51,4 +51,4 @@ Open **Settings**, then **Code** under Global, and write into **Style**. It load
 
 **Can I set a property the panel already has a control for?** Not through **More Styles**: those properties are hidden from its list so there is one place to edit them. Use the control.
 
-**Does a CSS class change the layout?** No. Builder attaches no styles to the names you type; they only exist for your own CSS and scripts.
+**Does a CSS class change the layout?** No. Builder attaches no styles to the names you type; they only exist for your own CSS and scripts. [Add interactivity with a client script](../recipes/interactivity.md) uses them to find blocks.

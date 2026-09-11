@@ -12,7 +12,8 @@ Learn how to put a form on a page with form and input blocks, and how to send wh
 1. Open the **Insert** tab (Ctrl+Shift+I) and scroll to **Basic Forms**.
 2. Drag **Form 1** onto the canvas. It is a form block holding a name input, an email input, a message area and a submit button.
 3. Select an input and open **Input Options** to set its **Type** and **Placeholder**.
-4. Select the form block from the **Layers** tab and open [**HTML Attributes**](../styling/custom-css.md) to add `name` on each input and, if you want a plain browser submit, `action` and `method` on the form.
+4. Open [**HTML Attributes**](../styling/custom-css.md) on an input to check its `name`, which Form 1 already sets along with `required`.
+5. For a plain browser submit, select the form block from the **Layers** tab and add `action` and `method` under **HTML Attributes**.
 
 Any container becomes a form block by setting **Tag** to `form` under **Accessibility**, and a container becomes an input by setting **Tag** to `input` or `textarea`. **Form parts** in the Insert tab adds a **Label**. On the canvas inputs are read only; type into them in the preview.
 
@@ -47,7 +48,7 @@ Give the message block a `data-role` attribute under **HTML Attributes** so the 
 
 ## Frequently asked questions
 
-**Can a form create a record without any code?** Not in Builder. A plain `action` and `method` on the form posts to whatever address you name, but there is no built-in target on the site, so a whitelisted method is the simplest option.
+**Can a form create a record without any code?** Not in Builder. A plain `action` and `method` on the form posts to whatever address you name. For an enquiry form, Frappe's own contact endpoint stores each message with no server code; [Add a contact form](../recipes/contact-form.md) has the script.
 
 **Where do I put the script, the page or the block?** Either. A page script runs once per page load and can find the form with a selector. A [block client script](../components/scripts-and-css.md) on the form block receives the element as `this`, which is handier when the form is a [component](../components/overview.md) placed on many pages.
 

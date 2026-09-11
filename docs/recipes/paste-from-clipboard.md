@@ -9,11 +9,11 @@ Learn how the canvas turns whatever is on your clipboard into blocks: blocks cop
 
 ## Blocks from another site
 
-1. On the source site, select the blocks and press Ctrl+C. To take a whole page with its settings and scripts, open the main menu and choose **Copy Page**.
+1. On the source site, select the blocks and press Ctrl+C, or open the main menu and choose **Copy Page** to take a whole page with its settings and scripts.
 2. On the target site, select the container the blocks should land in and press Ctrl+V. With nothing selected they land in the root.
 3. For a copied page, choose **Create New Page** or **Update Current Page** in the dialog that opens.
 
-Copied blocks carry the components and design tokens they use. On another site a token is matched to an existing one with the same name, type and value, or created; components are created under new ids; and image and video addresses are made absolute so they still load. A toast then reports how many images and fonts still load from the original site, with **Import to this site** to copy them over. Copying a page also brings its page scripts. The same clipboard format is what the Copy to Frappe Builder browser extension writes when it captures a section of any web page.
+Copied blocks carry the [components](../components/overview.md) and [design tokens](../styling/design-tokens.md) they use. On another site a token is matched to an existing one with the same name, type and value, or created; components are created under new ids; and image and video addresses are made absolute so they still load. A toast then reports how many images and fonts still load from the original site, with **Import to this site** to copy them over. Copying a page also brings its page scripts. The same clipboard format is what the Copy to Frappe Builder browser extension writes when it captures a section of any web page.
 
 ## An SVG icon or HTML
 
@@ -52,4 +52,4 @@ Select a container and paste text with no tags: it becomes a new text block insi
 
 **Can I paste into a component?** Not into an instance's blocks, which are locked. Paste beside the instance, or edit the component itself.
 
-**Where do pasted images go?** To the site's file manager, like any upload. They are converted to WebP when **Auto convert images to WebP** is on in site settings.
+**Where do pasted images go?** To the site's file manager, like any upload. They are converted to WebP when **Auto convert images to WebP** is on in site settings; see [Images, video and assets](../styling/assets.md).

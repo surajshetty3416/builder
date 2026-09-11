@@ -15,7 +15,7 @@ This page lists every field in the **Global** group of the Settings dialog, pane
 
 | Field | What it does |
 | --- | --- |
-| **Homepage** | The route served at the site root, picked from the site's routes or typed by hand, such as `/home`. Pages with a dynamic route are not offered. The same value is set by **Set As Homepage** in page settings. |
+| **Homepage** | The route served at the site root, picked from the site's published routes or typed by hand, such as `/home`. Protected pages and pages with a dynamic route are not offered. The same value is set by **Set As Homepage** in page settings. |
 | **Language** | The `lang` HTML attribute of every page, such as `en`, `es` or `fr`. Defaults to `en`. A page can override it under **Meta**, **Language**. |
 | **Favicon** | The icon next to the title in the browser tab. **Upload** accepts PNG or ICO; 32 by 32 px is recommended. A page can override it in its own **General** pane. |
 | **Enable View Tracking** | Records a view for each visit to a published page, which feeds **Analytics**. Off by default. This is the framework's own tracking switch, so it also affects other web pages on the same Frappe site. See [Analytics](analytics.md). |

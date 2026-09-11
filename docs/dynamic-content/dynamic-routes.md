@@ -35,7 +35,7 @@ else:
     redirect("/docs-listings")
 ```
 
-Bind a heading to `listing.name` and a paragraph to `listing.price`. The `redirect` sends a visitor with an unknown `slug` back to the list; the `title` puts the listing's name in the browser tab. The listings sit in the script to keep the example short; on a real site they come from a doctype through `frappe.db.get_all`. See [Data script](data-script.md) for the rest of what the script can do.
+Bind a heading to `listing.name` and a paragraph to `listing.price`. The `redirect` sends a visitor with an unknown `slug` back to the list; the `title` puts the listing's name in the browser tab, and [Set page metadata from a data script](../recipes/dynamic-metadata.md) adds a description and image per record. The listings sit in the script to keep the example short; on a real site they come from a doctype through `frappe.db.get_all`. See [Data script](data-script.md) for the rest of what the script can do.
 
 ## Link from the list page
 

@@ -52,12 +52,12 @@ The markup is inserted into the published page as you wrote it, so a `<style>` o
 
 On the canvas the block renders its markup, but any `<script>` inside it does not run, and an overlay catches clicks so you can select the block. On the [preview screen](../pages-and-publishing/preview-and-publish.md) and on the published page the scripts run and the overlay is gone.
 
-Inline SVG pasted as an HTML block gets a **Convert to Image File** button in the properties panel once it grows past 20 KB, which uploads the drawing as a file and swaps in an image block.
+Inline SVG pasted as an HTML block gets a **Convert to Image File** button in the properties panel once it grows past 20 KB, unless it uses `currentColor` or a design token, which uploads the drawing as a file and swaps in an image block.
 
 ## Frequently asked questions
 
 **Why is my embed blank on the canvas?** Third-party scripts do not run there. Open the preview to check the result.
 
-**Can I fill the block from page data?** Yes. Bind the **HTML** field through its plus icon to a key from the data script and the value replaces the markup; see [Binding data](../dynamic-content/binding-data.md).
+**Can I fill the block from page data?** Yes. Bind the **HTML** field through its plus icon to a key from the data script and the value replaces the markup; see [Binding data](../dynamic-content/binding-data.md). To keep the markup and fill parts of it, write Jinja as in [Use Jinja in an HTML block](../recipes/jinja-in-html.md).
 
 **Can I nest blocks inside an HTML block?** No. An HTML block is a leaf; everything inside it is markup. Use a container with regular blocks when you need to edit the parts on the canvas.

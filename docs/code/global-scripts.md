@@ -30,7 +30,7 @@ The two editors at the top of the pane take HTML markup rather than code:
 - **\<head\> HTML** is appended to the end of the head, after the page's stylesheets. Use it for meta tags, link tags and scripts that must load early.
 - **\<body\> HTML** is appended to the end of the body, after the page scripts and after `window.page_data`. Use it for analytics tags and other scripts that should not block rendering.
 
-A page has the same pair under **Current Page**, **Code**. On the published page the site's entries come first and the page's follow. Both are rendered as templates with page data available, so a `{{ title }}` in either is replaced with the page title.
+A page has the same pair under **Current Page**, **Code**. On the published page the site's entries come first and the page's follow. Both are rendered as templates with page data available, so a `{{ title }}` in either is replaced with the page title. [Add structured data with JSON-LD](../recipes/structured-data.md) fills a head script this way.
 
 :::note[Loading a library]
 A `<script src>` tag in the head or body HTML is the way to load a library from a CDN. Page scripts and the global script are always plain files of your own code.

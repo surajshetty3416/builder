@@ -18,7 +18,7 @@ Learn how to bind a block's text, an attribute or a style to a value in page dat
 
 *Type and Property fill in on their own the first time you set a key: text blocks get innerHTML, images get src, links get href.*
 
-Keys use dots to reach into a nested value, `country.name`. The block keeps its designed text when the key is missing or `None`, so an empty result never prints a blank.
+Keys use dots to reach into a nested value, `listing.name`. The block keeps its designed text when the key is missing or `None`, so an empty result never prints a blank.
 
 ## Bind an attribute
 
@@ -63,7 +63,7 @@ Then bind a heading to `query` and a collection to `results`. A visit to `/searc
 
 ## Frequently asked questions
 
-**Why does the canvas show my placeholder text instead of the value?** The **Data Preview** has no such key. Open the **Code** tab and check the key's spelling and the shape of the data; a key inside a collection is relative to one record, so use `name`, not `countries.name`.
+**Why does the canvas show my placeholder text instead of the value?** The **Data Preview** has no such key. Open the **Code** tab and check the key's spelling and the shape of the data; a key inside a collection is relative to one record, so use `name`, not `listings.name`.
 
 **Can one block bind text and an attribute?** Yes. The **Data Key** section holds one data key, and **Set Dynamic Value** on a property adds more. A link can print `title` and point at `route` at the same time.
 

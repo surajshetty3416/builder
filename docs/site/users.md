@@ -26,7 +26,7 @@ Builder opens for anyone who can write pages, which the Website Manager role gra
 
 ![The Users pane with the members list](images/users-1.webp)
 
-*Members are every enabled user with either role; the row with the You badge is yours.*
+*Members are every enabled user with either role, with your own row first.*
 
 ## Pending invitations
 

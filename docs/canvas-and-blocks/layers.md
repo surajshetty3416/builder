@@ -25,7 +25,7 @@ Press Ctrl+Shift+L or click the Layers icon in the tab strip. Selecting a block 
 | Dimmed row | The block is hidden on the active breakpoint, or one of its parents is. |
 | Blue ring | The selected block. A row also highlights when you hover its block on the canvas, and the canvas highlights the block when you hover its row. |
 
-Selecting a block expands every parent above it. Press Left with a block selected to collapse it, and Right to expand it and move to its first child. **Expand All Layers** and **Collapse All Layers** are commands in the [command palette](command-palette.md), opened with Ctrl+K.
+Selecting a block expands every parent above it. Press Left with an expanded block selected to collapse it, and Right to expand it and move to its first child; [Working on the canvas](canvas.md) lists what the other arrow keys do. **Expand All Layers** and **Collapse All Layers** are commands in the [command palette](command-palette.md), opened with Ctrl+K.
 
 ## Select
 

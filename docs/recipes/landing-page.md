@@ -9,7 +9,7 @@ Learn how to build a landing page from an empty page: a hero from a block templa
 
 ## Know the shape you are building
 
-Aurora, one of the template groups in the **New** picker, has the shape this recipe builds: a hero, a row of features, social proof, then a call to action. Open it from the picker to study how each section is put together, or start a page from it and skip the recipe.
+Aurora, one of the [template groups](../getting-started/templates.md) in the **New** picker, has the shape this recipe builds: a hero, a row of features, social proof, then a call to action. Open it from the picker to study how each section is put together, or start a page from it and skip the recipe.
 
 ![The Aurora home page in the editor, with its sections listed in Layers](images/landing-page-1.webp)
 
@@ -27,13 +27,14 @@ Aurora, one of the template groups in the **New** picker, has the shape this rec
 
 ## Add a feature row
 
-1. Press C and draw a container under the hero. In **Layout**, set **Direction** to the right arrow and **Gap** to `24`; in **Spacing**, give it some **Padding**.
-2. Draw three containers inside it. Select each and set **Width** to `30%` and **Padding** to `24`.
-3. Press T and draw a heading and a paragraph in each. Set the heading's **Weight** under **Typography**.
+1. Press C and draw a container under the hero.
+2. In **Layout**, set **Direction** to the right arrow and **Gap** to `24`, and in **Spacing** give it some **Padding**.
+3. Draw three containers inside it and give each a **Width** of `30%` and a **Padding** of `24`.
+4. Press T and draw a heading and a paragraph in each, then set the heading's **Weight** under **Typography**.
 
 ![The feature row selected, three cards in a stack with Direction set to a row](images/landing-page-3.webp)
 
-*Each card is a stack of its own. Give the row Wrap if you want more than three cards on a narrower screen.*
+*Each card is a stack of its own. Give the row Wrap for more than three cards. See [Layout and spacing](../styling/layout-and-spacing.md).*
 
 ## Define the accent color once
 
@@ -47,7 +48,7 @@ Aurora, one of the template groups in the **New** picker, has the shape this rec
 ## Add social proof and a call to action
 
 1. Drag **Testimonial 1** from **Structure** under the feature row and replace its quote, name and logo.
-2. Draw a container below it. In **Layout**, click the center cell of **Placement**; in **Spacing**, set a generous **Padding**.
+2. Draw a container below it, click the center cell of **Placement** in **Layout**, and set a generous **Padding** in **Spacing**.
 3. Click the **Background** square under **Style**, type `acc` and pick the token.
 4. Draw a heading and a line of text inside, set their **Text Color** to white, then drag **Button** from **Basic** beneath them.
 
@@ -58,12 +59,12 @@ Aurora, one of the template groups in the **New** picker, has the shape this rec
 ## Make it the home page
 
 1. Click **Publish**.
-2. Go back to the dashboard, click **Settings** in the sidebar and stay on **General**.
+2. Go back to the dashboard, click **Settings** in the sidebar and stay on **General** of the [site settings](../site/site-settings.md).
 3. Under **Homepage**, pick the page's route from the list. The page now answers at the site root as well.
 
 ![The General pane of the site settings with the new page as Homepage](images/landing-page-6.webp)
 
-*Only published routes are offered. To undo, click the x in the field; unpublishing the page clears it too.*
+*Only published routes are offered. To undo, click the x in the field, or unpublish the page.*
 
 ## Frequently asked questions
 

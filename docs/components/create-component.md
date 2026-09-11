@@ -42,7 +42,7 @@ Learn how to save a block as a component, place it on other pages, edit it once 
 
 <video src="https://raw.githubusercontent.com/frappe/builder/develop/docs/components/clips/create-component-1.mp4" controls muted loop playsinline></video>
 
-*Saving leaves pinned instances unchanged; the clip then uses Update all, which re-pins both and keeps the second card's title override.*
+*Update all re-pins only the instances on the open page. Other pages keep their own badge until you update them there.*
 
 The toast that confirms the save offers **Sync in all pages**, which adds any block the component gained to every instance on every page, draft and live.
 

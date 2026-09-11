@@ -11,10 +11,10 @@ Learn how to select blocks, move around a page and check it at every breakpoint 
 
 1. Click a block to select it. The [Layers](layers.md) tab opens on it and the properties panel shows its sections.
 2. Hold Shift and click another block in the same container to select every block between them.
-3. Press an arrow key to walk the tree: Up and Down for the previous and next block, Left for the parent, Right for the first child.
+3. Press an arrow key to walk the tree in Layers order: Up and Down for the previous and next block, Right to expand a block and select its first child, and Left to collapse an expanded block or else select the previous block, or the parent when there is none.
 4. Click the gray area beside the page to clear the selection.
 
-![The Volt Mobility cover selected on the canvas, with corner handles and its padding shaded](images/canvas-1.webp)
+![The face of the Volt Mobility cover selected on the canvas, with corner handles and its padding shaded](images/canvas-1.webp)
 
 *A container or image gets four corner handles plus padding and margin handles; a text block gets one corner handle, which changes its font size.*
 
@@ -59,7 +59,7 @@ Click the moon icon at the left of the breakpoint bar, or press Ctrl+Shift+D, to
 
 ## Frequently asked questions
 
-**Why does my click select a block inside the one I want?** A click selects the innermost block under the pointer. Press Left to move up to its parent, or pick the container in the Layers tab.
+**Why does my click select a block inside the one I want?** A click selects the innermost block under the pointer. Pick the container in the Layers tab, or press Left until you reach it: Left steps back through the earlier blocks, then climbs to the parent.
 
 **Where did the page go after I zoomed?** Press Ctrl+Shift+0 to fit the page to the window.
 

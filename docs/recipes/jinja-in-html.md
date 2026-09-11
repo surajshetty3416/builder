@@ -5,7 +5,7 @@ sidebar_position: 12
 description: "Server-side templating inside an HTML block with page data, loops and conditions, and what the canvas shows versus the published page."
 ---
 
-Learn how to write Jinja inside an HTML block so the server fills it from page data, iterating over records and branching on values, and what to expect on the canvas compared with the published page. The example prints an archive list of the articles from [Create a blog listing and post pages](blog.md).
+Learn how to write Jinja inside an [HTML block](../code/html-and-embeds.md) so the server fills it from page data, iterating over records and branching on values, and what to expect on the canvas compared with the published page. The example prints an archive list of the articles from [Create a blog listing and post pages](blog.md).
 
 ## Prepare the page data
 
@@ -21,7 +21,7 @@ data.articles = frappe.db.get_all(
 data.show_archive = bool(data.articles)
 ```
 
-2. Check the **Data Preview** shows the list.
+2. Check that the **Data Preview** shows the list; [Data script](../dynamic-content/data-script.md) covers the rest of what the script can do.
 
 ## Write the HTML block
 
@@ -62,7 +62,7 @@ On the canvas the block prints the markup as written, tags included: the Jinja r
 
 ![The published page with the rendered archive list](images/jinja-in-html-2.webp)
 
-*The `<style>` inside the block ships with it; start every selector with the block's class so it cannot reach other blocks.*
+*The `<style>` inside the block ships with it. Start every selector with the outer tag's class, `.archive`, so it cannot reach other blocks.*
 
 Jinja's built-in filters are available, so `{{ article.title | upper }}` or `{{ article.title | tojson }}` work as usual. Everything the data script returns, including dates, arrives as it left the script; a date prints in ISO form unless the script formats it first.
 

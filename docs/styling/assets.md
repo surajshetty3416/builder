@@ -28,6 +28,8 @@ Learn how to add images and video to a page, keep them light with automatic WebP
 
 *The preview uses the block's own proportions, so the crop you set here is the crop the page shows.*
 
+[Build a responsive image grid](../recipes/image-grid.md) crops a whole gallery this way.
+
 ## Keep images small
 
 1. Click the gear in the toolbar, open **General** under Global and check **Auto convert images to WebP**. From now on every PNG or JPEG you upload is stored as WebP, and any side longer than 2048 px is scaled down.
@@ -46,7 +48,7 @@ Learn how to add images and video to a page, keep them light with automatic WebP
 
 ## Icons and SVG
 
-Paste SVG markup onto the canvas and it becomes an [HTML block](../code/html-and-embeds.md) whose code you can edit under **HTML Options**. An icon drawn with `currentColor` follows the block's **Text Color**, so one SVG works in light and dark mode. When an inline SVG grows past 20 KB the section offers **Convert to Image File**, which uploads it and swaps the block for an image. Dropping an image file on an SVG block replaces it with an image block.
+Paste SVG markup onto the canvas and it becomes an [HTML block](../code/html-and-embeds.md) whose code you can edit under **HTML Options**. An icon drawn with `currentColor` follows the block's **Text Color**, so one SVG works in light and dark mode. When an inline SVG grows past 20 KB and uses neither `currentColor` nor a design token, the section offers **Convert to Image File**, which uploads it and swaps the block for an image. Dropping an image file on an SVG block replaces it with an image block.
 
 ## Frequently asked questions
 

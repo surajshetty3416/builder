@@ -9,7 +9,7 @@ After this page you can decide, for each choice the editor leaves to you, which 
 
 ## Design on desktop, then override down
 
-Desktop is the base every other breakpoint inherits from: tablet stores only what you changed on tablet, mobile only what you changed on mobile, and a value set on a narrow breakpoint never travels up. Build each section at the desktop width, then switch to tablet and mobile and change the few properties that need it, usually a direction, a column count and a font size. A page built mobile-first ends up with every property stored twice. See [Responsive design](../styling/responsive.md).
+Desktop is the base every other breakpoint inherits from: tablet stores only what you changed on tablet, mobile only what you changed on mobile, and a value set on a narrow breakpoint never travels up. Build each section at the desktop width, then switch to tablet and mobile and change the few properties that need it, usually a direction, a column count and a font size. See [Responsive design](../styling/responsive.md).
 
 ## Tokens before literal values
 
@@ -17,11 +17,11 @@ A color, font or dimension typed into a field lives on that one block. A design 
 
 ## Components for anything repeated
 
-A block template is copied into the page and forgotten; a component stays linked, so an edit lands on every page that uses it. Save a navbar, footer, pricing card or signup box as a component the moment it appears on a second page. Keep instance overrides to text and props; a pile of style overrides means the component wants a prop, or a second component. See [Components](../components/overview.md).
+A block template is copied into the page and forgotten; a component stays linked, so an edit reaches every page that uses it once its instances are updated. Save a navbar, footer, pricing card or signup box as a component the moment it appears on a second page. Keep instance overrides to text and props; a pile of style overrides means the component wants a prop, or a second component. See [Components](../components/overview.md).
 
 ## Folders and names
 
-Put a site's pages in folders by purpose, and name blocks as you build. A block's name is what the Layers tab shows, what the canvas labels a selection with, and what you will search for in six months; `Section · Pricing` beats `container`. The route matters too: set it before the first publish, since links and search engines learn it. See [Folders](../pages-and-publishing/folders.md) and [Page settings](../pages-and-publishing/page-settings.md).
+Put a site's pages in folders by purpose, and name blocks as you build. A block's name is what the Layers tab and Search Block show, and what you will look for in six months; `Section · Pricing` beats `container`. The route matters too: set it before the first publish, since links and search engines learn it. See [Folders](../pages-and-publishing/folders.md) and [Page settings](../pages-and-publishing/page-settings.md).
 
 ## One data script per page
 

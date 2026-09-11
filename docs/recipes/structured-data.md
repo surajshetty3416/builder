@@ -32,7 +32,7 @@ Learn how to add a JSON-LD script to a page's head, fill it from page data with 
 
 *The site's own head HTML, from the Global group, is written before the page's, so a site-wide Organization script can sit next to a per-page Article.*
 
-The head HTML is rendered with the page data in scope, so every key your data script sets is available by name. The `tojson` filter quotes and escapes a string for you; use it for any value that comes from a record, and write plain quotes only around values you control, like the date. Output such as `&` in place of an ampersand is valid JSON.
+The [head HTML](../code/global-scripts.md) is rendered with the page data in scope, so every key your [data script](../dynamic-content/data-script.md) sets is available by name. The `tojson` filter quotes and escapes a string for you; use it for any value that comes from a record, and write plain quotes only around values you control, like the date. Output such as `&` in place of an ampersand is valid JSON.
 
 ## Validate the result
 

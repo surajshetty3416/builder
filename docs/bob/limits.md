@@ -27,10 +27,10 @@ For a real business or person, Bob does not make up an address, hours, prices or
 
 - Bob cannot run your page. It looks at a still image of it to fix broken layout, so a script's behavior is confirmed by you in the preview, not by Bob.
 - An image you paste must be under 5 MB, and only a model with the eye icon in the picker accepts it.
-- Revert covers the ten most recent Bob edits on a page.
-- Cancelling stops the turn at its next step and keeps what was built so far; an unfinished page may need a follow-up request or a revert.
+- Revert covers the 10 most recent Bob edits on a page.
+- Canceling stops the turn at its next step and keeps what was built so far; an unfinished page may need a follow-up request or a revert.
 - Bob reuses color and font design tokens. Spacing and sizes are written as plain values on the block, so a dimension token is never applied by Bob.
-- Every turn is a call to your provider on your account. Long builds take a minute or more; cancelling closes the request so the provider stops generating.
+- Every turn is a call to your provider on your account. Long builds take a minute or more; canceling closes the request so the provider stops generating.
 
 ## Phrasing requests Bob handles well
 

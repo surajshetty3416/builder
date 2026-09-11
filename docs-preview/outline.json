@@ -524,7 +524,7 @@
           "kind": "guide",
           "audience": "developer",
           "flags": [],
-          "brief": "Raw HTML, third-party embeds, YouTube and video templates, sanitising rules, inline styles that must use var()."
+          "brief": "Raw HTML, third-party embeds, YouTube and video templates, sanitizing rules, inline styles that must use var()."
         },
         {
           "id": "external-editor",

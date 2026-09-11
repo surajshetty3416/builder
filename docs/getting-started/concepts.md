@@ -9,11 +9,11 @@ After this page you can name the eight ideas every guide in these docs relies on
 
 ## Page and route
 
-A page is one route on the site: the address after the domain, such as `about`, that the page answers at once it is published. A page you create gets a generated route like `pages/page-a1b2c3d4`; rename it in [page settings](../pages-and-publishing/page-settings.md) before you publish. A page keeps a draft, which autosaves as you work, and a live version, which visitors see; [publishing](../pages-and-publishing/preview-and-publish.md) makes the draft the live version. A dynamic route such as `blog/:slug` lets one page serve many records.
+A page is one route on the site: the address after the domain, such as `about`, that the page answers at once it is published. A page you create gets a generated route like `pages/page-a1b2c3d4`; rename it in [page settings](../pages-and-publishing/page-settings.md) before you publish. A page keeps a draft, which autosaves as you work, and a live version, which visitors see; [publishing](../pages-and-publishing/preview-and-publish.md) makes the draft the live version. A [dynamic route](../dynamic-content/dynamic-routes.md) such as `blog/:slug` lets one page serve many records.
 
 ## Block and nesting
 
-Everything on a page is a block: a container, a text, an image, a link, a button, a video, an input, a form or an HTML block. Blocks nest. A container holds children and lays them out as a stack or a grid, and the root is the outermost container, which cannot be moved or deleted. The [Layers](../canvas-and-blocks/layers.md) tab shows the tree; the canvas shows the same tree rendered.
+Everything on a page is a [block](../canvas-and-blocks/block-types.md): a container, a text, an image, a link, a button, a video, an input, a form or an HTML block. Blocks [nest](../canvas-and-blocks/arranging-blocks.md). A container holds children and lays them out as a stack or a grid, and the root is the outermost container, which cannot be moved or deleted. The [Layers](../canvas-and-blocks/layers.md) tab shows the tree; the canvas shows the same tree rendered.
 
 ![Bureau's home page with the Layers tree beside the canvas and its hero section selected](images/concepts-1.webp)
 
@@ -21,7 +21,7 @@ Everything on a page is a block: a container, a text, an image, a link, a button
 
 ## How styles cascade
 
-A block stores its styles in three layers. Desktop is the base. Tablet holds only the properties you changed while the tablet view was active, and sits over desktop. Mobile holds its own changes and sits over both, so a tablet override reaches mobile until mobile sets its own value, and nothing set on a narrow breakpoint ever travels up. A state such as On Hover is a further layer on top of whichever breakpoint applies. A block placed from a component reads the component's styles as its base and keeps only its overrides. A style that references a design token stores the reference, not the color, so the block follows the token. [Responsive design](../styling/responsive.md) and [States and transitions](../styling/states-and-transitions.md) go deeper.
+A block stores its styles in three tiers. Desktop is the base. Tablet holds only the properties you changed while the tablet view was active, and sits over desktop. Mobile holds its own changes and sits over both, so a tablet override reaches mobile until mobile sets its own value, and nothing set on a narrow breakpoint ever travels up. A state such as On Hover is a further tier on top of whichever breakpoint applies. A block placed from a component reads the component's styles as its base and keeps only its overrides. A style that references a design token stores the reference, not the color, so the block follows the token. [Responsive design](../styling/responsive.md) and [States and transitions](../styling/states-and-transitions.md) go deeper.
 
 ## Design tokens
 

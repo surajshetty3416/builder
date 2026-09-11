@@ -10,8 +10,8 @@ Learn how to build a blog from two pages: a listing whose collection repeats ove
 ## Create the listing page
 
 1. Create a page, set its route to `docs-blog` in the **Route** popover, and open the **Components** tab (Ctrl+Shift+A).
-2. Drag the navbar component of the template group you started from, **Margin Head** in this example, to the top of the page.
-3. Open **Code** (Ctrl+Shift+K), click **Data Script** and save this script:
+2. Drag the navbar [component](../components/overview.md) of the template group you started from, **Margin Head** in this example, to the top of the page.
+3. Open **Code** (Ctrl+Shift+K), click **Data Script** and save this [data script](../dynamic-content/data-script.md):
 
 ```python
 months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
@@ -29,7 +29,7 @@ for article in data.articles:
 
 4. Design one card: a row container holding an image and a column with a date, a heading, a paragraph and a link.
 5. Right-click the card, choose **Repeat Block**, and pick `articles` under **Key** in the **Collection** section.
-6. Bind the pieces through **Data Key**: the image gets **Key** `cover_image`, **Type** `attribute` and **Property** `src`; the date `date_label`, the heading `title` and the paragraph `excerpt`; the link gets `route` with **Type** `attribute` and **Property** `href`.
+6. Bind the pieces through [**Data Key**](../dynamic-content/binding-data.md): the image gets **Key** `cover_image`, **Type** `attribute` and **Property** `src`; the date `date_label`, the heading `title` and the paragraph `excerpt`; the link gets `route` with **Type** `attribute` and **Property** `href`.
 
 ![The listing on the canvas with the collection selected and the Collection section open](images/blog-1.webp)
 
@@ -39,9 +39,10 @@ The script builds the date label itself because the sandbox has no `strftime`, w
 
 ## Create the post page
 
-1. Create a second page and set its route to `docs-blog/:slug`. Under **URL Variables**, type a real value such as `slow-mornings` so the canvas has a record to show.
-2. Drag the same navbar component to the top, so both pages update together when the component changes.
-3. Save this data script:
+1. Create a second page and set its route to `docs-blog/:slug`, a [dynamic route](../dynamic-content/dynamic-routes.md).
+2. Under **URL Variables**, type a real value such as `slow-mornings` so the canvas has a record to show.
+3. Drag the same navbar component to the top, so both pages follow it when you update their instances.
+4. Save this data script:
 
 ```python
 rows = frappe.db.get_all(
@@ -57,7 +58,7 @@ else:
     redirect("/docs-blog")
 ```
 
-4. Add a heading bound to `article.title`, a paragraph bound to `article.excerpt`, an image whose `src` is bound to `article.cover_image`, a text block bound to `article.body` for the text, and a link back to `/docs-blog`.
+5. Add a heading bound to `article.title`, a paragraph bound to `article.excerpt`, an image whose `src` is bound to `article.cover_image`, a text block bound to `article.body` for the text, and a link back to `/docs-blog`.
 
 ![The Route popover of the post page with a sample value for slug](images/blog-2.webp)
 
@@ -73,7 +74,7 @@ The `body` field holds HTML from a text editor and is inserted as it is, so only
 
 ![The published post with the shared navbar, the date, the cover image and the body](images/blog-3.webp)
 
-*The navbar is a component instance, so a change to it reaches both pages after the next publish.*
+*The navbar is a component instance: a change to the component reaches each page once you update its instance and publish.*
 
 ## Frequently asked questions
 

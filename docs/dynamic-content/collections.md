@@ -60,4 +60,4 @@ Right-click the collection and choose **Remove Collection**. The block becomes a
 
 **Does a collection work inside a component?** Yes. A collection in a component can repeat over page data, over the component's own data script, or over a prop whose type is an array or an object. See [Components with their own data](../components/component-data.md).
 
-**Is there a limit on records?** The canvas stops at 100 so the editor stays responsive. The published page renders every record the data script returns, so cap the list with `limit_page_length` in the script.
+**Is there a limit on records?** The canvas stops at 100 so the editor stays responsive. The published page renders every record the data script returns, so cap the list with `limit_page_length` in the script, as [Create a blog listing and post pages](../recipes/blog.md) does.

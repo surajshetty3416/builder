@@ -51,13 +51,13 @@ Double-click a cell to edit it in place; Tab moves to the next cell. Right-click
 
 <video src="https://raw.githubusercontent.com/frappe/builder/develop/docs/styling/clips/design-tokens-1.mp4" controls muted loop playsinline></video>
 
-*Tab commits the Light value and moves straight to the Dark cell; Ctrl+Shift+D switches the canvas to dark mode to check it.*
+*Tab commits the light value and moves straight to the dark cell. Ctrl+Shift+D switches the canvas to dark mode without reaching for the moon icon.*
 
 ## Frequently asked questions
 
 **Where are tokens stored?** On the site, not on a page. Every page and component of the site shares one set.
 
-**Do tokens survive copying blocks to another site?** Yes. Copied blocks carry the tokens they use and paste them along with the blocks.
+**Do tokens survive copying blocks to another site?** Yes. Copied blocks carry the tokens they use and paste them along with the blocks; [Paste designs, images and SVG from the clipboard](../recipes/paste-from-clipboard.md) explains how they are matched.
 
 **What is the value behind the name?** A `var()` handle named after the token's id. That is what the copy icon gives you, and what a published page writes into its stylesheet with both the light and the dark value.
 

@@ -43,7 +43,7 @@ Use it for thank-you pages, drafts you share by link, and campaign variants. If 
 1. Open **Code** under **Current Page**.
 2. Paste extra tags into **\<head\> HTML**, for example a verification tag or an `hreflang` link.
 
-The HTML is appended at the end of the head on every render, so it can sit alongside the tags Builder generates. See [HTML and embeds](../code/html-and-embeds.md) for what else belongs there.
+The HTML is appended at the end of the head on every render, so it can sit alongside the tags Builder generates. See [Global scripts and styles](../code/global-scripts.md) for what else belongs there, and [Add structured data with JSON-LD](../recipes/structured-data.md) for a worked example.
 
 ## Frequently asked questions
 

@@ -51,7 +51,7 @@ Restoring replaces the draft's blocks and data script with the version's. The dr
 
 ## Bob's versions
 
-Before every edit Bob makes, Builder saves a version labeled **Before AI edit**. These stay out of the Version History list; they power the **Revert** button on each of Bob's messages in the **Bob AI** tab, which restores the page to that version and removes the message and everything after it. Builder keeps the 10 most recent per page. See [Approvals and revert](../bob/approvals-and-revert.md).
+Before every edit Bob makes, Builder saves a version labeled **Before AI edit**. These stay out of the Version History list; they power the **Revert** button on each of Bob's messages in the **Bob AI** tab, which restores the page to that version and removes the message and everything after it. Builder keeps the 10 most recent per page. See [Approvals, sessions and revert](../bob/approvals-and-revert.md).
 
 ## Frequently asked questions
 

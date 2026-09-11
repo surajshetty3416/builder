@@ -42,17 +42,17 @@ Before every turn that changes the page, Builder saves a version labeled **Befor
 
 *The live page is not part of this; it changes only when you publish.*
 
-The page's blocks, data script and page scripts return to the version saved before that turn, and the message and everything after it leave the session. Builder keeps the ten most recent of these versions per page, and they stay out of the Version History list, which lists only published and hand-saved versions. See [Version history](../pages-and-publishing/version-history.md).
+The page's blocks, data script and page scripts return to the version saved before that turn, and the message and everything after it leave the session. Builder keeps the 10 most recent of these versions per page, and they stay out of the Version History list, which lists only published and hand-saved versions. See [Version history](../pages-and-publishing/version-history.md).
 
 ## What Bob remembers within a session
 
-Each request carries the last ten turns of its session, so "make it darker" after "add a pricing section" refers to that section. The outcome of an approval stays in that history; cancelled and failed turns are left out. An image you attached is shown again to a model that accepts images on the next turns. A new session starts from the page itself, not from earlier sessions.
+Each request carries the last 10 turns of its session, so "make it darker" after "add a pricing section" refers to that section. The outcome of an approval stays in that history; canceled and failed turns are left out. An image you attached is shown again to a model that accepts images on the next turns. A new session starts from the page itself, not from earlier sessions.
 
 ## Frequently asked questions
 
 **The card has no buttons.** A card is answerable only while it is the last message. Ask again and a fresh card arrives, or start a new session.
 
-**Can I revert a revert?** No. The version restored by a revert is the one saved before that turn, and later versions from that session are gone with the messages. Make a version by hand from the publish menu before a large experiment.
+**Can I revert a revert?** No. The version restored by a revert is the one saved before that turn, and later versions from that session are gone with the messages. Save a version by hand in Version History before a large experiment.
 
 **Do other people see my sessions?** No. The session list shows the sessions of the logged-in user on this page. A session started by someone else is not listed and cannot be opened.
 

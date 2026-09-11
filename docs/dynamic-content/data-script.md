@@ -5,7 +5,7 @@ sidebar_position: 2
 description: "Fetch from doctypes, dynamic routes, other sites and external APIs, process, redirect, and pass data to the browser."
 ---
 
-Learn how to write a data script that fetches records on the server and hands them to the page as page data, ready for blocks to bind to. The samples use doctypes every Frappe site has.
+Learn how to write a data script that fetches records on the server and hands them to the page as page data, ready for blocks to bind to. The fetch samples read doctypes every Frappe site has; the route samples match the listing pages in [Dynamic routes](dynamic-routes.md).
 
 ## Open the data script
 
@@ -58,10 +58,10 @@ data.country = frappe.get_doc("Country", name) if name else None
 
 ## Read the route and query parameters
 
-Route variables and query parameters both arrive in `frappe.form_dict`. On a page with the route `docs-country/:code`:
+Route variables and query parameters both arrive in `frappe.form_dict`. On a page with the route `docs-listing/:slug`:
 
 ```python
-code = frappe.form_dict.code
+slug = frappe.form_dict.slug
 search = frappe.form_dict.get("q") or ""
 ```
 
@@ -69,20 +69,21 @@ A missing key reads as `None`. [Dynamic routes](dynamic-routes.md) shows the ful
 
 ## Process before you bind
 
-Rows are dicts, so you can add the fields the page needs, such as a link to a detail page:
+Rows are dicts, so you can add the fields the page needs, such as the address of each listing's detail page:
 
 ```python
-data.countries = frappe.db.get_all("Country", fields=["name", "code"], limit_page_length=20)
-for country in data.countries:
-    country.route = "/docs-country/" + country.code
-    country.label = country.name.upper()
+for listing in data.listings:
+    listing["route"] = "/docs-listing/" + listing["slug"]
+    listing["label"] = listing["name"].upper()
 ```
 
 ## Redirect the visitor
 
+When the script finds no record for the route variable, send the visitor back to the list:
+
 ```python
-if not frappe.db.exists("Country", {"code": frappe.form_dict.code}):
-    redirect("/docs-countries")
+if not data.listing:
+    redirect("/docs-listings")
 ```
 
 `redirect(location, http_status_code=302)` stops the render and sends the visitor to `location`. In the editor's **Data Preview** it does nothing and the rest of the script still runs, so keep any code after it safe to execute.
@@ -93,7 +94,7 @@ if not frappe.db.exists("Country", {"code": frappe.form_dict.code}):
 data.posts = frappe.make_get_request("https://jsonplaceholder.typicode.com/posts")
 ```
 
-A host that resolves to a private address returns nothing. On a site with server scripts enabled, `FrappeClient` is also in scope for reading another Frappe site with an API key; see [Data script API](data-script-api.md).
+A host that resolves to a private address returns nothing. On a site with server scripts enabled, `FrappeClient` is also in scope for reading another Frappe site with an API key; see [Data script API](data-script-api.md). [Show data from an external API](../recipes/external-api.md) adds binding and failure handling.
 
 ## Pass data to the browser
 

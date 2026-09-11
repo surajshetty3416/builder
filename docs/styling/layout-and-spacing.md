@@ -56,5 +56,5 @@ A selected container shows small handles just inside each edge for padding and j
 
 **How do I center one block?** Select its parent, set **Direction** to the down arrow and click the middle cell of **Placement**. To center a block of fixed width by itself, set its **Margin** left and right to `auto`.
 
-**How do I make a two-column section stack on mobile?** Make Mobile the active breakpoint, select the container and change **Direction** to the down arrow, or **Columns** to `1`. See [Responsive design](responsive.md).
+**How do I make a two-column section stack on mobile?** Make Mobile the active breakpoint, select the container and change **Direction** to the down arrow, or **Columns** to `1`. See [Responsive design](responsive.md), or follow [Build a two-column section that stacks on mobile](../recipes/two-column-section.md).
 

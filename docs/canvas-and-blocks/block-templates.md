@@ -33,6 +33,8 @@ Learn how to build a page section from the block templates in the Insert tab, an
 
 *Quick Grid and Quick Stack give you an empty grid or stack of containers to fill; Embed is an HTML block waiting for pasted markup.*
 
+[Build a landing page from scratch](../recipes/landing-page.md) combines Hero 1 and Testimonial 1 with tokens into a full page.
+
 ## Save your own block template
 
 1. Build the block, usually a container with everything inside it, and select it.
