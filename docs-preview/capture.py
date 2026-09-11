@@ -39,6 +39,8 @@ shots = {}
 
 def shot(section, name):
 	def register(fn):
+		if name in shots:
+			raise ValueError(f"shot {name!r} is registered twice")
 		shots[name] = (section, fn)
 		return fn
 

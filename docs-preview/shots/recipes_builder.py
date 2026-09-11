@@ -653,10 +653,15 @@ def pasted_image(page):
 	save(grab(page), SECTION, "paste-from-clipboard-2")
 
 
-@shot(SECTION, "cleanup")
+@shot(SECTION, "recipes-builder-cleanup")
 def cleanup(page):
 	"""Delete the scratch pages, folder, font and tokens, and clear a home page still pointing at them. Run last."""
-	pages = api(page, "get", "Builder Page", params={"filters": json.dumps({"project_folder": FOLDER})})
+	# a /api/resource GET filtered on project_folder returns nothing on this site; the list method filters reliably
+	pages = page.request.post(
+		f"{SITE}/api/method/frappe.client.get_list",
+		headers=csrf_headers(page),
+		data={"doctype": "Builder Page", "fields": json.dumps(["name", "route"]), "filters": json.dumps({"project_folder": FOLDER})},
+	).json()["message"]
 	if any(home_page_setting(page) == f"/{doc['route']}" for doc in pages if doc.get("route")):
 		set_home_page(page, "")
 	for doc in pages:
