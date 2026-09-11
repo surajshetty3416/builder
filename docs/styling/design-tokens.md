@@ -49,6 +49,10 @@ Double-click a cell to edit it in place; Tab moves to the next cell. Right-click
 2. Watch the canvas: every block that references the token updates, on every page.
 3. Publish nothing. Live pages read the tokens from a shared stylesheet, so they pick up the new value on their next load.
 
+<video src="https://raw.githubusercontent.com/frappe/builder/develop/docs/styling/clips/design-tokens-1.mp4" controls muted loop playsinline></video>
+
+*Tab commits the Light value and moves straight to the Dark cell; Ctrl+Shift+D switches the canvas to dark mode to check it.*
+
 ## Frequently asked questions
 
 **Where are tokens stored?** On the site, not on a page. Every page and component of the site shares one set.

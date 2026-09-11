@@ -28,6 +28,10 @@ Inside a collection, a data key is relative to the current record, not to the wh
 2. Set **Key** to `name`. Every copy now prints its own listing.
 3. Select the link, open **Data Key**, and set **Key** to `route`, **Type** to `attribute` and **Property** to `href`.
 
+<video src="https://raw.githubusercontent.com/frappe/builder/develop/docs/dynamic-content/clips/collections-1.mp4" controls muted loop playsinline></video>
+
+*Here the listing's title, details, town, price and photo already had data keys, so every copy fills in the moment Convert to Collection gets its key.*
+
 The lists under **Condition** and **Set Dynamic Value** already narrow to the fields of the first record, so you can pick instead of typing. A field that is itself a dict works with a dot, `address.city`.
 
 ## Style one item

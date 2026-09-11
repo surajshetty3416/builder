@@ -28,6 +28,10 @@ Learn how to select blocks, move around a page and check it at every breakpoint 
 
 *The marquee picks the outermost blocks it covers: when a container is fully inside, you get the container, not its children.*
 
+<video src="https://raw.githubusercontent.com/frappe/builder/develop/docs/canvas-and-blocks/clips/canvas-1.mp4" controls muted loop playsinline></video>
+
+*A press on the gray area only becomes a marquee once the pointer moves 5 px, so a plain click there still clears the selection.*
+
 ## Pan and zoom
 
 Scroll to pan, and hold Ctrl or Cmd while scrolling to zoom toward the pointer. Hold Space, or press H, and drag to pan by hand. Ctrl+= and Ctrl+- zoom in steps of 10 percent, Ctrl+0 returns to 100 percent, and Ctrl+Shift+0 fits the page to the window, like the icon in the zoom pill. Zoom runs from 10 to 1000 percent.

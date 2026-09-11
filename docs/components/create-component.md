@@ -40,6 +40,10 @@ Learn how to save a block as a component, place it on other pages, edit it once 
 
 *The Code tab in this mode holds the component's props, client script and data script.*
 
+<video src="https://raw.githubusercontent.com/frappe/builder/develop/docs/components/clips/create-component-1.mp4" controls muted loop playsinline></video>
+
+*Saving leaves pinned instances unchanged; the clip then uses Update all, which re-pins both and keeps the second card's title override.*
+
 The toast that confirms the save offers **Sync in all pages**, which adds any block the component gained to every instance on every page, draft and live.
 
 ## Update the instances

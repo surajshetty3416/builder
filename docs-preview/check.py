@@ -345,6 +345,7 @@ def blank_out(match):
 def strip_code(text):
 	text = re.sub(r"```.*?```", blank_out, text, flags=re.S)
 	text = re.sub(r"`[^`]*`", blank_out, text)
+	text = re.sub(r"<[a-z][^>]*>", blank_out, text)
 	return text
 
 

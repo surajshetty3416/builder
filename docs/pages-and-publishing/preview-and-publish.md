@@ -30,6 +30,10 @@ The server renders the preview from the draft, so it shows dynamic content and s
 
 *The same Publish button sits on the preview screen, and the command palette has a Publish Page command.*
 
+<video src="https://raw.githubusercontent.com/frappe/builder/develop/docs/pages-and-publishing/clips/preview-and-publish-1.mp4" controls muted loop playsinline></video>
+
+*Publishing opens the page in a browser tab named builder-preview, so the arrow next to the page title reuses and reloads that tab instead of opening another.*
+
 Publishing does three things. It marks the page as published so its route serves visitors. It saves a version of the draft in [Version history](version-history.md) and makes the draft the live blocks, leaving no draft behind. And it regenerates the dashboard card's preview image in the background.
 
 ## What waits for publish, and what does not

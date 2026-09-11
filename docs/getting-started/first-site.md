@@ -7,6 +7,10 @@ description: "Twenty minutes from a template to a published page: edit text, swa
 
 Learn how to go from an empty dashboard to a published page in about twenty minutes. You will start from the Fronds template, change its words and picture, restyle a button, check the mobile view and publish. Every later guide builds on what you do here.
 
+<video src="https://raw.githubusercontent.com/frappe/builder/develop/docs/getting-started/clips/first-site-1.mp4" controls muted loop playsinline></video>
+
+*Using a template also installs the components, tokens and fonts the page relies on, so the Fronds navbar and palette arrive with it.*
+
 ## Before you start
 
 You need a site with Builder installed and a login that can open `/builder`. If you do not have one yet, see [Install and set up](install.md).

@@ -50,6 +50,10 @@ The top of the panel shows what Bob is doing, and a row appears for each step: t
 
 *What has streamed so far is a preview; the finished page replaces it and is saved as the draft by the server, not by autosave.*
 
+<video src="https://raw.githubusercontent.com/frappe/builder/develop/docs/bob/clips/build-a-page-1.mp4" controls muted loop playsinline></video>
+
+*Streamed blocks redraw at most five times a second.*
+
 ## 5. Review the result
 
 1. Read the summary; the rows above it show what each step did.
