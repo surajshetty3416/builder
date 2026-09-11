@@ -1,7 +1,7 @@
 ---
 title: "Standard pages in your app"
 slug: "standard-pages"
-sidebar_position: 6
+sidebar_position: 7
 description: "Mark a page standard, export it into an app, keep it in sync, and ship pages with an app install."
 ---
 

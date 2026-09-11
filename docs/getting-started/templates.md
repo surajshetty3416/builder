@@ -1,7 +1,7 @@
 ---
 title: "Start from a template"
 slug: "templates"
-sidebar_position: 5
+sidebar_position: 6
 description: "Browse template groups, preview a page, create a page from a template, and import a whole group."
 ---
 
@@ -39,7 +39,7 @@ Templates come in groups. A group is a small, complete site: a home page plus tw
 
 *Blank Page inside a group starts an empty page, the same as Start from scratch.*
 
-The new page is yours. Components used by the template, such as the navbar and footer, are added to your site's **Components** tab, and its colors and fonts appear in the **Design Tokens** manager, so later pages can reuse them.
+The new page is yours. Components used by the template, such as the navbar and footer, are added to your site's [**Components**](../components/overview.md) tab, and its colors and fonts appear in the [**Design Tokens**](../styling/design-tokens.md) manager, so later pages can reuse them.
 
 ## Import a whole group
 

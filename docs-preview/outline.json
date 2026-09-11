@@ -45,6 +45,15 @@
           "brief": "Dashboard, canvas, toolbar, left panel tabs, properties panel, settings. One annotated screenshot per area."
         },
         {
+          "id": "concepts",
+          "slug": "concepts",
+          "title": "How Builder thinks",
+          "kind": "explanation",
+          "audience": "builder",
+          "flags": [],
+          "brief": "The ideas behind every guide: pages and routes, blocks and nesting, how styles cascade across breakpoints and states, design tokens, components and instances, data scripts and page data, collections, versions. One paragraph each, linked to the guide that goes deeper."
+        },
+        {
           "id": "first-site",
           "slug": "first-site",
           "title": "Build your first site",
@@ -482,6 +491,15 @@
           "brief": "Global code, page code, block client scripts and data scripts: where each runs, in what order, and what it can reach."
         },
         {
+          "id": "how-a-page-renders",
+          "slug": "how-a-page-renders",
+          "title": "How a page is rendered",
+          "kind": "explanation",
+          "audience": "developer",
+          "flags": [],
+          "brief": "Architecture for developers: a page is a Builder Page document holding a block tree, publishing compiles blocks to HTML and CSS, a request runs the data script, Jinja fills the template, scripts load in order, caching and when it is cleared, where components and tokens are resolved."
+        },
+        {
           "id": "client-scripts",
           "slug": "page-scripts",
           "title": "Page scripts and styles",
@@ -688,6 +706,135 @@
             "verify"
           ],
           "brief": "Boundaries, known limits, and how to phrase requests it handles well."
+        }
+      ]
+    },
+    {
+      "title": "Recipes",
+      "dir": "recipes",
+      "pages": [
+        {
+          "id": "recipe-landing-page",
+          "slug": "landing-page",
+          "title": "Build a landing page from scratch",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Start from scratch and build a hero, a feature row, a testimonial and a call to action with containers, block templates and tokens; publish it as the home page."
+        },
+        {
+          "id": "recipe-two-column",
+          "slug": "two-column-section",
+          "title": "Build a two-column section that stacks on mobile",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "A text and image split with flex or grid on desktop that stacks on tablet and mobile with per-breakpoint overrides."
+        },
+        {
+          "id": "recipe-image-grid",
+          "slug": "image-grid",
+          "title": "Build a responsive image grid",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "A grid of images with equal cells, gap, object fit and a column count that changes per breakpoint."
+        },
+        {
+          "id": "recipe-custom-font",
+          "slug": "custom-font",
+          "title": "Add a custom font",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Upload a font file as a User Font, pick it in Typography or make it a font token, and what happens on the published page."
+        },
+        {
+          "id": "recipe-blog",
+          "slug": "blog",
+          "title": "Create a blog listing and post pages",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [],
+          "brief": "A listing page with a collection over a doctype and a post page on a dynamic route, sharing a navbar component, with excerpts, dates and images bound from page data."
+        },
+        {
+          "id": "recipe-dynamic-meta",
+          "slug": "dynamic-metadata",
+          "title": "Set page metadata from a data script",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [],
+          "brief": "Title, description and social image per record on a dynamic route, set from the data script, and how to check the result."
+        },
+        {
+          "id": "recipe-json-ld",
+          "slug": "structured-data",
+          "title": "Add structured data with JSON-LD",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [],
+          "brief": "A JSON-LD script in the page's head HTML, filled from page data with Jinja, validated with a rich results test."
+        },
+        {
+          "id": "recipe-contact-form",
+          "slug": "contact-form",
+          "title": "Add a contact form",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [
+            "verify"
+          ],
+          "brief": "A form block whose inputs post to a whitelisted method or a Web Form, success and error states with a client script, spam protection notes."
+        },
+        {
+          "id": "recipe-interactivity",
+          "slug": "interactivity",
+          "title": "Add interactivity with a client script",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [],
+          "brief": "Tabs, an accordion or a counter built with a page script that selects blocks by class, listens to events and toggles styles."
+        },
+        {
+          "id": "recipe-external-api",
+          "slug": "external-api",
+          "title": "Show data from an external API",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [],
+          "brief": "Fetch JSON from an external service in the data script, cache it, bind it to blocks, and handle failures."
+        },
+        {
+          "id": "recipe-clipboard",
+          "slug": "paste-from-clipboard",
+          "title": "Paste designs, images and SVG from the clipboard",
+          "kind": "guide",
+          "audience": "builder",
+          "flags": [
+            "verify"
+          ],
+          "brief": "What the canvas accepts from the clipboard: blocks copied from another Builder site, images, inline SVG, plain text and HTML, and the Figma plugin hand-off if Builder handles its format."
+        },
+        {
+          "id": "recipe-jinja",
+          "slug": "jinja-in-html",
+          "title": "Use Jinja in an HTML block",
+          "kind": "guide",
+          "audience": "developer",
+          "flags": [
+            "verify"
+          ],
+          "brief": "Server-side templating inside an HTML block with page data, loops and conditions, and what the canvas shows versus the published page."
+        },
+        {
+          "id": "recipe-best-practices",
+          "slug": "best-practices",
+          "title": "Best practices",
+          "kind": "explanation",
+          "audience": "builder",
+          "flags": [],
+          "brief": "Habits that keep a site maintainable: design on desktop then override down, tokens before literal values, components for anything repeated, folders and naming, one data script per page, versions before big changes."
         }
       ]
     },

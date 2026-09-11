@@ -1,7 +1,7 @@
 ---
 title: "Page scripts and styles"
 slug: "page-scripts"
-sidebar_position: 2
+sidebar_position: 3
 description: "The Code panel, page-level JavaScript and CSS, ordering, and the public URLs they publish to."
 ---
 

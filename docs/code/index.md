@@ -5,6 +5,7 @@ generated: true
 ---
 
 - [Scripting, explained](overview.md): Global code, page code, block client scripts and data scripts: where each runs, in what order, and what it can reach.
+- [How a page is rendered](how-a-page-renders.md): Architecture for developers: a page is a Builder Page document holding a block tree, publishing compiles blocks to HTML and CSS, a request runs the data script, Jinja fills the template, scripts load in order, caching and when it is cleared, where components and tokens are resolved.
 - [Page scripts and styles](page-scripts.md): The Code panel, page-level JavaScript and CSS, ordering, and the public URLs they publish to.
 - [Global scripts and styles](global-scripts.md): Site-wide JavaScript and CSS from Settings, and when to prefer a token or a component instead.
 - [HTML blocks and embeds](html-and-embeds.md): Raw HTML, third-party embeds, YouTube and video templates, sanitising rules, inline styles that must use var().

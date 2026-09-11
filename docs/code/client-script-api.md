@@ -1,7 +1,7 @@
 ---
 title: "Client script API"
 slug: "client-script-api"
-sidebar_position: 7
+sidebar_position: 8
 description: "window.page_data, element and props access, helpers available to page and component scripts."
 generated: true
 ---

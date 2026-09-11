@@ -1,7 +1,7 @@
 ---
 title: "Build your first site"
 slug: "first-site"
-sidebar_position: 4
+sidebar_position: 5
 description: "Twenty minutes from a template to a published page: edit text, swap an image, restyle a button, check mobile, publish."
 ---
 
@@ -45,13 +45,13 @@ You need a site with Builder installed and a login that can open `/builder`. If 
 ## 4. Restyle the button
 
 1. Click the **Browse the collection** button.
-2. In the **Style** section, click the **Background** swatch and pick a color.
+2. In the **Style** section, click the **Background** color square and pick a color.
 3. Change **Radius** to round the corners more or less.
 4. Click the plus icon next to **Background**, choose **On Hover**, and pick a slightly darker color for the hover state.
 
 ![The Style section for the button](images/first-site-4.webp)
 
-*Fronds already lowers the opacity on hover, and the accent swatch is a design token rather than a fixed color.*
+*Fronds already lowers the opacity on hover, and the accent color is a design token rather than a fixed color.*
 
 ## 5. Check the mobile view
 
@@ -76,7 +76,7 @@ You need a site with Builder installed and a login that can open `/builder`. If 
 
 ## What you built
 
-You now have a live page at your route, a draft that autosaves as you work, and a first version in Version History. The other two Fronds pages are one click away in the template picker. From here, read [Adding blocks](../canvas-and-blocks/adding-blocks.md) to add a section of your own, or [Design tokens](../styling/design-tokens.md) to change the colors of the whole site at once.
+You now have a live page at your route, a draft that autosaves as you work, and a first version in [Version History](../pages-and-publishing/version-history.md). The other two Fronds pages are one click away in the template picker. From here, read [Adding blocks](../canvas-and-blocks/adding-blocks.md) to add a section of your own, or [Design tokens](../styling/design-tokens.md) to change the colors of the whole site at once.
 
 ## Frequently asked questions
 

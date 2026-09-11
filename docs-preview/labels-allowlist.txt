@@ -141,3 +141,39 @@ robot.txt
 # Bare text nodes in frontend/src/components/Settings/AIModelList.vue:5,12
 Models
 Add model
+
+# Bob AI tab and AI setup flow: plain template text and tooltip/placeholder
+# props in frontend/src/components/BuilderAIChatPanel.vue (Set up AI, Needs
+# your OK, Skip, Context:, New chat tooltip, APPLY_LABELS values) and
+# frontend/src/components/Settings/AISetupFlow.vue (step buttons, the
+# FormControl label= attributes, the ChatGPT sign-in), plus the model list
+# buttons in Settings/AIModelList.vue and Modals/AIProviderDialog.vue.
+Set up AI
+Needs your OK
+Skip
+Context:
+New chat
+Connect form
+Create it
+Add records
+Set home page
+Open key page
+API key
+Test connection
+Continue
+Continue anyway
+Test again
+Sign in with ChatGPT
+Connect
+Finish
+Test
+Import models
+Add provider
+
+# Provider names shown on the setup cards come from the server catalogue in
+# builder/ai/presets.py (PRESETS[*]["name"]), not from frontend strings.
+OpenRouter
+Anthropic
+OpenAI
+ChatGPT
+Google Gemini

@@ -56,6 +56,12 @@
       }
     },
     {
+      "label": "Recipes",
+      "autogenerate": {
+        "directory": "recipes"
+      }
+    },
+    {
       "label": "Help",
       "autogenerate": {
         "directory": "help"

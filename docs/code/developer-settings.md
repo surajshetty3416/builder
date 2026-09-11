@@ -1,7 +1,7 @@
 ---
 title: "Developer settings"
 slug: "developer-settings"
-sidebar_position: 8
+sidebar_position: 9
 description: "External editor access, click emulation, and other switches on the Developer tab."
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "HTML blocks and embeds"
 slug: "html-and-embeds"
-sidebar_position: 4
+sidebar_position: 5
 description: "Raw HTML, third-party embeds, YouTube and video templates, sanitising rules, inline styles that must use var()."
 ---
 

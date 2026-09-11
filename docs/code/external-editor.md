@@ -1,7 +1,7 @@
 ---
 title: "External editor"
 slug: "external-editor"
-sidebar_position: 5
+sidebar_position: 6
 description: "Edit scripts in VS Code or a fork through the Frappe Script Editor extension."
 ---
 

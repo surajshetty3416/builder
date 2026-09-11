@@ -1,7 +1,7 @@
 ---
 title: "Videos and learning resources"
 slug: "learning-resources"
-sidebar_position: 6
+sidebar_position: 7
 description: "The crash course videos, a talk on the Figma plugin, and where to ask questions."
 ---
 
