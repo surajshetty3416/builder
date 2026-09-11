@@ -1,5 +1,6 @@
 """Reset the docs fixture site to a known state: the Fronds template group as a
-small published site, one draft page in a folder, and the persona survey done.
+small published site, one draft page in a folder, one folder per extra template
+group so every section can shoot a different site, and the persona survey done.
 
     /home/frappe/frappe-bench/env/bin/python docs-preview/fixtures.py
 """
@@ -12,6 +13,8 @@ import requests
 SITE = os.environ.get("DOCS_SITE", "http://docs.localhost:8000")
 USER = os.environ.get("DOCS_USER", "Administrator")
 PASSWORD = os.environ.get("DOCS_PASSWORD", "admin")
+
+GROUPS = ["quill", "bureau", "lull", "denim", "keys", "mono", "vitae", "nook", "fetch", "aurora", "ridge", "field", "margin"]
 
 PAGES = {
 	"fronds_landing": {"page_title": "Home", "route": "home"},
@@ -71,9 +74,18 @@ def draft_in_folder(site):
 	return name
 
 
+def import_groups(site):
+	created = {}
+	for group in GROUPS:
+		folder = site.insert({"doctype": "Builder Project Folder", "folder_name": group.title()})["name"]
+		created[group] = site.call("builder.api.import_template_group", template_group=group, project_folder=folder)
+	return created
+
+
 if __name__ == "__main__":
 	site = Site()
 	reset(site)
 	pages = import_fronds(site)
 	draft = draft_in_folder(site)
-	print("published:", pages, "draft:", draft)
+	groups = import_groups(site)
+	print("published:", pages, "draft:", draft, "groups:", {g: len(p) for g, p in groups.items()})

@@ -86,10 +86,16 @@ def login(context):
 	context.request.post(f"{SITE}/api/method/login", form={"usr": USER, "pwd": PASSWORD})
 
 
-def page_name(page: Page, title):
+def page_name(page: Page, title, folder=None):
+	"""Find a page by title; `folder` picks the copy inside a template group's folder (Fronds has none)."""
+	filters = {"page_title": title, "project_folder": ["is", "not set"]}
+	if folder:
+		folders = page.request.get(
+			f"{SITE}/api/resource/Builder Project Folder", params={"filters": json.dumps({"folder_name": folder})}
+		).json()["data"]
+		filters["project_folder"] = folders[0]["name"]
 	result = page.request.get(
-		f"{SITE}/api/resource/Builder Page",
-		params={"filters": json.dumps({"page_title": title}), "fields": json.dumps(["name"])},
+		f"{SITE}/api/resource/Builder Page", params={"filters": json.dumps(filters), "fields": json.dumps(["name"])}
 	).json()["data"]
 	return result[0]["name"]
 
@@ -123,8 +129,8 @@ def open_dashboard(page: Page):
 	settle(page)
 
 
-def open_editor(page: Page, title="Home"):
-	page.goto(f"{SITE}/builder/page/{page_name(page, title)}")
+def open_editor(page: Page, title="Home", folder=None):
+	page.goto(f"{SITE}/builder/page/{page_name(page, title, folder)}")
 	page.wait_for_selector(".canvas [data-block-id]")
 	settle(page, 2000)
 

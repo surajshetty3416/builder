@@ -56,6 +56,13 @@ export default defineConfig({
 	},
 	markdown: {
 		config(md) {
+			// clips are embedded with the raw GitHub URL for the wiki; serve the local file in the preview
+			const raw = "https://raw.githubusercontent.com/frappe/builder/develop/docs/";
+			const html = md.renderer.rules.html_block!;
+			md.renderer.rules.html_block = (tokens, idx, options, env, self) => {
+				tokens[idx].content = tokens[idx].content.split(raw).join("/builder/");
+				return html(tokens, idx, options, env, self);
+			};
 			for (const name of callouts) {
 				md.use(container, name, {
 					validate: (params: string) => new RegExp(`^${name}(\\[.*\\])?\\s*$`).test(params.trim()),
