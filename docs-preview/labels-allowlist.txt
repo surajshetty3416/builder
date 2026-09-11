@@ -177,3 +177,8 @@ Anthropic
 OpenAI
 ChatGPT
 Google Gemini
+
+# Fixture component of the Margin template group on docs.localhost, shown as
+# a card in the Components tab and as an instance name in Layers
+# (docs-preview/shots/recipes_developer.py); not a string in this repo.
+Margin Head
