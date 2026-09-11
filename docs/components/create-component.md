@@ -24,7 +24,7 @@ Learn how to save a block as a component, place it on other pages, edit it once 
 1. Open the **Components** tab (Ctrl+Shift+A).
 2. Drag a component onto the canvas and drop it where it belongs. Hold Shift while dropping to replace the container you drop on.
 
-![The Components tab listing Fronds Footer and Fronds Navbar](images/create-component-2.webp)
+![The Components tab listing Mono Navbar and Mono Footer among other groups' components](images/create-component-2.webp)
 
 *Hover an entry to reveal its delete icon; a search box appears once there are more than 10.*
 

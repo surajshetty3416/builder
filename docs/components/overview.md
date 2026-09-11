@@ -9,7 +9,7 @@ After this page you can say what a component is, how an instance differs from it
 
 ## A component is a block saved once
 
-A component is a block, with everything nested inside it, stored under a name so it can be placed on any page. Fronds ships two: the navbar and the footer sit on Home, About and Contact, yet each exists only once. You make one with **Save as Component** on a block's context menu, and the **Components** tab in the left panel lists every component the current page may use. A component saved with **Global Component** unticked is listed on the page it was made on and nowhere else; tick it and every page sees it.
+A component is a block, with everything nested inside it, stored under a name so it can be placed on any page. Mono ships two: the navbar and the footer sit on all four of its pages, yet each exists only once. You make one with **Save as Component** on a block's context menu, and the **Components** tab in the left panel lists every component the current page may use. A component saved with **Global Component** unticked is listed on the page it was made on and nowhere else; tick it and every page sees it.
 
 Along with its blocks a component can carry three things of its own: [props](props.md), a [client script with scoped CSS](scripts-and-css.md), and a [data script](component-data.md).
 
@@ -17,7 +17,7 @@ Along with its blocks a component can carry three things of its own: [props](pro
 
 Dragging a component from the **Components** tab onto the canvas places an instance. An instance is not a copy of the blocks. It records which component it shows, and the canvas and the published page render the component's blocks in its place. Layers paints instances and everything inside them purple, and the blocks inside cannot be deleted, renamed or turned into a [collection](../dynamic-content/collections.md).
 
-![Home with the Fronds Navbar instance selected in Layers](images/overview-1.webp)
+![Mono's Work page with the Mono Navbar instance selected in Layers](images/overview-1.webp)
 
 *The purple layers belong to the component; the sections below are ordinary blocks.*
 
