@@ -31,7 +31,7 @@
 				:placeholder="__('Search pages')"
 				v-model="search"
 				@input="(value: string) => (search = value)" />
-			<div class="no-scrollbar -mx-2 -my-1 max-h-[30vh] space-y-0.5 overflow-y-auto p-1">
+			<div ref="list" class="no-scrollbar -mx-2 -my-1 max-h-[30vh] space-y-0.5 overflow-y-auto p-1">
 				<PageRow v-for="page in pages" :key="page.name" :page="page" :route-label="routeLabel(page)" />
 				<p v-if="search && !pages.length" class="px-2 py-1 text-sm text-ink-gray-5">
 					{{ __("No pages match.") }}
@@ -51,13 +51,14 @@ import { BuilderPage } from "@/types/doctypes";
 import { createPageIn, FOLDER_PAGE_LIMIT, folderPages, pagesVersion } from "@/utils/pageActions";
 import { Button } from "frappe-ui";
 import { useDebounceFn, useEventListener, useStorage } from "@vueuse/core";
-import { computed, ref, watch } from "vue";
+import { computed, nextTick, ref, watch } from "vue";
 
 const SEARCH_THRESHOLD = 10;
 
 const pageStore = usePageStore();
 const open = useStorage("pagesSectionExpanded", false);
 const search = ref("");
+const list = ref<HTMLElement | null>(null);
 
 // capture phase, since a selected block stops the press to start a reorder drag
 useEventListener(
@@ -91,7 +92,8 @@ const pages = computed<BuilderPage[]>(() => {
 	if (!active || active.is_template || (active.project_folder || "") !== folder.value) return rows;
 	const others = rows.filter((page) => page.name !== active.name);
 	if (!matchesSearch(active)) return others;
-	return others.length === rows.length ? [active, ...others] : rows;
+	// last, where creation order puts a new page once the list reloads, so the row does not jump
+	return others.length === rows.length ? [...others, active] : rows;
 });
 
 // a shared first segment ("tide/") is implied by the folder, so rows show the rest
@@ -133,6 +135,19 @@ watch(
 );
 
 watch([open, pagesVersion], loadFolderPages);
+
+// the list scrolls, so keep the open page in view as it changes or the rows reload around it;
+// a string key, so edits to the open page don't pull a list the user scrolled back to it
+watch(
+	() => `${open.value}|${pageStore.activePage?.name}|${pages.value.map((page) => page.name).join()}`,
+	() => nextTick(scrollToActivePage),
+);
+
+function scrollToActivePage() {
+	const index = pages.value.findIndex((page) => page.name === pageStore.activePage?.name);
+	list.value?.children[index]?.scrollIntoView({ block: "nearest" });
+}
+
 watch(
 	search,
 	useDebounceFn(() => search.value.trim() !== loadedQuery && loadFolderPages(), 300),
