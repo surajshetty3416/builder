@@ -16,6 +16,7 @@ export {
 	type BlockPatch,
 	type InsertedBlock,
 	type NewBlock,
+	type PageTemplate,
 } from "./editor";
 export { schema, type Doctype, type Naming, type SchemaField } from "./schema";
 export {

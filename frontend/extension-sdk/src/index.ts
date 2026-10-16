@@ -19,6 +19,7 @@ export type {
 	LeftPanelRegistration,
 	Naming,
 	NewBlock,
+	PageTemplate,
 	PropertiesRegistration,
 	SchemaField,
 	SettingsRegistration,

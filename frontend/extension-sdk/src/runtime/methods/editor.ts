@@ -102,6 +102,18 @@ export type InsertedBlock = {
 	keys: Record<string, string>;
 };
 
+/**
+ * The open page as Jinja, before its data fills in. `html` and `css` are both
+ * templates: render them with the names that the page's data script sets.
+ */
+export type PageTemplate = {
+	html: string;
+	/** The block rules, the design tokens and the uploaded fonts. */
+	css: string;
+	/** The Google Fonts stylesheets that the page uses. */
+	fontUrls: string[];
+};
+
 export const page = {
 	/**
 	 * The tree of the canvas, as a list of roots. A node has its own `children`.
@@ -112,6 +124,15 @@ export const page = {
 	 * know which tree you have.
 	 */
 	getBlocks: () => call("page.getBlocks") as Promise<Array<Record<string, unknown>>>,
+	/**
+	 * The canvas, compiled by Builder's own renderer. Use it to send the page
+	 * where Builder does not serve it, such as a print format or an email.
+	 * A binding stays an expression, such as `{{ doc.title }}`.
+	 *
+	 * `blockId` compiles one block and its children, without the page around it.
+	 */
+	getTemplate: (options: { blockId?: string } = {}) =>
+		call("page.getTemplate", options) as Promise<PageTemplate>,
 	/**
 	 * Shows a page in the editor, by its `Builder Page` name. It answers when the
 	 * page has loaded, so a following call acts on that page.

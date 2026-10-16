@@ -15,7 +15,7 @@ import { readElement } from "./safeMarkup";
 
 const BREAKPOINTS = ["desktop", "tablet", "mobile"] as const;
 
-const findBlock = (blockId: string): Block => {
+export const findBlock = (blockId: string): Block => {
 	const block = useCanvasStore().activeCanvas?.findBlock(blockId);
 	if (!block) throw refuse(`This page holds no block named "${blockId}".`, "unknown_block");
 	return block;

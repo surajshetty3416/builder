@@ -17,7 +17,7 @@ import { fields, refuse, text } from "../bridge/params";
  * With no canvas, the call is refused. It does not return an empty list. So an
  * extension that calls before the editor is ready can tell this from an empty page.
  */
-const getBlocks = () => {
+export const getBlocks = () => {
 	const root = useCanvasStore().activeCanvas?.getRootBlock();
 	if (!root) throw refuse("No canvas is open.", "no_canvas");
 	return [getBlockObject(root)];
