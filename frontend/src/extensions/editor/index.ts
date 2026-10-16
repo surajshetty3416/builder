@@ -6,6 +6,7 @@ import type { MethodTable } from "../bridge/permissions";
 import { blockMethods } from "./blockMethods";
 import { pageMethods } from "./pageMethods";
 import { stateMethods } from "./stateMethods";
+import { templateMethods } from "./templateMethods";
 import { uiMethods } from "./uiMethods";
 
 export const editorMethods: MethodTable = {
@@ -13,4 +14,5 @@ export const editorMethods: MethodTable = {
 	...pageMethods,
 	...uiMethods,
 	...stateMethods,
+	...templateMethods,
 };

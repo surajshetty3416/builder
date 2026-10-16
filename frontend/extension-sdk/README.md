@@ -113,6 +113,21 @@ await builder.page.refreshData();
 This reruns the open page's data script with its current preview route values.
 It keeps the canvas blocks, selection, and editing history. The call waits for the data fetch and requires an open page.
 
+## Render the page somewhere else
+
+`page.getTemplate()` compiles the canvas with Builder's own renderer and answers with Jinja.
+Use it to send the page where Builder does not serve it, such as a print format or an email.
+
+```js
+const { html, css, fontUrls } = await builder.page.getTemplate();
+```
+
+A binding stays an expression, so render `html` and `css` with the names the page's data
+script sets. A block bound to `doc.title` reads `doc` from your context.
+
+Pass `blockId` to compile one block and its children, without the page around it:
+`page.getTemplate({ blockId })`.
+
 ## Upload a file
 
 A frame cannot post to the site, so `data.uploadFile(file)` asks the host to upload it.
