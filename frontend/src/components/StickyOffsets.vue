@@ -16,13 +16,6 @@
 			:modelValue="fieldValue(side)"
 			:placeholder="String(read(side) || '0px')"
 			@update:modelValue="(value: string | null) => position().apply({ [side]: value || '0px' })" />
-		<p class="text-p-xs text-ink-gray-5">
-			{{
-				__(
-					"Scrolls with the page, then sticks this far from the window edge while its parent is in view. Needs a parent taller than itself.",
-				)
-			}}
-		</p>
 	</div>
 </template>
 <script setup lang="ts">

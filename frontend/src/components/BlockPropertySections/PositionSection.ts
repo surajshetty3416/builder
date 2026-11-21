@@ -19,7 +19,7 @@ const positionSectionProperties = [
 	{
 		component: BlockPositionHandler,
 		searchKeyWords:
-			"Position, Top, Right, Bottom, Left, PositionTop, Position Top, PositionRight, Position Right, PositionBottom, Position Bottom, PositionLeft, Position Left, Free, Fixed, Absolute, Relative, Sticky, Pin, Pins, Anchor, Stretch, Center, Fill",
+			"Position, Top, Right, Bottom, Left, PositionTop, Position Top, PositionRight, Position Right, PositionBottom, Position Bottom, PositionLeft, Position Left, Free, Fixed, Absolute, Relative, Sticky, Pin, Pins, Anchor, Stretch, Center",
 		getProps: () => {},
 		usedStyleProperties: ["bottom", "left", "position", "right", "top"],
 	},

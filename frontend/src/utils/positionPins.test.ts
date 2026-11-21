@@ -96,7 +96,7 @@ describe("BlockPins.toggle keeps the block where it is", () => {
 
 	it("centres a block of odd size without moving it by the half px", () => {
 		const odd: Box = { x: axisBox(40, 67, 400), y: box.y };
-		const patch = pinsOf({ left: "40px", top: "20px" }).toggleCenter("x", odd);
+		const patch = pinsOf({ left: "40px", top: "20px" }).toggle("x", "start", odd);
 		expect(patch.left).toBe("calc(50% - 126.5px)");
 	});
 
@@ -105,18 +105,14 @@ describe("BlockPins.toggle keeps the block where it is", () => {
 		expect(pins.toggle("x", "start", centeredBox)).toEqual({ left: "40px", right: null, translate: null });
 	});
 
-	it("centres the second axis without losing the first", () => {
+	it("centres the second axis exactly, without losing the first", () => {
 		const pins = pinsOf({ left: "50%", top: "20px", width: "100px", translate: "-50% 0" });
-		expect(pins.toggleCenter("y", box)).toEqual({
-			top: "calc(50% - 105px)",
-			bottom: null,
-			translate: "-50% -50%",
-		});
+		expect(pins.toggleCenter(["y"], box)).toEqual({ top: "50%", bottom: null, translate: "-50% -50%" });
 	});
 
 	it("keeps an auto width that would shrink once pinned to the narrower side", () => {
 		const wide: Box = { x: axisBox(40, 300, 400), y: box.y };
-		const patch = pinsOf({ left: "40px", top: "20px" }).toggleCenter("x", wide);
+		const patch = pinsOf({ left: "40px", top: "20px" }).toggleCenter(["x"], wide);
 		expect(patch.width).toBe("300px");
 	});
 
@@ -254,25 +250,35 @@ describe("BlockPins.resizeBy", () => {
 	});
 });
 
-describe("BlockPins presets and clearing", () => {
-	it("fills the parent", () => {
-		expect(pinsOf({ left: "40px", top: "20px", width: "100px", height: "50px" }).fill()).toEqual({
-			left: "0px",
-			right: "0px",
-			width: null,
-			top: "0px",
-			bottom: "0px",
-			height: null,
-		});
-	});
-
+describe("BlockPins centring and clearing", () => {
 	it("centres both axes", () => {
-		expect(pinsOf({ left: "40px", top: "20px", width: "100px" }).center(box)).toEqual({
+		expect(pinsOf({ left: "40px", top: "20px", width: "100px" }).toggleCenter(["x", "y"], box)).toEqual({
 			left: "50%",
 			right: null,
 			top: "50%",
 			bottom: null,
 			translate: "-50% -50%",
+		});
+	});
+
+	it("centres both axes exactly, even one centred off the middle", () => {
+		const pins = pinsOf({ left: "calc(50% - 110px)", top: "20px", translate: "-50% 0" });
+		expect(pins.toggleCenter(["x", "y"], box)).toMatchObject({
+			left: "50%",
+			top: "50%",
+			translate: "-50% -50%",
+		});
+	});
+
+	it("pins both axes back to top left, where the block shows, once both are centred", () => {
+		const middle: Box = { x: axisBox(200, 100, 400), y: axisBox(150, 50, 300) };
+		const pins = pinsOf({ left: "50%", top: "50%", width: "100px", height: "50px", translate: "-50% -50%" });
+		expect(pins.toggleCenter(["x", "y"], middle)).toEqual({
+			left: "150px",
+			right: null,
+			top: "125px",
+			bottom: null,
+			translate: null,
 		});
 	});
 

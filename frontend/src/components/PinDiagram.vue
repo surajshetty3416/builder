@@ -11,6 +11,8 @@
 				:aria-label="control.tooltip"
 				:aria-pressed="control.pressed"
 				:aria-disabled="control.disabled"
+				@mouseenter="hovered = control.key"
+				@mouseleave="hovered = null"
 				@click="control.toggle">
 				<span
 					class="rounded-full transition-colors"
@@ -20,7 +22,9 @@
 							? 'bg-surface-gray-8'
 							: control.disabled
 								? 'bg-surface-gray-3'
-								: 'bg-surface-gray-4 group-hover:bg-surface-gray-6',
+								: control.previewed
+									? 'bg-surface-gray-6'
+									: 'bg-surface-gray-4 group-hover:bg-surface-gray-6',
 					]" />
 			</button>
 		</Tooltip>
@@ -31,7 +35,7 @@ import { __ } from "@/translation";
 import { axisOf, edgeOf, type Axis, type BlockPins } from "@/utils/positionPins";
 import type { Side } from "@/utils/positionValues";
 import { Tooltip } from "frappe-ui";
-import { computed } from "vue";
+import { computed, ref } from "vue";
 
 const props = defineProps<{
 	pins: BlockPins;
@@ -39,7 +43,7 @@ const props = defineProps<{
 
 const emit = defineEmits<{
 	toggle: [side: Side];
-	toggleCenter: [axis: Axis];
+	toggleCenter: [axes: Axis[]];
 }>();
 
 // the diagram is 80px with the block drawn as the 32px box in its middle
@@ -50,19 +54,21 @@ const EDGES = [
 	{ side: "left", area: "left-0 top-[30px] h-5 w-6", line: "h-0.5 w-3.5" },
 ] as const;
 
-// both centre lines cross the 32px box, so each takes the two triangles nearest to it
-const CENTERS = [
+// both centre lines cross the 32px box, so each takes the two triangles nearest to it;
+// the dot where they cross centres both
+const CENTERS: { axes: Axis[]; area: string; line: string }[] = [
 	{
-		axis: "x",
+		axes: ["x"],
 		area: "inset-6 [clip-path:polygon(0_0,100%_0,50%_50%,100%_100%,0_100%,50%_50%)]",
 		line: "h-5 w-0.5",
 	},
 	{
-		axis: "y",
+		axes: ["y"],
 		area: "inset-6 [clip-path:polygon(0_0,50%_50%,100%_0,100%_100%,50%_50%,0_100%)]",
 		line: "h-0.5 w-5",
 	},
-] as const;
+	{ axes: ["x", "y"], area: "left-[33px] top-[33px] size-3.5", line: "size-1.5" },
+];
 
 const EDGE_TOOLTIPS = {
 	top: {
@@ -91,10 +97,14 @@ const EDGE_TOOLTIPS = {
 	},
 };
 
-const CENTER_TOOLTIPS = {
+const CENTER_TOOLTIPS: Record<string, string[]> = {
 	x: [__("Center horizontally"), __("Centered horizontally. Click to pin to left")],
 	y: [__("Center vertically"), __("Centered vertically. Click to pin to top")],
+	xy: [__("Center"), __("Centered. Click to pin to top left")],
 };
+
+const BOTH = "center-xy";
+const hovered = ref<string | null>(null);
 
 const controls = computed(() => [
 	...EDGES.map(({ side, area, line }) => {
@@ -105,23 +115,27 @@ const controls = computed(() => [
 			line,
 			pressed,
 			disabled: false,
+			previewed: false,
 			tooltip: EDGE_TOOLTIPS[side][edgeAction(side)],
 			toggle: () => emit("toggle", side),
 		};
 	}),
-	...CENTERS.map(({ axis, area, line }) => {
-		const pressed = props.pins.axis(axis).pin === "center";
+	...CENTERS.map(({ axes, area, line }) => {
+		const pressed = axes.every((axis) => props.pins.axis(axis).pin === "center");
+		const key = `center-${axes.join("")}`;
 		return {
-			key: `center-${axis}`,
+			key,
 			area,
 			line,
 			pressed,
 			disabled: props.pins.custom,
+			// hovering the dot lights both lines, as it centres both
+			previewed: hovered.value === BOTH && key !== BOTH,
 			tooltip: props.pins.custom
 				? __("Centering is off while the block has its own translate or transform")
-				: CENTER_TOOLTIPS[axis][pressed ? 1 : 0],
+				: CENTER_TOOLTIPS[axes.join("")][pressed ? 1 : 0],
 			// aria-disabled rather than disabled, so the tooltip still says why
-			toggle: () => !props.pins.custom && emit("toggleCenter", axis),
+			toggle: () => !props.pins.custom && emit("toggleCenter", axes),
 		};
 	}),
 ]);
