@@ -1,42 +1,21 @@
 <template>
-	<div class="flex w-full flex-col gap-3" @mouseenter="measure">
-		<div class="grid grid-cols-[1fr_auto_1fr] items-center gap-2">
-			<InlineInput
-				v-for="side in SIDES"
-				:key="side"
-				:class="SIDE_CELLS[side]"
-				:title="fieldTitle(side)"
-				:unitOptions="POSITION_UNIT_OPTIONS"
-				:modelValue="fieldValue(side)"
-				:placeholder="fieldPlaceholder(side)"
-				:hideArrows="true"
-				@keydown.capture="(event: KeyboardEvent) => isPinned(side) || ignoreStep(event)"
-				@update:modelValue="(value: string | null) => position().setSide(side, value || null)" />
-			<PinDiagram
-				class="col-start-2 row-start-2"
-				:pins="pins"
-				@toggle="(side: Side) => position().toggle(axisOf(side), edgeOf(side))"
-				@toggleCenter="(axis: Axis) => position().toggleCenter(axis)" />
-		</div>
-		<div class="flex items-center gap-2">
-			<Button
-				class="flex-1"
-				iconLeft="lucide-maximize"
-				:tooltip="__('Pin all four sides at 0 to cover the parent')"
-				:disabled="pins.custom"
-				@click="position().fill()">
-				{{ __("Fill") }}
-			</Button>
-			<Button
-				class="flex-1"
-				iconLeft="lucide-crosshair"
-				:tooltip="__('Center horizontally and vertically')"
-				:disabled="pins.custom"
-				@click="position().center()">
-				{{ __("Center") }}
-			</Button>
-		</div>
-		<p class="text-p-xs text-ink-gray-5">{{ caption }}</p>
+	<div class="grid w-full grid-cols-[1fr_auto_1fr] items-center gap-2" @mouseenter="measure">
+		<InlineInput
+			v-for="side in SIDES"
+			:key="side"
+			:class="SIDE_CELLS[side]"
+			:title="fieldTitle(side)"
+			:unitOptions="POSITION_UNIT_OPTIONS"
+			:modelValue="fieldValue(side)"
+			:placeholder="fieldPlaceholder(side)"
+			:hideArrows="true"
+			@keydown.capture="(event: KeyboardEvent) => isPinned(side) || ignoreStep(event)"
+			@update:modelValue="(value: string | null) => position().setSide(side, value || null)" />
+		<PinDiagram
+			class="col-start-2 row-start-2"
+			:pins="pins"
+			@toggle="(side: Side) => position().toggle(axisOf(side), edgeOf(side))"
+			@toggleCenter="(axes: Axis[]) => position().toggleCenter(axes)" />
 	</div>
 </template>
 <script setup lang="ts">
@@ -49,7 +28,6 @@ import { removeDefaultUnit } from "@/utils/cssUtils";
 import { axisOf, edgeOf, type Axis, type Box } from "@/utils/positionPins";
 import { isSet, readSide, SIDES, type Side } from "@/utils/positionValues";
 import { POSITION_UNIT_OPTIONS } from "@/utils/unitOptions";
-import { Button } from "frappe-ui";
 import { computed, ref } from "vue";
 
 const props = defineProps<{
@@ -127,12 +105,4 @@ const shownDistance = (side: Side) => {
 	const distance = edgeOf(side) === "start" ? axisBox.start - shift : axisBox.end + shift;
 	return `${Math.round(distance)}px`;
 };
-
-const caption = computed(() => {
-	if (pins.value.custom) {
-		return __("Also moved by its own translate or transform, which the pins leave alone.");
-	}
-	if (props.fixed) return __("Pinned to the browser window, so it stays put while the page scrolls.");
-	return __("Pinned to its parent. Pin both sides to stretch, or none to center.");
-});
 </script>

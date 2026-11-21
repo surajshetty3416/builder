@@ -34,21 +34,13 @@ class BlockPosition {
 		if (box) this.apply(this.pins.toggle(axis, edge, box));
 	}
 
-	toggleCenter(axis: Axis) {
+	toggleCenter(axes: Axis[]) {
 		const box = this.measureToPin();
-		if (box) this.apply(this.pins.toggleCenter(axis, box));
+		if (box) this.apply(this.pins.toggleCenter(axes, box));
 	}
 
 	setSide(side: Side, value: string | null) {
 		this.apply(this.pins.setSide(side, value, this.measureToPin()));
-	}
-
-	fill() {
-		this.apply(this.pins.fill());
-	}
-
-	center() {
-		this.apply(this.pins.center(this.measureToPin()));
 	}
 
 	// a width or height typed while the axis is stretched keeps the start pin only

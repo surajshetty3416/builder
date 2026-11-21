@@ -89,8 +89,14 @@ class BlockPins {
 		return this.combine({ [axis]: this.axis(axis).toggle(edge, box[axis]) });
 	}
 
-	toggleCenter(axis: Axis, box: Box) {
-		return this.combine({ [axis]: this.axis(axis).toggleCenter(box[axis]) });
+	// the plus in the diagram: a line centres its axis, the middle both; once all are centred it
+	// pins them back to their start sides, where the block shows
+	toggleCenter(axes: Axis[], box: Box) {
+		const centers = !axes.every((axis) => this.axis(axis).pin === "center");
+		const changes = Object.fromEntries(
+			axes.map((axis) => [axis, this.axis(axis).setCentered(centers, box[axis])]),
+		);
+		return this.combine(changes);
 	}
 
 	// a value typed into a side's field: it pins that side, and an empty one unpins it
@@ -102,19 +108,6 @@ class BlockPins {
 	// pins each axis as given and keeps the block where it is
 	place(pins: Record<Axis, AxisPin>, box: Box) {
 		return this.combine({ x: this.x.place(pins.x, box.x), y: this.y.place(pins.y, box.y) });
-	}
-
-	fill(): StylePatch {
-		const fill = (axis: AxisPins) => ({ pin: "stretch" as const, styles: axis.fill() });
-		return this.combine({ x: fill(this.x), y: fill(this.y) });
-	}
-
-	center(box: Box | null) {
-		const center = (axis: AxisPins, axisBox?: AxisBox) => ({
-			pin: "center" as const,
-			styles: axis.center(axisBox),
-		});
-		return this.combine({ x: center(this.x, box?.x), y: center(this.y, box?.y) });
 	}
 
 	clear(): StylePatch {
@@ -190,8 +183,10 @@ class AxisPins {
 		return change;
 	}
 
-	toggleCenter(box: AxisBox) {
-		return this.place(this.pin === "center" ? "start" : "center", box);
+	// centring is asked for, so it goes to the exact middle rather than keeping its place
+	setCentered(centered: boolean, box: AxisBox): AxisChange {
+		if (!centered) return this.place("start", box);
+		return { pin: "center", styles: this.center(box) };
 	}
 
 	place(pin: AxisPin, box: AxisBox): AxisChange {
@@ -242,15 +237,10 @@ class AxisPins {
 		return { pin: edge, styles: { [side]: value, [otherSide]: null } };
 	}
 
-	fill(): StylePatch {
-		const { start, end, size } = this.sides;
-		return { [start]: "0px", [end]: "0px", [size]: null };
-	}
-
-	center(box?: AxisBox): StylePatch {
+	private center(box: AxisBox): StylePatch {
 		const { start, end, size } = this.sides;
 		const styles: StylePatch = { [start]: "50%", [end]: null };
-		if (box && this.keepsSize("center", { ...box, start: (box.container - box.size) / 2 })) {
+		if (this.keepsSize("center", { ...box, start: (box.container - box.size) / 2 })) {
 			styles[size] = addPxToNumber(box.size);
 		}
 		return styles;
