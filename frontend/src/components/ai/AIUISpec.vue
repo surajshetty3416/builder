@@ -124,11 +124,13 @@
 				</div>
 			</div>
 
-			<!-- input -->
+			<!-- input: the label is a question that can wrap, and frappe-ui's labels
+			     keep a one-line height (1.15) that cramps two lines -->
 			<FormControl
 				v-else-if="el.kind === 'input'"
 				v-model="inputs[i]"
 				type="text"
+				class="[&_label]:leading-snug"
 				:class="{ '!mt-4': i > 0 && controlLabel(i) }"
 				:label="controlLabel(i)"
 				:placeholder="el.placeholder || ''"
@@ -280,10 +282,16 @@ const steps = computed<number[][]>(() => {
 	const out: number[][] = [];
 	let pending: number[] = [];
 	elements.value.forEach((el, i) => {
-		pending.push(i);
-		// An unlabelled input straight after a question is that question's escape
-		// hatch ("or paste a link"), not a question of its own.
+		// An unlabelled input after a question is that question's escape hatch ("or
+		// paste a link"), not a question of its own.
 		const escapeHatch = el.kind === "input" && !el.label && !consumedAsLabel(i - 1);
+		// Straight after its question, a hatch or an upload stays on that question's
+		// step; pending would carry it onto the next question's.
+		if (out.length && !pending.length && (escapeHatch || el.kind === "upload")) {
+			out[out.length - 1].push(i);
+			return;
+		}
+		pending.push(i);
 		if (QUESTION_KINDS.has(el.kind) && !(escapeHatch && out.length)) {
 			out.push(pending);
 			pending = [];
