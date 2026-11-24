@@ -3,7 +3,7 @@ import json
 from frappe.tests.utils import FrappeTestCase
 
 from builder.ai.eval import ScenarioRun
-from builder.ai.eval.measures import PageMeasure, card_measures, is_reflex, reply_measures
+from builder.ai.eval.measures import PageMeasure, card_measures, is_reflex, question_count, reply_measures
 from builder.ai.eval.scenarios import Scenario
 
 LABEL = {
@@ -100,3 +100,19 @@ class TestScenarioGates(FrappeTestCase):
 		result = {"card": None, "first_card": {"colour_steps": 1}}
 
 		self.assertEqual(self.broke(result), ["colour_step"])
+
+	def test_a_card_longer_than_the_scenario_allows_fails_it(self):
+		result = {"card": {"colour_steps": 0, "asks": 9}, "first_card": None}
+
+		self.assertEqual(self.broke(result, max_asks=3), ["long_card"])
+		self.assertEqual(self.broke(result), [])
+		self.assertEqual(self.broke({"card": {"colour_steps": 0, "asks": 3}}, max_asks=3), [])
+
+	def test_an_own_answer_box_after_a_question_is_part_of_it(self):
+		guesses = {"kind": "choices", "options": [{"label": "Every Sunday"}, {"label": "When it rains"}]}
+		own = {"kind": "input"}
+		named = {"kind": "input", "label": "Where do you keep them?"}
+
+		self.assertEqual(question_count([guesses, own, named, {"kind": "actions", "buttons": []}]), 2)
+		self.assertEqual(question_count([own]), 1)
+		self.assertEqual(question_count([guesses, {"kind": "text", "text": "And the notebooks?"}, own]), 2)

@@ -189,7 +189,7 @@ def card_measures(reply: dict) -> dict:
 	asks = [el for el in ui if el.get("kind") in ("input", "choices", "color_input", "upload")]
 	tiles = [o for el in asks for o in el.get("options") or [] if o.get("colors")]
 	return {
-		"asks": len(asks),
+		"asks": question_count(ui),
 		"kinds": [el.get("kind") for el in asks],
 		"options": [o.get("label") for el in asks for o in el.get("options") or []],
 		# Bob designs the palette: a colour question, or a tile on the stock cream, is a regression
@@ -304,3 +304,15 @@ def write_json(path: str, data):
 def read_json(path: str):
 	with open(path) as f:  # nosemgrep
 		return json.load(f)
+
+
+def question_count(ui: list[dict]) -> int:
+	"""Questions as the card steps through them (AIUISpec): an unlabelled input after a
+	question, with no text of its own above it, is that question's own-answer box."""
+	count, asked = 0, False
+	for i, el in enumerate(ui):
+		kind = el.get("kind")
+		own_answer = kind == "input" and not el.get("label") and asked and ui[i - 1].get("kind") != "text"
+		if kind in ("choices", "input", "color_input") and not own_answer:
+			count, asked = count + 1, True
+	return count

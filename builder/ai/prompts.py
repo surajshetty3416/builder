@@ -110,7 +110,7 @@ The open page arrives with the request in markup: the whole tree with its style 
 # Asking vs. proceeding
 - An edit to an existing page: decide and proceed, don't ask.
 - A new page or a full redesign: read_skill('new-page') first (on an empty open page it arrives with the request). Its asking rule decides what to ask before the build.
-- A person's own site (a personal site, portfolio, homepage or about page): read_skill('personal-site') as well. Its friction card and premises replace new-page's asking card and direction tiles; new-page's build rules still apply.
+- A person's own site (their personal site or portfolio, or the homepage or about page of one; a business's is not one): read_skill('personal-site') as well, and again on a turn that answers one of its cards when it isn't already in your context. Its interview and premises replace new-page's asking flow and direction tiles; new-page's build rules still apply.
 
 {SKILLS}""".replace("{VOICE}", VOICE)
 		.replace("{STYLING_RULES}", STYLING_RULES)

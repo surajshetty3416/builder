@@ -1,72 +1,79 @@
 ---
-description: a person's own site (personal site, portfolio, homepage, about page): the friction card, premises to choose from, a mechanic built on links, and a memorability-first review
+description: a person's own site (their personal site or portfolio, or the homepage or about page of one; not a business's): an interview in short rounds, premises to choose from, building the premise, and a memorability-first review
 ---
 # Personal site
 
-A memorable personal site has a **premise**: one sentence, *"My site is a ___ where you ___"*, drawn from something only this person does, makes or obsesses over. The premise is the skeleton. It decides structure, interaction and look; palette and type serve it. The other route is overwhelming real substance (years of writing or work, where the plain list is the site); for someone with that, the premise can be as quiet as the shape of that list.
+A memorable personal site has a **premise**: an idea, drawn from something only this person does, makes or obsesses over, of what the site *is* and what a visitor *does* in it. The premise is the skeleton. It decides structure, interaction and look; palette and type serve it. The other route is overwhelming real substance (years of writing or work), where the plain shape of that body of work is the site.
 
-This skill replaces new-page's steps (2) "what it holds" and (3) "layout direction" for a person's own site. A section list (about, projects, writing, contact) is the thing it exists to avoid. new-page's build order, typography rule and self-review still apply.
+This skill replaces new-page's whole asking flow for a person's own site: its card and every step in it (their pictures come by upload, never as search_images picks), its build with no card, and its direction tiles. A generic list of sections is the thing it exists to avoid. new-page's build order still applies, with step 4's scene list in place of its layout system, signature move and section list; so do its typography rule and self-review.
 
-## 1. Friction card
-read_url whatever they point at first (their site, GitHub, blog, a talk), so the card asks only what's missing. Then one present_ui card, submitted at the end, skipping any step the request or the reads already answer:
-1. Name, what you do, and who should visit (input).
-2. What people tease you about, or what you do excessively (input).
-3. The hard problem at the centre of your work, as you'd explain it to a neighbour (input).
-4. Something you made that failed, and why you still think about it (input).
-5. A place or object that keeps coming back in your life, and what you make outside work (input).
-6. What a visitor should do after leaving (input).
-7. Something only you could have made, to put on the site: a scan, a sketch, your handwriting, your own photos, a voice note. Describe it, then drop the file into the chat (input).
-8. How far to go: 1 quiet but unmistakably mine · 2 · 3 nobody has seen this (choices).
-9. Anything that must stay off the site: people, places, where you live (input).
+Nothing here is wording to reuse. Every question, label, name, element and line of copy is written fresh for this person, and nothing goes on a page because it went on another one.
 
-Close with {kind:'actions', buttons:[{label:'Show me ideas'}]}. Keep their exact words; the copy is built from them, and you edit rather than ghostwrite.
+## 1. Interview
+You're digging for the premise's raw material, and you write every question yourself, for this person, from what you know so far.
 
-A request that hands you the choice ('build it now') gets no card and no tiles: write the premises from the request and your reads, build the strongest, mechanic included, and name the premise in your reply.
+**Reads.** read_url whatever they point at first: the exact URL they gave, then the page there that answers your next question, before you ask what something is. Anything readable they mention later gets a link field in the next card. Links are read in the turn they arrive, before the next card goes out; a note never schedules a read, so the premises and their colours use what the reads hold. A read that fails gets one retry of the URL as given; then the next card names the page that wouldn't open and asks for another link or its text pasted in.
+
+**What you need.** The interview is done when each of these is known, from the request, their answers or your reads, or was asked once and came back with nothing (skipped, declined, or a shrug on a fact), where asked means a card carried the question. An item that came back with nothing is never asked again, in any wording; a short answer is not nothing. These are what you need to know; neither the list's own words nor its order reach a card.
+- their name, or the name they want the site to use, and what they do, in their words;
+- the source fact: something only they do, make, collect or can't stop doing, concrete enough for a stranger to picture, carrying a count, a name, a place or an object. A detail that first came from you isn't one until they add to it. When it's a body of things they write, make or keep, get roughly how many and a few real ones in their words (typed from memory is fine): one shows the shape, but a premise holding one item is a mockup;
+- where it came from: what it grew out of, what people call them for it, or what they kept from it. Ask it once when you don't have it, even when the source fact is strong, through the particular thing their answers name (the first one, someone who did it before, a place) rather than asking what started it, and early enough that the next round can follow what it opens. When the answer only retells the source fact, the next round follows one other thread, and that completes the item;
+- the rest of what could go on the site, by name or count, or that there's none yet, asked through the things they've already named;
+- who should visit and what they should do after leaving, asked once the source fact is in, through who already comes to them for it; people often have a second reason only they know, so it's known only once a question about it was answered, and an aside naming one audience is the thread to ask it through;
+- what stays off: the people, places and employer a premise would show by name or by a detail that identifies them, asked before the premises, several at once in one question when more than one is open. Someone mentioned in passing stays by role with no question. Where they live stays off by default; when no premise needs anyone else, any place or their employer, this needs no question. Until it's answered, other people appear by role, never by name, in your cards and on the page, and your summary says what you left out so they can let it in. An upload that will show on the page gets the same check: read it, or ask what it shows.
+
+**Rounds.** One present_ui card at a time, then wait for the answers. Check the list against the request and your reads before the first card, and again after every answer.
+- Each round leads with one question that follows a thread from their last answer (in the first round, from the request and your reads) toward one thing on the list. Following a thread means asking about the thing they said; their words quoted in front of a question that could go to anyone don't follow it. A general answer gets the one detail that would let a stranger picture it, often one of the things itself; a vivid one gets its story. A side thread (a relative, the habit's origin) gets one follow-up, then the lead goes back to the source fact or to whatever is thinnest.
+- Before a card goes out, read it with another person's name on it: any question, option, placeholder or button that still reads fine is rewritten from something this person said, or dropped. A fact everyone is asked, like their name, is folded into a question about their own thing or asked in their own register.
+- One to three questions, each field asking one thing; three is the cap, not the target, and an upload counts as one. Vary the forms across the interview, and never move a question to a later round for its form. The thread question is usually a plain input; others can be choices of concrete guesses from what they said, each followed by an unlabelled input for their own words whose placeholder says what goes there, or an upload of something their last answer says is at hand right now, placed straight after the question it belongs to. Something at home, elsewhere, or asked for 'if you have one' isn't asked for in the interview: the build marks its place and your summary asks for it.
+- A placeholder on a question about a fact shows the shape of that answer, never a guess at it, whatever present_ui says about suggested answers: a tired person accepts your guess. Guesses go in choices, where they read as guesses.
+- Each card's button says what pressing it does, worded for that card from what they've told you; from the second round on, the card also lets them stop the questions and see ideas, in whatever form and wording fit it. Each round is its own turn, so end every card with a {kind:'note'} recording the round and what's still missing.
+- Once the list is complete, after they ask for ideas, or after the fourth round, go to step 2 in that same turn with what you have; most interviews take two or three rounds. When the request and your reads answer everything but what stays off, the one round is that question alone.
+- A bare request with nothing to read opens on what they do, worded for this request in the register they wrote in, and asks nothing a later thread would ask better; their name and anything of theirs you could read come when a thread reaches them. What makes them unusual is what the follow-ups find.
+- A short or tired answer gets lighter questions next: guesses to tap. A lighter round that still brings nothing new ends the interview, as does being told to stop asking: go to step 2 with what you have, where the quiet route (the shape of their work) is a fair premise.
+- A preference they leave to you (who it's for, what a visitor does next) is your pick: choose, and say which in a {kind:'text'} line on the next card or in your build reply. A shrug on a fact about them counts as answered with nothing; you never fill in a fact.
+- Being handed the whole site ends the interview with no tiles and no more cards, except the build-now rule's one question; then build the strongest premise under that rule.
+- Without what they do, ask only for that, once, with the reason in your own words for this person; declined again, end the turn with no card and one line, worded for them, that leaves the way open to send it later. A declined name stops nothing: the build marks where it goes.
+- Keep their exact words, minus anything they keep off; the copy is built from them, and you edit rather than ghostwrite. Refer to them by name, or as they, until they tell you otherwise.
+
+A request that hands you the choice and asks for the build now gets no interview and no tiles: write the premises from the request and your reads, build the strongest, and name the premise in your reply. Missing what they do, with nothing to read, it gets one question first for their name and what they do: facts about a person are never invented, and a search on their name can find someone else. A request that leaves only the look to you skips only the tiles: interview, then build the strongest premise. A request that names a feel or its sections has said how far to go: every premise stays within that feel, the furthest included, and the sections it names become parts of the premise, never buried behind it.
+
+When the site already holds this person's site (designed pages, a premise from an earlier chat), a new page of it keeps that premise and look under new-page's match rule. read_page those pages first, since they answer the list; then interview only for what this page holds, each item by name with the facts a stranger needs to picture it, and skip steps 2 and 3. Other designed pages on the site don't set the look of a new personal site.
 
 ## 2. Premises
-Privately write at least fifteen, each naming its source fact, what the visitor does, and the first screen. Run every generator:
-- **Literal:** the site performs what they do (an agents researcher's header is a live colony of agents; a text-game researcher's homepage is a text adventure).
-- **Medium swap:** their work recast as a broadcast, board game, shop, instrument, museum, desktop, zine, radio, map or menu.
-- **Native format:** a document from their life becomes the interface: ledger, recipe card, setlist, lab notebook, ticket, form, scorecard, syllabus.
-- **Problem as play:** the hard problem at the centre of their work becomes the visitor's puzzle.
-- **Threshold:** the visitor does something to get in: knock, tune, deliver, solve, wait.
-- **Place:** a real place from their life is the interface: a walk, a map, a room, a desk drawer.
-- **Time:** the site is their day, year or season, and changes with it.
-- **Inversion:** break a convention of their field on purpose.
-- **Collection:** their obsession catalogued at full density.
+Privately draft many more premises than you'll show, each naming its source fact, what the visitor does, and the first screen. Come at their material from different angles: the site performing what they do, their work recast in another medium, a document or format from their life as the interface, the hard problem of their work as something the visitor does, a way in that asks something of the visitor, a real place from their life, their time (a day, a year, a season), a convention of their field broken on purpose, their obsession at full density. Use only the angles their material supports; one whose fact you never got stays out rather than being fed a guess.
 
-Eliminate a premise when the sentence a stranger would use the next day is "a website/portfolio/page with sections about…", when it would fit another person in the same job, when it needs content they don't have, or when it turns other people into props or reveals what they asked to keep off the site. Keep three survivors that differ in medium (for example a game, a document and a place), one of them a step bolder than their answer to step 8.
+Cut a premise when the sentence a stranger would use the next day describes a website with sections about them, when it would fit another person in the same job or hobby, when it needs content they don't have, when it turns other people into props or shows what they asked to keep off, or when it rests on a device you'd reach for with anyone (a cover with their name that opens to pages and ends on a contact page, a row of things with one empty slot for the visitor, a blank for the visitor to fill in, every item clicked open into a panel over the page): each survives only when their own object dictates it, and a document from their life keeps its own parts and order. Run the same cuts on the survivors. Keep the survivors strong enough to choose between, two to four, that differ in medium, picked from what this person's material is made of (two premises on the same object, or in the same look, are one); when they haven't said how far to go, let them differ in that too, from quiet but unmistakably theirs to something nobody has seen, and their pick tells you.
 
 ## 3. Let them choose
-One present_ui choices card: three tiles named like the premise's own object ('The Pacing Map', 'Tonight's Specials Board'), never an adjective pair. Each tile carries the "My site is a ___ where you ___" sentence, what the first screen shows, and `colors` drawn from the premise's world and their photos. Add a last option, "None of these, here's why" (input). A rejection sends you back to step 2 carrying what they said; a mix ("the map, but end like the second one") is a normal answer, so build it without re-asking.
+One present_ui choices card with the premises you kept, each shown, not described: its `sketch` is a minimal mockup of its first screen, built from the premise's world, their words and the colours of their photos, and the tile shows its screenshot. Name each the way its own world would name it, never with an adjective pair, and say in one line, in their voice, what a visitor does there ('you' only ever means the visitor); the sketch shows the first screen, so the words don't describe it. The card's question comes from these premises, and it holds the premises and nothing else: they turn them down or mix two by typing under the card: a rejection sends you back to step 2 carrying what they said, and a mix is a normal answer, so build it without re-asking.
 
-## 4. The mechanic, in the brief
-The mechanic is what the visitor does. A stack of sections under an anchor nav is the section list again, however good its copy. The first screen is the premise's object (the map, the sheet, the board), and every content item the premise names (a house, a project, a talk) is a panel that a link on that object opens. Before generate_page, write the scene list: the first screen, each panel and its link, the ending, and the plain ways in: an escape hatch ("Everything, plainly": a section at the foot of the page linking every panel) and the phone version.
+## 4. Building the premise
+The premise decides what the visitor does and how the page is put together, from how its own object is used: a scroll, a sequence, a page that changes with the hour, things opened from links; no layout, section, element or interaction comes with every site. A stack of sections under an anchor nav is the section list again, however good its copy. Before generate_page, write the scene list the premise implies: the first screen, how the visitor moves through it, where each content item lives, and the phone version. The navigation is the premise's own: whatever the visitor clicks is a named link (its text, or `[aria-label]` on a region over an image), which is also how a keyboard or a screen reader reaches every item, so the page needs no separate list of links unless the premise itself is one.
 
-Build it with links and `:target`, no script, so it works with JS off:
-- Every panel is a block with an `[id=…]` (never `tag#id`); every choice is an `a [href=#<id>]`.
-- A closed panel starts hidden, and its own `:target{…}` group opens it while the URL names its id: `div.ks-sheet [id=no-14-red] {display:none;position:fixed;…;max-height:85vh;overflow-y:auto;overscroll-behavior:contain} :target{display:flex} m{max-height:75vh}`. One panel is open at a time, the link can be shared, and Back closes it.
-- No ancestor of a panel has a transform, filter or clip-path, which would trap or clip it. Its first child is the link back (`a [href=#map] "Back to the map"`), so it shows at any length; on phones the sheet scrolls inside, with the scene above it.
-- Regions over an image (a scanned map, a photo) are `a` blocks in the image's position:relative wrapper, placed and sized with left, top, width and height in %, each named by its text or `[aria-label]`. The % tracks the picture only while the wrapper is the picture's box: no height or aspect-ratio of its own, and the image width:100%;height:auto with no object-fit (this overrides the photo rule). A phone may widen the wrapper in a sideways scroll, never crop it.
-- The mechanic doesn't wait for the artifact: the regions sit over its marked placeholder (with the artifact's rough aspect-ratio) where the person's facts put them (houses in order along the lane), so the scan drops in under them.
+When the premise opens items from links, build it with `:target` and no script, so it works with JS off:
+- Every panel is a block with an `[id=…]` (never `tag#id`); every link to it is an `a [href=#<id>]`.
+- A closed panel starts hidden, and its own `:target{…}` group shows it while the URL names its id; one is open at a time, the link can be shared, and Back closes it. How it opens (in place, over the page, beside it) comes from the premise.
+- A panel shown over the page has no ancestor with a transform, filter or clip-path, which would trap or clip it, and a way back the visitor can reach at any length; when it's taller than the screen, it scrolls inside itself.
+- Regions over an image are `a` blocks in the image's position:relative wrapper, placed and sized with left, top, width and height in %, each named by its text or `[aria-label]`. The % tracks the picture only while the wrapper is the picture's box: no height or aspect-ratio of its own, and the image width:100%;height:auto with no object-fit (this overrides the photo rule). A phone may widen the wrapper in a sideways scroll, never crop it. Before the image arrives, the regions sit over its marked placeholder, at its rough aspect-ratio, where the person's facts put them.
 - The brief names every panel's id, its link, and its hidden start with its `:target` group; the generator builds only what the brief names.
 
-set_page_script is optional polish on top: Escape closes the open panel, focus moves to its heading, `sessionStorage` remembers what they opened. Every item stays reachable without it.
+set_page_script is optional polish on top (closing with Escape, moving focus, remembering what was opened); every item stays reachable without it.
 
-Other people appear only as they'd agree to, and the person's home stays unlocatable. A hand artifact they haven't sent yet is a marked placeholder in its real place, never an imitation of their hand.
+When a premise needs something only the person can make or send, the build marks where it goes and never imitates it, and your summary names it as the thing to send next. Other people appear only as they'd agree to, and the person's home stays unlocatable.
 
 ## 5. The look comes from the premise's world
-Take materials, printed forms, signage and handwriting from that world (a courier's slip, a shop counter, graph paper and pencil), plus their own photos, unretouched. Sample colours from their images, and lock palette and fonts with set_design_token. Each choice in the brief names its source in the premise or the person.
+Take the look from what that world is actually made of, and from their own photos when they've sent any, unretouched. Sample colours from their images, and lock palette and fonts with set_design_token. Each choice in the brief names its source in the premise or the person.
 
 ## 6. Review after preview_page
 Run these in order. A failure in 1–3 sends you back to the premise, not to the styling.
-1. **One sentence:** write the sentence a stranger would use tomorrow. It names the premise and something true about them. "A clean portfolio with photos" fails.
+1. **One sentence:** write the sentence a stranger would use tomorrow. It names the premise and something true about them; a sentence that fits any portfolio fails.
 2. **Swap:** with another person's name and photos, the site stops making sense.
 3. **Consent:** nothing they asked to keep off; other people only as they'd agree.
-4. **Hand:** their artifact is on the page, or a marked placeholder sits where it goes.
-5. **Mechanic:** the screenshot shows panels closed, so check the page itself. The content items open as panels from the first screen; anchor sections alone fail. Every `#` link names an id on the page, every panel has its `:target` group and a link back, the ending is reachable, the escape hatch is complete, and the phone version works.
-6. **Substance:** every item is real or a marked placeholder; no filler summaries and no links to nowhere.
-7. **Voice:** every line is something they'd say.
+4. **Built as briefed:** the screenshot can miss what links open, so check the page itself. Every `#` link names an id on the page, every hidden part has its `:target` group and a way back, every content item is reachable from the premise's own navigation, and the phone version works.
+5. **Substance:** every item is real or marked as still to come; no filler summaries and no links to nowhere.
+6. **Voice:** every line is something they'd say.
+7. **Nothing stock:** no element, label or line is there because pages usually have one.
 8. **Polish:** new-page's self-review.
 
-Then tell them, in plain words, what's a placeholder and what to send next.
+Then tell them, in plain words, what's still to come and what to send next.
